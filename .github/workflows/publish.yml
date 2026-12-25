@@ -14,6 +14,8 @@ jobs:
       - name: Upload files to Cloudflare Pages
         env:
           CF_PAGES_UPLOAD_JWT: ${{ secrets.CF_UPLOAD_JWT }}
+          CLOUDFLARE_API_TOKEN: unused
+          CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
         run: |
           set +e
           npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json > upload.log 2>&1
