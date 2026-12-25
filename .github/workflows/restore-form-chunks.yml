@@ -7,6 +7,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: restore-form-chunks-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   restore:
     runs-on: ubuntu-latest
@@ -25,6 +28,7 @@ jobs:
             [bundle-buspecific]="yFGhGmW/j8Hw3/YiGY99gpdEAUaft981DaH5PF34/l80SlfPeoIB5crQYf1jmQEK"
             [9260]="Lrvh69cZmX73mKzsrTUwPsBlExz6tmXrBVYGMLqougIHUpR8ssq5N8fJTsFOvDCb"
             [5848]="EOCq1dnyT2mBaLaNvAvOxSeH2OzR5m6XKvMJxavYk1b7/Wy6CSH08mPTlle8bl+u"
+            [8703]="cOmwaCk9fVsvoMuQMbIJku2DY/sx8d58pkBsfTltqQjnOGXK4NUh134eudmeLiio"
           )
           for name in bundle-secondary bundle-buspecific 9260 5848; do
             file="$dir/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
@@ -43,5 +47,6 @@ jobs:
             echo "Both form chunks are already present and verified."
           else
             git commit -m "Restore missing business account form chunks"
+            git pull --rebase origin main
             git push
           fi
