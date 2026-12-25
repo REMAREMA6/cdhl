@@ -8,6 +8,7 @@ on:
       - .github/workflows/deploy.yml
       - site/**
       - new/_worker.js
+      - scripts/**
   workflow_dispatch:
 permissions:
   contents: write
