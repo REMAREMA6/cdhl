@@ -6281,6 +6281,24 @@
     return originalFetch.call(this,input,init);
   };
   window.__cdhlFetchProxyInstalled=true;
+  fetch('/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json')
+    .then(function(response){return response.json();})
+    .then(function(data){
+      var labels=data.labels||{};
+      var patch=function(){
+        var walker=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
+        var node;
+        while((node=walker.nextNode())){
+          var key=node.nodeValue.trim();
+          if(key && typeof labels[key]==='string' && labels[key]){
+            node.nodeValue=node.nodeValue.replace(key,labels[key]);
+          }
+        }
+      };
+      new MutationObserver(patch).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+      patch();
+      window.__cdhlLabelPatch=true;
+    }).catch(function(error){console.error('CDHL local label patch failed',error);});
 })();
 </script>
 <script defer="defer" src="../../assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js" integrity="sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7" crossorigin="anonymous"></script>
