@@ -19,6 +19,9 @@ const COUNTRIES={CN:'China',HK:'Hong Kong',AE:'United Arab Emirates',GH:'Ghana'}
 const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'application/json','cache-control':'no-store'}});
 export default{async fetch(req,env){
   const u=new URL(req.url),p=u.pathname;
+  if(p==='/fr-en/home/tracking/tracking-parcel.html'||p==='/fr-en/home/tracking/tracking-freight.html'){
+    return Response.redirect('/fr-en/home/tracking.html',302);
+  }
   if(p==='/fr-en/home/redirect/express/terms-and-conditions.html'){
     return Response.redirect('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html',302);
   }
