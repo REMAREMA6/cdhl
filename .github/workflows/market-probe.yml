@@ -1,0 +1,40 @@
+name: Probe DHL market-specific pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/market-probe.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe-markets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Compare reference and clone market routes
+        run: |
+          set -euo pipefail
+          mkdir -p market-probe
+          for locale in fr-en fr-fr ng-en us-en ae-ar; do
+            for site in dhl cdhl; do
+              if [ "$site" = dhl ]; then
+                url="https://www.dhl.com/$locale/home.html"
+              else
+                url="https://cdhl.pages.dev/$locale/home.html"
+              fi
+              file="market-probe/$site-$locale.html"
+              result=$(curl --http1.1 --location --silent --show-error --connect-timeout 5 --max-time 20 \
+                -A 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' \
+                -o "$file" -w '%{http_code}\t%{url_effective}\t%{size_download}' "$url" || true)
+              title=$(grep -oi '<title>[^<]*</title>' "$file" | head -1 | sed 's/<[^>]*>//g' || true)
+              printf '%s\t%s\t%s\t%s\n' "$site" "$locale" "$result" "$title" | tee -a market-probe/report.tsv
+            done
+          done
+      - name: Upload market route probe
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhl-market-route-probe
+          path: market-probe/
+          if-no-files-found: warn
