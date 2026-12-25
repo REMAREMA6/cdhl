@@ -23,8 +23,33 @@ export default{async fetch(req,env){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
     return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
   }
+  // missing fragments must 404; otherwise Pages answers with the homepage and the tracking app pastes it into the page
+  if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
   if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
+  if(p==='/fragments/cj-v2/gaq/api/postalLocation/countries'){
+    u.pathname='/assets/fragments/cj-v2/gaq/api/postalLocation/countries.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
+  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/ots/FR'){
+    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/ots/FR.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
+  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/adt/FR'){
+    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/adt/FR.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
+  if(p==='/fragments/cj-v2/gaq/api/postalLocation' && req.method==='GET'){
+    const countryCode=(u.searchParams.get('countryCode')||'FR').toUpperCase();
+    const city=(u.searchParams.get('city')||'').trim().toUpperCase();
+    const postalCode=(u.searchParams.get('postalCode')||'').trim();
+    const names={FR:'FRANCE',GB:'UNITED KINGDOM',DE:'GERMANY',ES:'SPAIN',IT:'ITALY',NL:'NETHERLANDS',BE:'BELGIUM',US:'UNITED STATES',CA:'CANADA'};
+    const cityByPostcode=countryCode==='FR'&&postalCode.startsWith('75')?'PARIS':countryCode==='FR'&&postalCode.startsWith('69')?'LYON':countryCode==='FR'&&postalCode.startsWith('13')?'MARSEILLE':'';
+    const resolvedCity=city||cityByPostcode;
+    const knownPostcode=countryCode==='FR'?({PARIS:'75001',LYON:'69001',MARSEILLE:'13001',BORDEAUX:'33000',LILLE:'59000',TOULOUSE:'31000',NICE:'06000'}[resolvedCity]||''):'';
+    const item=resolvedCity?{city:resolvedCity,cityLocalized:resolvedCity,countryCode,countryName:names[countryCode]||countryCode,...(postalCode?{postalCode}:knownPostcode?{postalCode:knownPostcode}:{})}:null;
+    return json({postalLocationList:item?[item]:[],frequentPostalLocationList:[]});
+  }
   if(p==='/fragments/cj-v2/fs/api/configuration/v2/fs/FR'){
     u.pathname='/assets/fragments/cj-v2/fs/api/configuration/v2/fs/FR.json';
     return env.ASSETS.fetch(new Request(u,req));
