@@ -256,12 +256,21 @@ jobs:
             ];
             for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
               for (const check of pageChecks) {
-                const response = await fetch(origin + check.path);
-                const html = await response.text();
-                const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
-                const ok = response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title);
-                console.log('Restored page smoke test', origin, check.path, JSON.stringify({ status: response.status, title, ok }));
-                if (!ok) throw new Error('Source page was not restored: ' + check.path + ' on ' + origin);
+                let result;
+                for (let attempt = 0; attempt < 12; attempt++) {
+                  try {
+                    const response = await fetch(origin + check.path);
+                    const html = await response.text();
+                    const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
+                    result = { status: response.status, title, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) };
+                  } catch (error) {
+                    result = { ok: false, error: String(error) };
+                  }
+                  if (result.ok) break;
+                  await sleep(5000);
+                }
+                console.log('Restored page smoke test', origin, check.path, JSON.stringify(result));
+                if (!result?.ok) throw new Error('Source page was not restored: ' + check.path + ' on ' + origin);
               }
             }
             const backendChecks = [
