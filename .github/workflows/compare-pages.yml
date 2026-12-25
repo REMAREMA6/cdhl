@@ -60,10 +60,10 @@ jobs:
                   page.on('requestfailed', request => failures.push({ url: request.url(), error: request.failure()?.errorText }));
                   let response;
                   try {
-                    response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
-                    await page.waitForLoadState('networkidle', { timeout: 25000 }).catch(() => {});
+                    response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 20000 });
+                    await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {});
                     await page.evaluate(() => document.fonts.ready);
-                    await page.waitForTimeout(1200);
+                    await page.waitForTimeout(500);
                     const file = path.join('comparison', pair.name + '-' + viewport.name + '-' + site + '.png');
                     await page.screenshot({ path: file, animations: 'disabled' });
                     captures[site] = {
