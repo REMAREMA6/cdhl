@@ -1,0 +1,19 @@
+name: apply
+on:
+  push:
+    branches: [recover]
+    paths: ['sim/**']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sim/apply.py
+      - run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add site
+          git commit -m "Add simulated shipment tracking"
+          git push
