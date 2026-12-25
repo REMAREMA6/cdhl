@@ -5,6 +5,9 @@ on:
     paths:
       - .github/workflows/compare-pages.yml
   workflow_dispatch:
+concurrency:
+  group: cdhl-visual-compare-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
