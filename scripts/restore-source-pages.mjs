@@ -30,10 +30,10 @@ async function runPool(items, limit, fn) {
   });
   await Promise.all(workers);
 }
-function isPlaceholder(html) {
+function isPlaceholder(html, route) {
   const canonical = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)/i)?.[1] || "";
   const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "";
-  return /\/fr-en\/home\/tracking\.html(?:$|[?#])/i.test(canonical) && !/\/tracking\.html$/i.test(canonical) &&
+  return /\/fr-en\/home\/tracking\.html(?:$|[?#])/i.test(canonical) && route !== "/fr-en/home/tracking.html" &&
     /tracking\s*-\s*cdhl/i.test(title);
 }
 function resourcePath(value, base) {
@@ -73,7 +73,8 @@ const htmlFiles = (await walk(pagesRoot)).sort();
 const restore = [];
 for (const file of htmlFiles) {
   const current = await fs.readFile(file, "utf8");
-  if (isPlaceholder(current)) restore.push({ file, route: "/" + path.relative(path.join(root, "site"), file).split(path.sep).join("/") });
+  const route = "/" + path.relative(path.join(root, "site"), file).split(path.sep).join("/");
+  if (isPlaceholder(current, route)) restore.push({ file, route });
 }
 console.log("Tracking-template placeholders found:", restore.length);
 let restoredPages = 0, failedPages = 0;
