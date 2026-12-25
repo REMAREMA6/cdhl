@@ -43,6 +43,34 @@ export default{async fetch(req,env){
     u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/adt/FR.json';
     return env.ASSETS.fetch(new Request(u,req));
   }
+  if(p==='/fragments/cj-v2/gaq/api/quote' && req.method==='GET'){
+    const marketCountry=(u.searchParams.get('marketCountry')||'FR').toUpperCase();
+    const originCountry=(u.searchParams.get('originCountry')||marketCountry).toUpperCase();
+    const destinationCountry=(u.searchParams.get('destinationCountry')||marketCountry).toUpperCase();
+    const weight=Math.max(0.5,Number(u.searchParams.get('items(0).weight')||1));
+    const domestic=originCountry===destinationCountry;
+    const currencies={FR:'EUR',DE:'EUR',ES:'EUR',IT:'EUR',NL:'EUR',BE:'EUR',GB:'GBP',US:'USD',CA:'CAD'};
+    const currency=currencies[marketCountry]||'EUR';
+    const shippingDate=u.searchParams.get('option.SHIPPING_DATE')||new Date().toISOString().slice(0,10);
+    const deliveryDate=new Date(Date.parse(shippingDate+'T12:00:00Z')+3*864e5).toISOString().slice(0,10);
+    const base=(domestic?27:48)+weight*(domestic?2.5:4.25);
+    const offer=(method,amount,rank)=>({
+      id:'cdhl-'+marketCountry.toLowerCase()+'-'+method.toLowerCase()+'-'+(domestic?'domestic':'international'),
+      key:'EXP_'+(domestic?'DOMESTIC':'INTERNATIONAL')+'_ENDOFDAY_'+method,
+      businessUnit:'EXP',
+      purchaseMethod:method,
+      deliveryType:'ESTIMATED',
+      estimatedDeliveryTime:deliveryDate+'T23:59',
+      estimatedDeliveryTimeDisplayType:'LATEST_END_OF_DAY',
+      cutOffDateTime:shippingDate+'T16:00',
+      price:{currencyCode:currency,tax:'WITH',amount:Number(amount.toFixed(2)),billingAmount:Number(amount.toFixed(2)),billingCurrencyCode:currency},
+      acceptedPaymentMethods:method==='CLICK'?['VISA','MASTERCARD','AMEX']:[],
+      properties:[{key:'OFFER_ENDOFDAY',priority:1,promoted:true},{key:'TRACKING',priority:2,promoted:false}],
+      addOns:[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}],
+      rank
+    });
+    return json({offers:[offer('WALK',base,1),offer('CLICK',base+6,2)]});
+  }
   if(p==='/fragments/cj-v2/gaq/api/postalLocation' && req.method==='GET'){
     const countryCode=(u.searchParams.get('countryCode')||'FR').toUpperCase();
     const city=(u.searchParams.get('city')||'').trim().toUpperCase();
