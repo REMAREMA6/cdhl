@@ -239,7 +239,7 @@ jobs:
                   const smoke = await fetch(origin + '/fragments/cj-v2/gaq/api/quote');
                   const type = smoke.headers.get('content-type') || '';
                   const payload = type.includes('application/json') ? await smoke.json() : null;
-                  result = { status: smoke.status, type, ok: smoke.ok && Array.isArray(payload?.offers) };
+                  result = { status: smoke.status, type, offerCount: payload?.offers?.length ?? 0, hasInitialSet: !!payload?.initialSet, hasMetadata: !!payload?.metadata, ok: smoke.ok && Array.isArray(payload?.offers) && payload.offers.length === 4 && !!payload.initialSet && !!payload.metadata };
                 } catch (error) {
                   result = { ok: false, error: String(error) };
                 }
