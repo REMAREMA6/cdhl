@@ -1,0 +1,15 @@
+name: brand
+on: { push: { branches: [tracking], paths: ['.github/workflows/brand.yml'] } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q fonts-dejavu-extra && pip install -q pillow opencv-python-headless
+      - run: python3 brand.py
+      - run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add -A
+          git commit -qm "Swap the logos printed in the photos" && git push -q

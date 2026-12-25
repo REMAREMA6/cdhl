@@ -1,0 +1,25 @@
+name: tracking
+on: { push: { branches: [tracking], paths: ['.github/workflows/tracking.yml'] } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch missing app chunks
+        run: |
+          d=site/assets/fragments/tt-mf/cd3f1cb/assets
+          for i in 1 2 3; do
+            for f in $(cat $d/*.js | grep -ohE '[A-Za-z0-9_-]+-[A-Za-z0-9_-]{8}\.(js|css)' | sort -u); do
+              [ -s $d/$f ] && continue
+              code=$(curl -sS -o /tmp/f -w '%{http_code}' --max-time 30 "https://www.dhl.com/fragments/tt-mf/cd3f1cb/assets/$f") || code=failed
+              echo "::notice::$f $code"
+              if [ "$code" = 200 ]; then cp /tmp/f $d/$f; fi
+            done
+          done
+      - run: python3 fixpaths.py && python3 new/clean.py
+      - run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add -A
+          git commit -qm "Use the original tracking app with a simulated backend" && git push -q

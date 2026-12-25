@@ -1,0 +1,34 @@
+// Simulated backend for the original tracking app. Same number, same shipment for the day; it advances with real time.
+const L=(c,cc)=>({address:{addressLocality:c,countryCode:cc}});
+const SZ=L('SHENZHEN','CN'),HK=L('HONG KONG','HK'),DX=L('DUBAI','AE'),AC=L('ACCRA','GH');
+const STEPS=[[0,'Shipment picked up',SZ],[9,'Processed at origin facility',SZ],[20,'Export customs cleared',HK],[30,'Departed on flight',HK],[39,'Arrived at transit hub',DX],[52,'Departed transit hub',DX],[63,'Arrived in destination country',AC],[75,'Held for import customs',AC],[99,'Customs cleared',AC],[112,'Out for delivery',AC],[118,'Delivered',AC]];
+function shipment(id){
+  let h=2166136261;for(const c of id)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;
+  const now=Date.now(),day=864e5,start=Math.floor(now/day)*day-(h%144)*36e5;
+  const iso=t=>new Date(t).toISOString().slice(0,19);
+  const events=STEPS.filter(s=>start+s[0]*36e5<=now).map(([hr,text,location])=>({timestamp:iso(start+hr*36e5),location,statusCode:text==='Delivered'?'delivered':'transit',status:text,description:text})).reverse();
+  if(!events.length)events.push({timestamp:iso(now),location:SZ,statusCode:'pre-transit',status:'Shipment information received',description:'Shipment information received'});
+  const s={id,service:'express',origin:SZ,destination:AC,status:events[0],details:{},events};
+  if(events[0].statusCode!=='delivered')s.estimatedTimeOfDelivery=iso(start+118*36e5);
+  return s;
+}
+const LABELS={ETA:'Estimated Delivery',From:'From',To:'To',code:'Tracking Code',destination:'Destination',origin:'Origin',express:'CDHL Express',localTime:'Local time',noTime:'no time given',allShipmentUpdates:'All Shipment Updates',shipmentTimeline:'Shipment Timeline',shipmentDetails:'Shipment Details',moreshipmentdetails:'More Shipment Details',status:'Status',lastUpdated:'Last Update',location:'Location',serviceArea:'Service Area',eventNextStep:'Next Step',eventRemark:'Further Detail',trackingButtonLabel:'Track',trackingHeadline:'Track your shipment',trackingInputText:'Enter your tracking number(s)',trackingErrorText:'Please enter your tracking number(s)',contactCustomerService:'Customer Service',productName:'Service',a11yTrackingResultsContainerH2:'Tracking Results',shipmentNotifications:'Sign up for shipment notifications',statusUpdate:'Status Update'};
+const UI={'ui---copyClose':'Close','ui---copyHidedetails':'Hide details','ui---copyShowdetails':'Show details','ui---copyPrint':'Print','ui---copyPiece':'Piece ID','ui---copyPieces':'Piece IDs'};
+for(const[k,v]of Object.entries(LABELS))UI['ui---labels---'+k]=v;
+const COUNTRIES={CN:'China',HK:'Hong Kong',AE:'United Arab Emirates',GH:'Ghana'};
+const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'application/json','cache-control':'no-store'}});
+export default{async fetch(req,env){
+  const u=new URL(req.url),p=u.pathname;
+  if(p==='/utapi'){
+    const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
+    return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
+  }
+  if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
+  if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
+  if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
+  const r=await env.ASSETS.fetch(req);
+  // pages ask for sized pictures (image_coreimg_80_1197_jpeg); the copy holds one size (image_coreimg_jpeg)
+  const q=p.replace(/_coreimg_\d+_\d+_(jpe?g|png)\//,'_coreimg_$1/');
+  if(q===p||(r.ok&&(r.headers.get('content-type')||'').startsWith('image/')))return r;
+  u.pathname=q;return env.ASSETS.fetch(new Request(u,req));
+}};
