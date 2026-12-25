@@ -1,20 +1,60 @@
 name: deploy
-# Re-upload current site assets after parity fix
-on: { push: { branches: [deploy], paths: ['.github/workflows/deploy.yml'] } }
-permissions: { contents: write }
+# Upload the committed site assets and publish a Cloudflare Pages deployment.
+on:
+  push:
+    branches: [deploy]
+    paths:
+      - .github/workflows/deploy.yml
+  workflow_dispatch:
+permissions:
+  contents: write
 jobs:
-  upload:
+  upload-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - env:
-          CF_PAGES_UPLOAD_JWT: ${{ secrets.CF_UPLOAD_JWT }}
+        with:
+          ref: deploy
+      - name: Obtain short-lived Pages upload token
+        env:
+          PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
+          ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
+        run: |
+          set -euo pipefail
+          BASE="https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4"
+          curl --fail-with-body --silent --show-error --max-time 30 \
+            -H "Authorization: Bearer ${PROXY_SERVICE_KEY}" -H 'Accept: application/json' \
+            "$BASE/accounts/$ACCOUNT_ID/pages/projects/cdhl/upload-token" -o /tmp/upload-token.json
+          jq -e '.success == true and (.result.jwt | length > 0)' /tmp/upload-token.json >/dev/null
+          echo "CF_PAGES_UPLOAD_JWT=$(jq -r '.result.jwt' /tmp/upload-token.json)" >> "$GITHUB_ENV"
+      - name: Upload site assets
+        env:
           CLOUDFLARE_API_TOKEN: unused
           CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
         run: npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
-      - run: |
+      - name: Create production Pages deployment
+        env:
+          PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
+          ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          BASE="https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4"
+          curl --fail-with-body --silent --show-error --max-time 120 \
+            -H "Authorization: Bearer ${PROXY_SERVICE_KEY}" \
+            -F "manifest=$(cat manifest.json)" \
+            -F "branch=main" \
+            -F "commit_hash=$COMMIT_SHA" \
+            -F "commit_message=CDHL parity update" \
+            -F "commit_dirty=false" \
+            "$BASE/accounts/$ACCOUNT_ID/pages/projects/cdhl/deployments" -o /tmp/deployment.json
+          jq -e '.success == true' /tmp/deployment.json >/dev/null
+          jq -r '"Deployment URL: " + .result.url + " | ID: " + .result.id' /tmp/deployment.json
+      - name: Preserve uploaded manifest
+        run: |
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
           git add -f manifest.json
-          git commit -qm "Upload manifest" && git push -q
+          git commit -qm "Update uploaded Pages manifest" || true
+          git push
