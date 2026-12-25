@@ -154,6 +154,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: unused
           CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
         run: |
+          node --check new/_worker.js
           cp new/_worker.js site/_worker.js
           npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
       - name: Exclude the advanced-mode Worker from the static asset manifest
