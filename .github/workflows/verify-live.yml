@@ -56,6 +56,17 @@ jobs:
             test "$actual" = "$expected"
             printf "%s (%s): SHA-384 OK\\n" "$name" "$id"
           ' < /tmp/form-chunks.tsv
+      - name: Verify local simulated business-account configuration
+        run: |
+          set -euo pipefail
+          curl --location --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json' -o /tmp/frequent-shipment.json
+          jq -e '.labels | type == "object" and length > 500' /tmp/frequent-shipment.json >/dev/null
+          echo "Local frequent-shipment configuration: $(jq '.labels | length' /tmp/frequent-shipment.json) labels"
+          curl --location --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
+          grep -F 'window.__cdhlFetchProxyInstalled=true' /tmp/business-account.html >/dev/null
+          echo "Business-account fetch rewrite: installed"
       - name: Diagnose business-account page asset routes
         run: |
           set -euo pipefail
