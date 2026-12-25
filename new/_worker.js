@@ -20,9 +20,6 @@ const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'applicati
 export default{async fetch(req,env){
   const u=new URL(req.url),p=u.pathname;
   if(p==='/ru-ru/home'||p==='/ru-ru/home.html'){
-    return Response.redirect('https://express.dhl.ru/',302);
-  }
-  if(p==='/ru-ru/home.html'){
     return Response.redirect('https://mydhl.express.dhl/ru/ru/home.html',302);
   }
   if(p==='/fr-en/home/tracking/tracking-parcel.html'||p==='/fr-en/home/tracking/tracking-freight.html'){
