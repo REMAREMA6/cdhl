@@ -1,0 +1,24 @@
+name: publish
+on:
+  push:
+    branches: [publish]
+    paths: [.github/workflows/publish.yml]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload files to Cloudflare Pages
+        env:
+          CF_PAGES_UPLOAD_JWT: ${{ secrets.CF_UPLOAD_JWT }}
+        run: npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
+      - name: Save the file list
+        run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add manifest.json
+          git commit -m "Upload manifest"
+          git push
