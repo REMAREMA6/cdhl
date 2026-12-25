@@ -31,6 +31,10 @@ export default{async fetch(req,env){
     u.pathname='/assets/fragments/cj-v2/gaq/api/postalLocation/countries.json';
     return env.ASSETS.fetch(new Request(u,req));
   }
+  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/ots/FR/xbu'){
+    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/ots/FR.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
   if(p==='/fragments/cj-v2/gaq/api/configuration/v2/ots/FR'){
     u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/ots/FR.json';
     return env.ASSETS.fetch(new Request(u,req));
