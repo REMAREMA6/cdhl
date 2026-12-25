@@ -276,12 +276,21 @@ jobs:
             ];
             for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
               for (const check of backendChecks) {
-                const response = await fetch(origin + check.path);
-                const type = response.headers.get('content-type') || '';
-                const payload = type.includes('application/json') ? await response.json() : null;
-                const ok = response.ok && check.valid(payload);
-                console.log('Backend parity smoke test', origin, check.name, JSON.stringify({ status: response.status, type, ok }));
-                if (!ok) throw new Error(check.name + ' failed on ' + origin);
+                let result;
+                for (let attempt = 0; attempt < 12; attempt++) {
+                  try {
+                    const response = await fetch(origin + check.path);
+                    const type = response.headers.get('content-type') || '';
+                    const payload = type.includes('application/json') ? await response.json() : null;
+                    result = { status: response.status, type, ok: response.ok && check.valid(payload) };
+                  } catch (error) {
+                    result = { ok: false, error: String(error) };
+                  }
+                  if (result.ok) break;
+                  await sleep(5000);
+                }
+                console.log('Backend parity smoke test', origin, check.name, JSON.stringify(result));
+                if (!result?.ok) throw new Error(check.name + ' failed on ' + origin);
               }
             }
           })().catch(error => { console.error(error); process.exit(1); });
