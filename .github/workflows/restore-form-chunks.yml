@@ -55,11 +55,20 @@ jobs:
             "https://www.dhl.com/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json" -o "$config_file"
           jq -e '.labels | type == "object" and length > 500' "$config_file" >/dev/null
           echo "Frequent-shipment form labels: $(jq '.labels | length' "$config_file")"
+          api_dir="site/assets/fragments/cj-v2/fs/api"
+          mkdir -p "$api_dir/configuration/v2/fs" "$api_dir/cj/admin/businessLeadConfiguration"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/fragments/cj-v2/fs/api/configuration/v2/fs/FR' -o "$api_dir/configuration/v2/fs/FR.json"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR' -o "$api_dir/cj/admin/businessLeadConfiguration/FR.json"
+          jq -e '.featureToggles.showProduct.PARCEL.uiVersion == 2' "$api_dir/configuration/v2/fs/FR.json" >/dev/null
+          jq -e '.countryCode == "FR" and (.qualifier | length > 0)' "$api_dir/cj/admin/businessLeadConfiguration/FR.json" >/dev/null
+          echo "Business-account API fixtures: both JSON schemas verified"
       - name: Commit restored chunks
         run: |
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add site/assets/fragments/cj-v2/fs/assets/js/chunks site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json
+          git add site/assets/fragments/cj-v2/fs/assets/js/chunks site/assets/fragments/cj-v2/fs/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json
           if git diff --cached --quiet; then
             echo "All lazy-loaded chunks are already present and verified."
           else
