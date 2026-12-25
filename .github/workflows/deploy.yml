@@ -43,6 +43,12 @@ jobs:
           NODE
           export DIR="$dir" BASE="$base" BUILD="123ba40b-93a4-4403-95ae-14ac38f88b12"
           echo "Restoring $(wc -l < /tmp/form-chunks.tsv) SRI-verified chunks."
+          config_file="site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json"
+          mkdir -p "$(dirname "$config_file")"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            "https://www.dhl.com/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json" -o "$config_file"
+          jq -e '.labels | type == "object" and length > 500' "$config_file" >/dev/null
+          echo "Frequent-shipment form labels: $(jq '.labels | length' "$config_file")"
           xargs -P 8 -n 3 bash -c '
             id="$0"; name="$1"; expected="$2"
             file="$DIR/$name.$BUILD.js"
@@ -57,7 +63,7 @@ jobs:
           ' < /tmp/form-chunks.tsv
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add "$dir"
+          git add "$dir" site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json
           if ! git diff --cached --quiet; then
             git commit -m "Restore all SRI-verified business account chunks"
             git push || { git pull --rebase origin deploy && git push; }
