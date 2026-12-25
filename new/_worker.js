@@ -76,7 +76,7 @@ export default{async fetch(req,env){
     const city=(u.searchParams.get('city')||'').trim().toUpperCase();
     const postalCode=(u.searchParams.get('postalCode')||'').trim();
     const names={FR:'FRANCE',GB:'UNITED KINGDOM',DE:'GERMANY',ES:'SPAIN',IT:'ITALY',NL:'NETHERLANDS',BE:'BELGIUM',US:'UNITED STATES',CA:'CANADA'};
-    const postcodeMap={FR:{PARIS:'75001',LYON:'69001',MARSEILLE:'13001',BORDEAUX:'33000',LILLE:'59000',TOULOUSE:'31000',NICE:'06000'},DE:{BERLIN:'10115',MUNICH:'80331',HAMBURG:'20095',FRANKFURT:'60311'},GB:{LONDON:'SW1A 1AA',MANCHESTER:'M1 1AE',BIRMINGHAM:'B1 1AA'},US:{'NEW YORK':'10001',LOS ANGELES:'90012',CHICAGO:'60601'}};
+    const postcodeMap={FR:{PARIS:'75001',LYON:'69001',MARSEILLE:'13001',BORDEAUX:'33000',LILLE:'59000',TOULOUSE:'31000',NICE:'06000'},DE:{BERLIN:'10115',MUNICH:'80331',HAMBURG:'20095',FRANKFURT:'60311'},GB:{LONDON:'SW1A 1AA',MANCHESTER:'M1 1AE',BIRMINGHAM:'B1 1AA'},US:{'NEW YORK':'10001','LOS ANGELES':'90012',CHICAGO:'60601'}};
     const cityByPostcode=Object.entries(postcodeMap[countryCode]||{}).find(([,code])=>code===postalCode)?.[0]||'';
     const resolvedCity=city||cityByPostcode;
     const knownPostcode=(postcodeMap[countryCode]||{})[resolvedCity]||'';
