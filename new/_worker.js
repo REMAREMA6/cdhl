@@ -27,6 +27,14 @@ export default{async fetch(req,env){
   if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
   if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
+  if(p.startsWith('/fragments/cj-v2/fs/assets/js/chunks/')){
+    const upstream=await fetch(new Request('https://www.dhl.com'+p,{method:'GET',headers:{'user-agent':req.headers.get('user-agent')||'Mozilla/5.0'}}));
+    const headers=new Headers(upstream.headers);
+    headers.set('content-type','application/javascript; charset=utf-8');
+    headers.set('cache-control','public, max-age=86400');
+    headers.set('access-control-allow-origin','*');
+    return new Response(upstream.body,{status:upstream.status,headers});
+  }
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
   const r=await env.ASSETS.fetch(req);
   // pages ask for sized pictures (image_coreimg_80_1197_jpeg); the copy holds one size (image_coreimg_jpeg)
