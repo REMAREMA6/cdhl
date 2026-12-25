@@ -58,6 +58,25 @@ jobs:
           jq -e '.featureToggles.showProduct.PARCEL.uiVersion == 2' "$api_dir/configuration/v2/fs/FR.json" >/dev/null
           jq -e '.countryCode == "FR" and (.qualifier | length > 0)' "$api_dir/cj/admin/businessLeadConfiguration/FR.json" >/dev/null
           echo "Business-account API fixtures: both JSON schemas verified"
+          gaq_dir="site/assets/fragments/cj-v2/gaq/api"
+          mkdir -p "$gaq_dir/postalLocation" "$gaq_dir/configuration/v2/ots" "$gaq_dir/configuration/v2/adt"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/fragments/cj-v2/gaq/api/postalLocation/countries' -o "$gaq_dir/postalLocation/countries.json"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/fragments/cj-v2/gaq/api/configuration/v2/ots/FR' -o "$gaq_dir/configuration/v2/ots/FR.json"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/fragments/cj-v2/gaq/api/configuration/v2/adt/FR' -o "$gaq_dir/configuration/v2/adt/FR.json"
+          node - "$gaq_dir" <<'NODE'
+          const fs=require('node:fs'),path=require('node:path'),dir=process.argv[2];
+          const read=p=>JSON.parse(fs.readFileSync(path.join(dir,p),'utf8'));
+          const countries=read('postalLocation/countries.json');
+          const ots=read('configuration/v2/ots/FR.json');
+          const adt=read('configuration/v2/adt/FR.json');
+          if(!Array.isArray(countries)||countries.length<200)throw new Error('Unexpected booking country list');
+          if(!Array.isArray(ots.segments)||!ots.segments.includes('private')||!ots.segments.includes('business'))throw new Error('Invalid FR booking configuration');
+          if(adt.marketCtryCode!=='FR')throw new Error('Invalid FR additional booking configuration');
+          console.log('Ship Now API fixtures verified: '+countries.length+' countries; FR OTS and ADT schemas valid');
+          NODE
           bundle="site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js"
           sed -i 's/EXP:"CDHL Express"/EXP:"DHL Express"/g; s/FRR:"CDHL Freight"/FRR:"DHL Freight"/g; s/how CDHL uses your personal data/how DHL uses your personal data/g' "$bundle"
           sri="$(openssl dgst -sha384 -binary "$bundle" | openssl base64 -A)"
@@ -79,7 +98,7 @@ jobs:
           ' < /tmp/form-chunks.tsv
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add "$dir" site/assets/fragments/cj-v2/fs/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html
+          git add "$dir" site/assets/fragments/cj-v2/fs/api site/assets/fragments/cj-v2/gaq/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html
           if ! git diff --cached --quiet; then
             git commit -m "Restore all SRI-verified business account chunks"
             git push || { git pull --rebase origin deploy && git push; }
