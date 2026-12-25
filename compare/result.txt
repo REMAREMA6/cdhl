@@ -1,0 +1,5 @@
+original failed Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.dhl.com/fr-en/home.html
+Call log:
+  - navigating to "https://www.dhl.com/fr-en/home.html", waiting until "load"
+
+clone 200 CDHL Home - Global Logistics and International Shipping France 5825
