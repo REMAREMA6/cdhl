@@ -21,7 +21,7 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Probe DHL over HTTP/1.1
         run: |
-          curl --http1.1 --location --silent --show-error --max-time 45 -A 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' -o /tmp/dhl-home.html -w 'DHL homepage HTTP %{http_code}; final URL %{url_effective}; bytes %{size_download}\\n' 'https://www.dhl.com/fr-en/home.html' || true
+          curl --http1.1 --location --silent --show-error --connect-timeout 5 --max-time 12 -A 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36' -o /tmp/dhl-home.html -w 'DHL homepage HTTP %{http_code}; final URL %{url_effective}; bytes %{size_download}\\n' 'https://www.dhl.com/fr-en/home.html' || true
       - name: Capture and compare matching DHL/CDHL pages
         run: |
           mkdir -p comparison
