@@ -44,32 +44,64 @@ export default{async fetch(req,env){
     return env.ASSETS.fetch(new Request(u,req));
   }
   if(p==='/fragments/cj-v2/gaq/api/quote' && req.method==='GET'){
-    const marketCountry=(u.searchParams.get('marketCountry')||'FR').toUpperCase();
-    const originCountry=(u.searchParams.get('originCountry')||marketCountry).toUpperCase();
-    const destinationCountry=(u.searchParams.get('destinationCountry')||marketCountry).toUpperCase();
-    const weight=Math.max(0.5,Number(u.searchParams.get('items(0).weight')||1));
+    const get=(key,fallback='')=>u.searchParams.get(key)??fallback;
+    const marketCountry=get('marketCountry','FR').toUpperCase();
+    const originCountry=get('originCountry',marketCountry).toUpperCase();
+    const destinationCountry=get('destinationCountry',marketCountry).toUpperCase();
     const domestic=originCountry===destinationCountry;
+    const language=get('language','en').toLowerCase();
+    const selectedSegment=get('selectedSegment','PRIVATE').toUpperCase();
+    const shippingDate=get('option.SHIPPING_DATE',new Date().toISOString().slice(0,10));
+    const deliveryDate=new Date(Date.parse(shippingDate+'T12:00:00Z')+864e5).toISOString().slice(0,10);
     const currencies={FR:'EUR',DE:'EUR',ES:'EUR',IT:'EUR',NL:'EUR',BE:'EUR',GB:'GBP',US:'USD',CA:'CAD'};
     const currency=currencies[marketCountry]||'EUR';
-    const shippingDate=u.searchParams.get('option.SHIPPING_DATE')||new Date().toISOString().slice(0,10);
-    const deliveryDate=new Date(Date.parse(shippingDate+'T12:00:00Z')+3*864e5).toISOString().slice(0,10);
-    const base=(domestic?27:48)+weight*(domestic?2.5:4.25);
-    const offer=(method,amount,rank)=>({
-      id:'cdhl-'+marketCountry.toLowerCase()+'-'+method.toLowerCase()+'-'+(domestic?'domestic':'international'),
-      key:'EXP_'+(domestic?'DOMESTIC':'INTERNATIONAL')+'_ENDOFDAY_'+method,
-      businessUnit:'EXP',
-      purchaseMethod:method,
-      deliveryType:'ESTIMATED',
-      estimatedDeliveryTime:deliveryDate+'T23:59',
-      estimatedDeliveryTimeDisplayType:'LATEST_END_OF_DAY',
-      cutOffDateTime:shippingDate+'T16:00',
-      price:{currencyCode:currency,tax:'WITH',amount:Number(amount.toFixed(2)),billingAmount:Number(amount.toFixed(2)),billingCurrencyCode:currency},
-      acceptedPaymentMethods:method==='CLICK'?['VISA','MASTERCARD','AMEX']:[],
-      properties:[{key:'OFFER_ENDOFDAY',priority:1,promoted:true},{key:'TRACKING',priority:2,promoted:false}],
-      addOns:[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}],
-      rank
-    });
-    return json({offers:[offer('WALK',base,1),offer('CLICK',base+6,2)]});
+    const quantity=Math.max(1,Math.min(99,Number(get('items(0).quantity','1'))||1));
+    const weight=Math.max(0.1,Number(get('items(0).weight','1'))||1);
+    const dimensions={width:Number(get('items(0).width','15'))||15,height:Number(get('items(0).height','10'))||10,length:Number(get('items(0).length','20'))||20};
+    const unitSystem=get('items(0).unitSystem','METRIC').toUpperCase();
+    const packageCode=get('items(0).packageCode','PACKAGE');
+    const settingsDangerousGoods=get('settingsDangerousGoods','false')==='true';
+    const timestamp=new Date().toISOString();
+    const initialSet={
+      originCountry,destinationCountry,
+      items:[{...dimensions,weight,notStackable:get('items(0).settingsNonStackable','false')==='true',packageCode,palletized:false,quantity,unitSystem}],
+      bu:get('bu','EXP'),
+      destinationCity:get('destinationCity',''),destinationFullZip:get('destinationFullZip',''),
+      destinationUseFallback:get('destinationUseFallback','false')==='true',destinationZip:get('destinationZip',''),
+      language,marketCountry,originCity:get('originCity',''),originFullZip:get('originFullZip',''),
+      originUseFallback:get('originUseFallback','false')==='true',originZip:get('originZip',''),
+      receiverAddressType:get('receiverAddressType','RESIDENTIAL'),receiverType:get('receiverType','CONSUMER'),
+      selectedSegment,senderType:get('senderType','CONSUMER'),settingsDangerousGoods
+    };
+    const hash=value=>{let h=2166136261;for(const ch of value)h=Math.imul(h^ch.charCodeAt(0),16777619)>>>0;return h.toString(16).padStart(8,'0')};
+    const allPayments=['VISA','MASTERCARD','AMEX','PAYPAL','CASH','VISA_ELECTRON','MAESTRO'];
+    const properties=[{key:'OFFER_ENDOFDAY',priority:1,promoted:true},{key:'TRACKING',priority:2,promoted:false},{key:'PROOF',priority:5,promoted:false}];
+    const internationalKey='EXP_INTERNATIONAL_ENDOFDAY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NONDOC');
+    const easyKey='EXP_EASY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NON_DOC');
+    const domesticKey='EXP_DOMESTIC_ENDOFDAY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NONDOC');
+    const base=domestic?34.5+weight*2.75:69.35+weight*2.125;
+    const easy=domestic?42+weight*3:73+weight*2.5;
+    const call=easy+10.6;
+    const uuid=(method,key)=>{const h=hash([marketCountry,originCountry,destinationCountry,shippingDate,weight,method,key].join('|'));return h+'-'+h.slice(0,4)+'-4'+h.slice(1,4)+'-8'+h.slice(2,5)+'-'+h+h.slice(0,4)};
+    const makeOffer=(key,method,amount,paymentOptions,addOns,extra={})=>{
+      const id=uuid(method,key);
+      return {
+        type:'SIMPLE',id,key,addOns,acceptedPaymentMethods:method==='WALK'?[]:allPayments,
+        acceptedPaymentOptions:paymentOptions,businessUnit:get('bu','EXP'),
+        cutOffDateTime:shippingDate+'T16:00',estimatedDeliveryTime:deliveryDate+'T23:59',
+        estimatedDeliveryTimeDisplayType:'LATEST_END_OF_DAY',information:[],literalPaymentMethods:[],
+        ...(method==='CLICK'?{pathToPurchaseLink:'/fr-en/home/book-online.html?cdhlQuote='+id,pathToPurchaseLinkType:'REDBOX_EXPRESS'}:{}),
+        price:{currencyCode:currency,tax:'WITH',amount:Number(amount.toFixed(2)),billingAmount:Number(amount.toFixed(2)),billingCurrencyCode:currency},
+        properties,purchaseMethod:method,rank:0,...extra
+      };
+    };
+    const offers=[
+      makeOffer(domestic?domesticKey:internationalKey,'WALK',base,['ONLINE'],[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}],{locatorLink:'/fr-en/home/customer-service.html'}),
+      makeOffer(easyKey,'WALK',easy,['SERVICEPOINT'],[{key:'INSURANCE'}],{locatorLink:'/fr-en/home/customer-service.html'}),
+      makeOffer(easyKey,'CLICK',easy,['ONLINE'],[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}]),
+      makeOffer(domestic?domesticKey:internationalKey,'CALL',call,['ONLINE'],[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}],{supportContactInformation:{emails:[],phoneNumbers:[{phoneNumber:get('supportPhone','Contact CDHL customer service')} ]}})
+    ];
+    return json({initialSet,metadata:{buildProperties:[],earliestShippingDate:new Date().toISOString().slice(0,10),processingStart:timestamp,processingEnd:new Date(Date.now()+1).toISOString()},offers});
   }
   if(p==='/fragments/cj-v2/gaq/api/postalLocation' && req.method==='GET'){
     const countryCode=(u.searchParams.get('countryCode')||'FR').toUpperCase();
