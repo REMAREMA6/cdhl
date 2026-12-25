@@ -23,6 +23,8 @@ export default{async fetch(req,env){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
     return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
   }
+  // missing fragments must 404; otherwise Pages answers with the homepage and the tracking app pastes it into the page
+  if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
   if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
