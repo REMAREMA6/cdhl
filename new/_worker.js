@@ -26,5 +26,9 @@ export default{async fetch(req,env){
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
   if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
-  return env.ASSETS.fetch(req);
+  const r=await env.ASSETS.fetch(req);
+  // pages ask for sized pictures (image_coreimg_80_1197_jpeg); the copy holds one size (image_coreimg_jpeg)
+  const q=p.replace(/_coreimg_\d+_\d+_(jpe?g|png)\//,'_coreimg_$1/');
+  if(q===p||(r.ok&&(r.headers.get('content-type')||'').startsWith('image/')))return r;
+  u.pathname=q;return env.ASSETS.fetch(new Request(u,req));
 }};
