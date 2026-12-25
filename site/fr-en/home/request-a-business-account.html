@@ -6301,6 +6301,41 @@
     }).catch(function(error){console.error('CDHL local label patch failed',error);});
 })();
 </script>
+<script>
+(function(){
+  if(window.__cdhlBrandAndLabelsFix)return;
+  window.__cdhlBrandAndLabelsFix=true;
+  var root=document.getElementById("dhl-redbox-frequent-shipment-v2-v4-139-0");
+  if(!root)return;
+  var labels={};
+  function clean(){
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    var node;
+    while((node=walker.nextNode())){
+      var value=node.nodeValue;
+      value=value.replace(/\\bFS2\\.[A-Za-z0-9_.-]+\\b/g,function(key){return labels[key]||key;});
+      value=value.replace(/\\bDHL\\b/g,"CDHL");
+      if(value!==node.nodeValue)node.nodeValue=value;
+    }
+    root.querySelectorAll("[aria-label],[title],[alt],[placeholder]").forEach(function(el){
+      ["aria-label","title","alt","placeholder"].forEach(function(attr){
+        var value=el.getAttribute(attr);
+        if(value){
+          value=value.replace(/\\bFS2\\.[A-Za-z0-9_.-]+\\b/g,function(key){return labels[key]||key;});
+          value=value.replace(/\\bDHL\\b/g,"CDHL");
+          if(value!==el.getAttribute(attr))el.setAttribute(attr,value);
+        }
+      });
+    });
+  }
+  var observer=new MutationObserver(clean);
+  observer.observe(root,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["aria-label","title","alt","placeholder"]});
+  fetch("/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json")
+    .then(function(response){return response.ok?response.json():{};})
+    .then(function(data){labels=data.labels||{};clean();})
+    .catch(clean);
+})();
+</script>
 <script defer="defer" src="../../assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js" integrity="sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7" crossorigin="anonymous"></script>
         
     
