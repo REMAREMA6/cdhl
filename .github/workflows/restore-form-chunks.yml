@@ -1,0 +1,45 @@
+name: Restore business-account form chunks
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/restore-form-chunks.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve and verify the missing DHL form chunks
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="site/assets/fragments/cj-v2/fs/assets/js/chunks"
+          mkdir -p "$dir"
+          base="https://www.dhl.com/fragments/cj-v2/fs/assets/js/chunks"
+          declare -A expected=(
+            [bundle-secondary]="0LXGZC294UfPVIG20qr0L+UhwFCijGl+/OtkidyPtdAuNMDIEIzeDL4HrpOL8vPK"
+            [bundle-buspecific]="yFGhGmW/j8Hw3/YiGY99gpdEAUaft981DaH5PF34/l80SlfPeoIB5crQYf1jmQEK"
+          )
+          for name in bundle-secondary bundle-buspecific; do
+            file="$dir/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
+            url="$base/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
+            curl --fail --location --silent --show-error --retry 2 --max-time 30 "$url" -o "$file"
+            actual="$(openssl dgst -sha384 -binary "$file" | openssl base64 -A)"
+            test "$actual" = "${expected[$name]}"
+            printf '%s: verified SHA-384 %s; %s bytes\n' "$name" "$actual" "$(wc -c < "$file")"
+          done
+      - name: Commit restored chunks
+        run: |
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add site/assets/fragments/cj-v2/fs/assets/js/chunks
+          if git diff --cached --quiet; then
+            echo "Both form chunks are already present and verified."
+          else
+            git commit -m "Restore missing business account form chunks"
+            git push
+          fi
