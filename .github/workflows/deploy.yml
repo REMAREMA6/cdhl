@@ -161,6 +161,21 @@ jobs:
           PY
             done <<< "$matches"
           fi
+      - name: Restore placeholder pages from the live DHL source
+        run: |
+          set -euo pipefail
+          node --check scripts/restore-source-pages.mjs
+          node scripts/restore-source-pages.mjs
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add site/fr-en/home site/assets
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore missing DHL page content and assets"
+            git pull --rebase origin deploy
+            git push
+          else
+            echo "No placeholder pages or missing referenced assets needed restoration."
+          fi
       - name: Obtain short-lived Pages upload token
         env:
           PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
