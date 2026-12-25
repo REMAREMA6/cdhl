@@ -33,13 +33,13 @@ jobs:
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --max-time 30 \
-            'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
+            'https://cdhl.pages.dev/assets/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
           grep -F 'sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7' /tmp/business-account.html >/dev/null
           echo "Business-account page: HTTP 200; corrected script integrity present"
       - name: Verify tracking page
         run: |
           set -euo pipefail
           curl --fail --silent --show-error --max-time 30 \
-            'https://cdhl.pages.dev/fr-en/home/tracking.html' -o /tmp/tracking-page.html
+            'https://cdhl.pages.dev/assets/fr-en/home/tracking.html' -o /tmp/tracking-page.html
           grep -qi 'track' /tmp/tracking-page.html
           echo "Tracking page: HTTP 200"
