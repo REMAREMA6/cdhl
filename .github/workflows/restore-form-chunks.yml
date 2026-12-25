@@ -23,8 +23,9 @@ jobs:
           declare -A expected=(
             [bundle-secondary]="0LXGZC294UfPVIG20qr0L+UhwFCijGl+/OtkidyPtdAuNMDIEIzeDL4HrpOL8vPK"
             [bundle-buspecific]="yFGhGmW/j8Hw3/YiGY99gpdEAUaft981DaH5PF34/l80SlfPeoIB5crQYf1jmQEK"
+            [5848]="EOCq1dnyT2mBaLaNvAvOxSeH2OzR5m6XKvMJxavYk1b7/Wy6CSH08mPTlle8bl+u"
           )
-          for name in bundle-secondary bundle-buspecific; do
+          for name in bundle-secondary bundle-buspecific 5848; do
             file="$dir/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
             url="$base/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
             curl --fail --location --silent --show-error --retry 2 --max-time 30 "$url" -o "$file"
