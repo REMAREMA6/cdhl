@@ -21,7 +21,7 @@ if(out){
   addEventListener('click',e=>{const b=e.target.closest('button,input[type=submit]');if(!b||!/^\s*track/i.test(b.textContent||b.value))return;
     for(let n=b;n;n=n.parentElement){const box=[...n.querySelectorAll('input')].find(isBox);if(box){e.preventDefault();e.stopImmediatePropagation();go(box);return}}},true);
 }
-const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice"><rect width="1200" height="600" fill="#c9d6ea"/><path d="M0 460L330 250 560 400 820 180 1200 440V600H0Z" fill="#8fa8cf"/></svg>');
+const PH='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice"><rect width="1200" height="600" fill="#e9e9e9"/><path d="M0 460L330 250 560 400 820 180 1200 440V600H0Z" fill="#d0d0d0"/></svg>');
 const fix=i=>{if(i.tagName==='IMG'&&i.src!==PH){i.removeAttribute('srcset');i.src=PH}};
 addEventListener('error',e=>fix(e.target),true);
 addEventListener('load',()=>document.querySelectorAll('img').forEach(i=>{if(i.complete&&!i.naturalWidth)fix(i)}));
