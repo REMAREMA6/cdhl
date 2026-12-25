@@ -34,6 +34,12 @@ export default{async fetch(req,env){
     return env.ASSETS.fetch(new Request(u,req));
   }
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
+  if(p==='/assets/bLFIq/8oIB1/KSSiBv/dFKo/zwh3/LiNi/ZQQ/RIHwfCSpY'){
+    const asset=await env.ASSETS.fetch(req);
+    const headers=new Headers(asset.headers);
+    headers.set('content-type','text/css; charset=utf-8');
+    return new Response(asset.body,{status:asset.status,headers});
+  }
   const r=await env.ASSETS.fetch(req);
   // pages ask for sized pictures (image_coreimg_80_1197_jpeg); the copy holds one size (image_coreimg_jpeg)
   const q=p.replace(/_coreimg_\d+_\d+_(jpe?g|png)\//,'_coreimg_$1/');
