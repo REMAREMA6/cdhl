@@ -142,28 +142,6 @@ jobs:
             test -s "$ASSET_DIR/$name"
           ' _ {} < /tmp/booking-assets.txt
           echo "Booking and quote illustration assets restored and verified."
-      - name: Locate remaining CDHL Express labels
-        run: |
-          set -euo pipefail
-          matches="$(grep -R -l --binary-files=without-match 'CDHL Express' site || true)"
-          if [ -z "$matches" ]; then
-            echo "No CDHL Express string remains in site assets."
-          else
-            while IFS= read -r file; do
-              python3 - "$file" <<'PY'
-          import sys
-          path=sys.argv[1]
-          try:
-              data=open(path,encoding="utf-8").read()
-          except Exception:
-              raise SystemExit(0)
-          for term in ("CDHL Express","CDHL Freight"):
-              pos=data.find(term)
-              if pos >= 0:
-                  print(f"{path}: {term}: {data[max(0,pos-100):pos+180]}")
-          PY
-            done <<< "$matches"
-          fi
       - name: Restore placeholder pages from the live DHL source
         run: |
           set -euo pipefail
