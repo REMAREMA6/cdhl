@@ -19,6 +19,9 @@ const COUNTRIES={CN:'China',HK:'Hong Kong',AE:'United Arab Emirates',GH:'Ghana'}
 const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'application/json','cache-control':'no-store'}});
 export default{async fetch(req,env){
   const u=new URL(req.url),p=u.pathname;
+  if(p==='/ru-ru/home'||p==='/ru-ru/home.html'){
+    return Response.redirect('https://express.dhl.ru/',302);
+  }
   if(p==='/fr-en/home/tracking/tracking-parcel.html'||p==='/fr-en/home/tracking/tracking-freight.html'){
     return Response.redirect(new URL('/fr-en/home/tracking.html',req.url).toString(),302);
   }
@@ -28,7 +31,7 @@ export default{async fetch(req,env){
   if(p==='/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html'){
     const page=await env.ASSETS.fetch(new Request(new URL('/assets/cdhl-404.html',req.url),req));
     const html=await page.text();
-    return new Response(html,{status:404,headers:page.headers});
+    return new Response(html,{status:404,headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300'}});
   }
   if(p==='/utapi'){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
