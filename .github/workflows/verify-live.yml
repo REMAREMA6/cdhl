@@ -89,6 +89,15 @@ jobs:
               grep -o '<title>[^<]*</title>' "$file" | head -1 || true
             done
           done
+      - name: Verify business-account stylesheet MIME type and label patch
+        run: |
+          set -euo pipefail
+          headers="$(curl --location --silent --show-error --max-time 30 -I 'https://cdhl.pages.dev/assets/bLFIq/8oIB1/KSSiBv/dFKo/zwh3/LiNi/ZQQ/RIHwfCSpY')"
+          printf '%s\\n' "$headers" | grep -i '^content-type: text/css' >/dev/null
+          curl --location --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
+          grep -F 'window.__cdhlLabelPatch=true' /tmp/business-account.html >/dev/null
+          echo "Business-account stylesheet MIME and label patch: OK"
       - name: Verify tracking page
         run: |
           set -euo pipefail
