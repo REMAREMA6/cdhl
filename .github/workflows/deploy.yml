@@ -77,6 +77,17 @@ jobs:
           if(adt.marketCtryCode!=='FR')throw new Error('Invalid FR additional booking configuration');
           console.log('Ship Now API fixtures verified: '+countries.length+' countries; FR OTS and ADT schemas valid');
           NODE
+          book_data="site/content/dhl/fr/fr-en/content-api/book-online-express.data.json"
+          mkdir -p "$(dirname "$book_data")"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            'https://www.dhl.com/content/dhl/fr/fr-en/content-api/book-online-express.data.json' -o "$book_data"
+          node - "$book_data" <<'NODE'
+          const fs=require('node:fs'),data=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));
+          const labels=data.labels||{};
+          if(Object.keys(labels).length<800)throw new Error('Unexpectedly small Ship Now translation dictionary');
+          for(const key of ['ShipmentDetails.As','ShipmentDetails.private','ShipmentDetails.private.Description'])if(typeof labels[key]!=='string')throw new Error('Missing Ship Now translation: '+key);
+          console.log('Ship Now translations verified: '+Object.keys(labels).length+' labels');
+          NODE
           bundle="site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js"
           sed -i 's/EXP:"CDHL Express"/EXP:"DHL Express"/g; s/FRR:"CDHL Freight"/FRR:"DHL Freight"/g; s/how CDHL uses your personal data/how DHL uses your personal data/g' "$bundle"
           sri="$(openssl dgst -sha384 -binary "$bundle" | openssl base64 -A)"
@@ -98,7 +109,7 @@ jobs:
           ' < /tmp/form-chunks.tsv
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add "$dir" site/assets/fragments/cj-v2/fs/api site/assets/fragments/cj-v2/gaq/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html
+          git add "$dir" site/assets/fragments/cj-v2/fs/api site/assets/fragments/cj-v2/gaq/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json site/content/dhl/fr/fr-en/content-api/book-online-express.data.json site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html
           if ! git diff --cached --quiet; then
             git commit -m "Restore all SRI-verified business account chunks"
             git push || { git pull --rebase origin deploy && git push; }
