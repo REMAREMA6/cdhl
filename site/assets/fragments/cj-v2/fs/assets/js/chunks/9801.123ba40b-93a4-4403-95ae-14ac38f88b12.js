@@ -1,0 +1,2 @@
+/*! For license information please see 9801.123ba40b-93a4-4403-95ae-14ac38f88b12.js.LICENSE.txt */
+"use strict";(self.webpackChunkdhl_redbox_frequent_shipment_v2=self.webpackChunkdhl_redbox_frequent_shipment_v2||[]).push([[9801],{9801(e,t,s){s.r(t),s.d(t,{dhl_telemetry:()=>h});var r=s(5681);const h=class{constructor(e){(0,r.r)(this,e),this.enabled=!1,this.debug=!1,this.projectName=null,this.projectRepo=null,this.projectFramework=null}get host(){return(0,r.c)(this)}};h.style=":host{display:none}"}}]);
