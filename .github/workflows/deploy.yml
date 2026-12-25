@@ -273,6 +273,29 @@ jobs:
                 if (!result?.ok) throw new Error('Source page was not restored: ' + check.path + ' on ' + origin);
               }
             }
+            const routeBehaviorChecks = [
+              { path: '/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html', valid: response => response.status === 404 && /404 Page - CDHL/i.test(response.body) },
+              { path: '/fr-en/home/redirect/express/terms-and-conditions.html', valid: response => response.status === 200 && response.url.startsWith('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html') }
+            ];
+            for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
+              for (const check of routeBehaviorChecks) {
+                let result;
+                for (let attempt = 0; attempt < 12; attempt++) {
+                  try {
+                    const response = await fetch(origin + check.path);
+                    const bodyText = await response.text();
+                    result = { status: response.status, url: response.url, title: (bodyText.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i) || [])[1] || '', body: bodyText };
+                    result.ok = check.valid(result);
+                  } catch (error) {
+                    result = { ok: false, error: String(error) };
+                  }
+                  if (result.ok) break;
+                  await sleep(5000);
+                }
+                console.log('Route behaviour smoke test', origin, check.path, JSON.stringify({ status: result?.status, url: result?.url, ok: result?.ok }));
+                if (!result?.ok) throw new Error('Route behaviour mismatch: ' + check.path + ' on ' + origin);
+              }
+            }
             const backendChecks = [
               { name: 'tracking-valid', path: '/utapi?trackingNumber=123456789', valid: p => Array.isArray(p?.shipments) && p.shipments.length === 1 && p.shipments[0].id === '123456789' && Array.isArray(p.shipments[0].events) && p.shipments[0].events.length > 0 },
               { name: 'quote-international', path: '/fragments/cj-v2/gaq/api/quote?marketCountry=FR&originCountry=FR&destinationCountry=GB&originCity=PARIS&originZip=75001&destinationCity=LONDON&destinationZip=SW1A%201AA&language=en&selectedSegment=PRIVATE&receiverAddressType=RESIDENTIAL&receiverType=CONSUMER&senderType=CONSUMER&option.DOCUMENTS=false&option.SHIPPING_DATE=2026-12-29&items(0).weight=2&items(0).height=10&items(0).length=20&items(0).width=15&items(0).quantity=1&items(0).unitSystem=METRIC&items(0).packageCode=PACKAGE', valid: p => p?.initialSet?.originCountry === 'FR' && p?.initialSet?.destinationCountry === 'GB' && Array.isArray(p?.offers) && p.offers.length === 4 && p.offers[0].key === 'EXP_INTERNATIONAL_ENDOFDAY_NONDOC' && p.offers[0].price?.amount === 73.6 },
