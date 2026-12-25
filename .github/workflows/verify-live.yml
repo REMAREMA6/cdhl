@@ -15,17 +15,17 @@ jobs:
       - name: Verify simulated tracking API
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 30 \
+          curl --location --fail --silent --show-error --max-time 30 \
             'https://cdhl.pages.dev/utapi?trackingNumber=123456789' -o /tmp/tracking.json
           jq -e '.shipments | length == 1' /tmp/tracking.json >/dev/null
           jq -r '.shipments[0] | "Tracking API: " + .id + " | status: " + .status.status' /tmp/tracking.json
       - name: Verify localization endpoints
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 30 \
+          curl --location --fail --silent --show-error --max-time 30 \
             'https://cdhl.pages.dev/api/i18n/tracktrace-config-general/en' -o /tmp/labels.json
           jq -e 'has("ui---labels---ETA") and has("ui---labels---trackingHeadline")' /tmp/labels.json >/dev/null
-          curl --fail --silent --show-error --max-time 30 \
+          curl --location --fail --silent --show-error --max-time 30 \
             'https://cdhl.pages.dev/api/i18n/tracktrace-countries/en' -o /tmp/countries.json
           jq -e '.GH == "Ghana" and .CN == "China"' /tmp/countries.json >/dev/null
           echo "Localization endpoints: OK"
@@ -35,7 +35,7 @@ jobs:
           for host in cdhl.pages.dev 272c23f7.cdhl.pages.dev; do
             for path in /fr-en/home/request-a-business-account.html /assets/fr-en/home/request-a-business-account.html; do
               file="/tmp/page-$(echo "$host$path" | tr '/.' '__').html"
-              status=$(curl --silent --show-error --max-time 30 -o "$file" -w '%{http_code}' "https://$host$path")
+              status=$(curl --location --silent --show-error --max-time 30 -o "$file" -w '%{http_code}' "https://$host$path")
               echo "$host$path HTTP $status bytes $(wc -c < "$file")"
               grep -o 'sha384-[^"]*' "$file" | head -3 || true
               grep -o '<title>[^<]*</title>' "$file" | head -1 || true
@@ -44,7 +44,7 @@ jobs:
       - name: Verify tracking page
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 30 \
+          curl --location --fail --silent --show-error --max-time 30 \
             'https://cdhl.pages.dev/fr-en/home/tracking.html' -o /tmp/tracking-page.html
           grep -qi 'track' /tmp/tracking-page.html
           echo "Tracking page: HTTP 200"
