@@ -6292,11 +6292,20 @@
           if(key && typeof labels[key]==='string' && labels[key]){
             node.nodeValue=node.nodeValue.replace(key,labels[key]);
           }
+          var branded=node.nodeValue.replace(/CDHL Express/g,'DHL Express').replace(/CDHL Freight/g,'DHL Freight');
+          if(branded!==node.nodeValue) node.nodeValue=branded;
         }
+        document.querySelectorAll('[aria-label],[title],[alt]').forEach(function(el){
+          ['aria-label','title','alt'].forEach(function(attr){
+            var value=el.getAttribute(attr);
+            if(value) el.setAttribute(attr,value.replace(/CDHL Express/g,'DHL Express').replace(/CDHL Freight/g,'DHL Freight'));
+          });
+        });
       };
-      new MutationObserver(patch).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+      new MutationObserver(patch).observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['aria-label','title','alt']});
       patch();
       window.__cdhlLabelPatch=true;
+      window.__cdhlBrandPatch=true;
     }).catch(function(error){console.error('CDHL local label patch failed',error);});
 })();
 </script>
