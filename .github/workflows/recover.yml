@@ -1,0 +1,31 @@
+name: recover
+on:
+  push:
+    branches: [recover]
+    paths: [.github/workflows/recover.yml]
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the live site
+        run: |
+          wget --recursive --level=inf --page-requisites --adjust-extension \
+            --convert-links --no-host-directories --directory-prefix=site \
+            -e robots=off --timeout=30 --tries=2 --quota=800m \
+            -o wget.log https://cdhl.pages.dev/ || true
+          find site -type f | sed 's/.*\./ext /' | sort | uniq -c
+          echo "files $(find site -type f | wc -l)"; du -sh site
+          grep -c 'ERROR' wget.log || true
+          test -f site/index.html
+      - name: Commit
+        run: |
+          rm wget.log
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add site
+          git commit -m "Recover deployed site from cdhl.pages.dev"
+          git push
