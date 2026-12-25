@@ -23,7 +23,7 @@ if (await fs.stat(path.join(root, "site/fr-en/home.html")).then(() => true).catc
 routes.sort();
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
-const browser = await chromium.launch({ headless: true });
+const browser = await chromium.launch({ headless: true, args: ["--disable-http2"] });
 const contexts = await Promise.all([
   browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 }),
   browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 })
@@ -49,7 +49,8 @@ async function capture(context, url) {
     info = await page.evaluate(() => ({
       title: document.title,
       height: document.documentElement.scrollHeight,
-      brokenImages: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).length
+      brokenImages: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).length,
+      brokenImageUrls: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.currentSrc || i.src).slice(0, 30)
     }));
     screenshot = await page.screenshot({ fullPage: true, animations: "disabled" });
   } catch (e) {
@@ -82,7 +83,7 @@ async function compareRoute(i) {
       }
     }
   }
-  results[i] = { route, dhlStatus: dhl.status, cdhlStatus: cdhl.status, dhlTitle: dhl.info?.title, cdhlTitle: cdhl.info?.title, dhlBrokenImages: dhl.info?.brokenImages, cdhlBrokenImages: cdhl.info?.brokenImages, dhlHeight: dhl.info?.height, cdhlHeight: cdhl.info?.height, sameSize, diffPercent: diff, dhlErrors: dhl.errors, cdhlErrors: cdhl.errors };
+  results[i] = { route, dhlStatus: dhl.status, cdhlStatus: cdhl.status, dhlTitle: dhl.info?.title, cdhlTitle: cdhl.info?.title, dhlBrokenImages: dhl.info?.brokenImages, cdhlBrokenImages: cdhl.info?.brokenImages, cdhlBrokenImageUrls: cdhl.info?.brokenImageUrls, dhlHeight: dhl.info?.height, cdhlHeight: cdhl.info?.height, sameSize, diffPercent: diff, dhlErrors: dhl.errors, cdhlErrors: cdhl.errors };
   console.log("[" + (i + 1) + "/" + routes.length + "] " + route + " DHL=" + dhl.status + " CDHL=" + cdhl.status + " diff=" + diff);
 }
 for (let start = 0; start < routes.length; start += 4) {
