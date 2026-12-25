@@ -1,0 +1,45 @@
+name: Verify CDHL production worker and pages
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/verify-live.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify simulated tracking API
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/utapi?trackingNumber=123456789' -o /tmp/tracking.json
+          jq -e '.shipments | length == 1' /tmp/tracking.json >/dev/null
+          jq -r '.shipments[0] | "Tracking API: " + .id + " | status: " + .status.status' /tmp/tracking.json
+      - name: Verify localization endpoints
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/api/i18n/tracktrace-config-general/en' -o /tmp/labels.json
+          jq -e 'has("ui---labels---ETA") and has("ui---labels---trackingHeadline")' /tmp/labels.json >/dev/null
+          curl --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/api/i18n/tracktrace-countries/en' -o /tmp/countries.json
+          jq -e '.GH == "Ghana" and .CN == "China"' /tmp/countries.json >/dev/null
+          echo "Localization endpoints: OK"
+      - name: Verify business-account page and corrected SRI
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
+          grep -F 'sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7' /tmp/business-account.html >/dev/null
+          echo "Business-account page: HTTP 200; corrected script integrity present"
+      - name: Verify tracking page
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fr-en/home/tracking.html' -o /tmp/tracking-page.html
+          grep -qi 'track' /tmp/tracking-page.html
+          echo "Tracking page: HTTP 200"
