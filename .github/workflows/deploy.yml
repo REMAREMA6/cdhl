@@ -1,5 +1,6 @@
 name: deploy
 # Upload the committed site assets and Pages advanced-mode worker.
+# The Wrangler Pages deploy step below is required: the direct API upload alone does not activate _worker.js.
 on:
   push:
     branches: [deploy]
