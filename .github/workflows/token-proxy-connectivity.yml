@@ -1,4 +1,4 @@
-name: Token Proxy connectivity check
+name: Token Proxy authenticated Cloudflare API check
 on:
   push:
     branches: [main]
@@ -18,15 +18,29 @@ jobs:
           curl --silent --show-error --location --max-time 20 \
             --output /dev/null --write-out 'Proxy root HTTP %{http_code}\n' \
             https://token-proxy-wb30.onrender.com/
-      - name: Check Cloudflare API forwarding route is reachable
+      - name: Verify Cloudflare API through authenticated proxy
+        env:
+          PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
         run: |
           set -euo pipefail
-          status=$(curl --silent --show-error --max-time 20 \
-            --output /tmp/proxy-response.txt --write-out '%{http_code}' \
-            'https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4/user/tokens/verify')
-          echo "Unauthenticated API-route HTTP status: $status"
-          if [ "$status" = "000" ]; then
-            echo "Proxy host could not be reached"
+          if [ -z "${PROXY_SERVICE_KEY:-}" ]; then
+            echo "GitHub Actions secret CLOUDFLARE is empty or unavailable."
             exit 1
           fi
-          echo "HTTP response received from proxy; authenticated verification requires the service key as a GitHub Actions secret."
+          status=$(curl --silent --show-error --max-time 30 \
+            --header "Authorization: Bearer ${PROXY_SERVICE_KEY}" \
+            --header "Accept: application/json" \
+            --output /tmp/cloudflare-verify.json --write-out '%{http_code}' \
+            'https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4/user/tokens/verify')
+          echo "Authenticated API HTTP status: $status"
+          if [ "$status" != "200" ]; then
+            echo "Authenticated proxy request failed. Response:"
+            cat /tmp/cloudflare-verify.json
+            exit 1
+          fi
+          if ! jq -e '.success == true' /tmp/cloudflare-verify.json >/dev/null; then
+            echo "Cloudflare did not confirm token validity. Response:"
+            cat /tmp/cloudflare-verify.json
+            exit 1
+          fi
+          echo "Cloudflare token verified successfully through the Token Proxy."
