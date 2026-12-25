@@ -83,10 +83,10 @@ const resourceQueue = new Map();
 await runPool(restore, 6, async item => {
   try {
     const response = await fetch(origin + item.route, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
-    if (!response.ok) throw new Error("HTTP " + response.status);
     const source = await response.text();
     const title = source.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "";
-    if (source.length < 20000 || !title || /tracking\s*-\s*dhl/i.test(title)) {
+    const isSource404 = response.status === 404 && /404\s+Page\s*-\s*DHL/i.test(title);
+    if ((!response.ok && !isSource404) || source.length < 20000 || !title || /tracking\s*-\s*dhl/i.test(title)) {
       console.log("SKIP not a real page:", item.route, response.status, source.length, title);
       return;
     }
