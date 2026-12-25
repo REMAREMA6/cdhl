@@ -19,6 +19,13 @@ const COUNTRIES={CN:'China',HK:'Hong Kong',AE:'United Arab Emirates',GH:'Ghana'}
 const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'application/json','cache-control':'no-store'}});
 export default{async fetch(req,env){
   const u=new URL(req.url),p=u.pathname;
+  if(p==='/fr-en/home/redirect/express/terms-and-conditions.html'){
+    return Response.redirect('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html',302);
+  }
+  if(p==='/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html'){
+    const page=await env.ASSETS.fetch(req);
+    return new Response(page.body,{status:404,headers:page.headers});
+  }
   if(p==='/utapi'){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
     return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
