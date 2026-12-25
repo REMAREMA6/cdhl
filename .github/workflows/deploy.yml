@@ -5,6 +5,7 @@ on:
     branches: [deploy]
     paths:
       - .github/workflows/deploy.yml
+      - site/**
   workflow_dispatch:
 permissions:
   contents: write
