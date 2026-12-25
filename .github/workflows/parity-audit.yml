@@ -1,4 +1,5 @@
 name: DHL parity audit
+# Compare the restored CDHL route set with the corresponding live DHL pages.
 on:
   push:
     branches: [deploy]
