@@ -52,7 +52,7 @@ export default{async fetch(req,env){
     const cityByPostcode=Object.entries(postcodeMap[countryCode]||{}).find(([,code])=>code===postalCode)?.[0]||'';
     const resolvedCity=city||cityByPostcode;
     const knownPostcode=(postcodeMap[countryCode]||{})[resolvedCity]||'';
-    const item=resolvedCity?{city:resolvedCity,cityLocalized:resolvedCity,countryCode,countryName:names[countryCode]||countryCode,postalCode:postalCode||knownPostcode}:null;
+    const item=resolvedCity?{city:resolvedCity,cityLocalized:resolvedCity,countryCode,countryName:names[countryCode]||countryCode,postalCode:String(postalCode||knownPostcode||'00000')}:null;
     return json({postalLocationList:item?[item]:[],frequentPostalLocationList:[]});
   }
   if(p==='/fragments/cj-v2/fs/api/configuration/v2/fs/FR'){
