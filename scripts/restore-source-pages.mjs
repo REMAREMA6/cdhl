@@ -69,11 +69,19 @@ function collectResources(html, base) {
   return [...found.values()];
 }
 
-const htmlFiles = (await walk(pagesRoot)).sort();
+const htmlFiles = await walk(pagesRoot);
+const siteRoot = path.join(root, "site");
+const localeHomes = [];
+for (const entry of await fs.readdir(siteRoot, { withFileTypes: true })) {
+  if (!entry.isDirectory() || !/^[a-z]{2}-[a-z]{2}$/.test(entry.name)) continue;
+  const file = path.join(siteRoot, entry.name, "home.html");
+  if (await fs.stat(file).then(() => true).catch(() => false)) localeHomes.push(file);
+}
+const candidates = [...new Set([...htmlFiles, ...localeHomes])].sort();
 const restore = [];
-for (const file of htmlFiles) {
+for (const file of candidates) {
   const current = await fs.readFile(file, "utf8");
-  const route = "/" + path.relative(path.join(root, "site"), file).split(path.sep).join("/");
+  const route = "/" + path.relative(siteRoot, file).split(path.sep).join("/");
   if (isPlaceholder(current, route)) restore.push({ file, route });
 }
 console.log("Tracking-template placeholders found:", restore.length);
@@ -82,8 +90,16 @@ const resourceQueue = new Map();
 
 await runPool(restore, 6, async item => {
   try {
-    const response = await fetch(origin + item.route, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
-    const source = await response.text();
+    let response, source;
+    for (let attempt = 0; attempt < 4; attempt++) {
+      response = await fetch(origin + item.route, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+      if (response.status === 429 && attempt < 3) {
+        await new Promise(resolve => setTimeout(resolve, 2500 * (attempt + 1)));
+        continue;
+      }
+      source = await response.text();
+      break;
+    }
     const title = source.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "";
     const isSource404 = response.status === 404 && /404\s+Page\s*-\s*DHL/i.test(title);
     if ((!response.ok && !isSource404) || source.length < 20000 || !title || /tracking\s*-\s*dhl/i.test(title)) {
@@ -93,7 +109,7 @@ await runPool(restore, 6, async item => {
     const rewritten = source.replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, "CDHL");
     await fs.writeFile(item.file, rewritten);
     restoredPages++;
-    for (const asset of collectResources(source, origin + item.route)) resourceQueue.set(asset.pathname, asset);
+    for (const asset of collectResources(source, response.url || origin + item.route)) resourceQueue.set(asset.pathname, asset);
     console.log("RESTORED", item.route, "=>", title.replace(/\s+/g, " ").trim(), source.length, "bytes");
   } catch (error) {
     failedPages++;
