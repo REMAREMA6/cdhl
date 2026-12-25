@@ -252,7 +252,10 @@ jobs:
             const pageChecks = [
               { path: '/fr-en/home/aerospace-and-industrial-technologies/aerospace.html', title: /Aerospace/i },
               { path: '/fr-en/home/auto-mobility-logistics/case-studies.html', title: /Auto-Mobility Case Studies/i },
-              { path: '/fr-en/home/about-us.html', title: /About Us/i }
+              { path: '/fr-en/home/about-us.html', title: /About Us/i },
+              { path: '/ng-en/home.html', title: /Nigeria/i, lang: 'en-NG' },
+              { path: '/fr-fr/home.html', title: /France/i, lang: 'fr-FR' },
+              { path: '/ae-ar/home.html', title: /الإمارات/i, lang: 'ar-AE' }
             ];
             for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
               for (const check of pageChecks) {
@@ -262,7 +265,7 @@ jobs:
                     const response = await fetch(origin + check.path);
                     const html = await response.text();
                     const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
-                    result = { status: response.status, title, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) };
+                    const lang = (html.match(/<html[^>]+lang=[\"']([^\"']+)/i) || [])[1] || '';\n                    result = { status: response.status, title, lang, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) && (!check.lang || check.lang === lang) };
                   } catch (error) {
                     result = { ok: false, error: String(error) };
                   }
