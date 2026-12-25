@@ -1,6 +1,6 @@
 name: deploy
 # Upload the committed site assets and Pages advanced-mode worker.
-# The Wrangler Pages deploy step below is required: the direct API upload alone does not activate _worker.js.
+# The Worker is sent as the _worker.js field of the deployment API call; Wrangler is only used to upload assets.
 on:
   push:
     branches: [deploy]
@@ -195,12 +195,39 @@ jobs:
               throw new Error('Pages deployment creation failed: HTTP ' + response.status);
             }
             console.log('Deployment URL: ' + body.result.url + ' | ID: ' + body.result.id);
-            const smoke = await fetch(body.result.url + '/fragments/cj-v2/gaq/api/quote');
-            const type = smoke.headers.get('content-type') || '';
-            const payload = type.includes('application/json') ? await smoke.json() : await smoke.text();
-            console.log('Quote API smoke test:', smoke.status, type, JSON.stringify(payload).slice(0, 500));
-            if (!smoke.ok || !type.includes('application/json') || !Array.isArray(payload.offers)) {
-              throw new Error('Advanced-mode Worker is not serving the quote API');
+            // The create call returns while the deployment is still queued, so wait for it to finish.
+            const api = base + '/accounts/' + process.env.ACCOUNT_ID + '/pages/projects/cdhl/deployments/' + body.result.id;
+            const auth = { headers: { Authorization: 'Bearer ' + process.env.PROXY_SERVICE_KEY } };
+            const sleep = ms => new Promise(done => setTimeout(done, ms));
+            let stage;
+            for (let i = 0; i < 60; i++) {
+              const info = await (await fetch(api, auth)).json().catch(() => null);
+              stage = info?.result?.latest_stage;
+              if (stage?.name === 'deploy' && (stage.status === 'success' || stage.status === 'failure')) break;
+              await sleep(5000);
+            }
+            if (stage?.name !== 'deploy' || stage.status !== 'success') {
+              const logs = await (await fetch(api + '/history/logs', auth)).text();
+              console.error(logs);
+              throw new Error('Deployment did not succeed: ' + JSON.stringify(stage));
+            }
+            // A new URL can take a few more seconds to answer, so retry the quote check.
+            for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
+              let result;
+              for (let i = 0; i < 12; i++) {
+                try {
+                  const smoke = await fetch(origin + '/fragments/cj-v2/gaq/api/quote');
+                  const type = smoke.headers.get('content-type') || '';
+                  const payload = type.includes('application/json') ? await smoke.json() : null;
+                  result = { status: smoke.status, type, ok: smoke.ok && Array.isArray(payload?.offers) };
+                } catch (error) {
+                  result = { ok: false, error: String(error) };
+                }
+                if (result.ok) break;
+                await sleep(5000);
+              }
+              console.log('Quote API smoke test', origin, JSON.stringify(result));
+              if (!result.ok) throw new Error('Quote API is not serving offers on ' + origin);
             }
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
