@@ -265,7 +265,8 @@ jobs:
                     const response = await fetch(origin + check.path);
                     const html = await response.text();
                     const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
-                    const lang = (html.match(/<html[^>]+lang=[\"']([^\"']+)/i) || [])[1] || '';\n                    result = { status: response.status, title, lang, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) && (!check.lang || check.lang === lang) };
+                    const lang = (html.match(/<html[^>]+lang=[\"']([^\"']+)/i) || [])[1] || '';
+                    result = { status: response.status, title, lang, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) && (!check.lang || check.lang === lang) };
                   } catch (error) {
                     result = { ok: false, error: String(error) };
                   }
