@@ -189,7 +189,8 @@ jobs:
           NODE
       - name: Deploy advanced-mode Worker with Wrangler through Token Proxy
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE }}
+          CLOUDFLARE_API_TOKEN: unused
+          CLOUDFLARE_API_HEADERS: '{"Authorization":"Bearer ${{ secrets.CLOUDFLARE }}"}'
           CLOUDFLARE_API_BASE_URL: https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4
           CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
           WRANGLER_SEND_METRICS: "false"
