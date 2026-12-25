@@ -83,7 +83,7 @@ const selectorHtml = await fs.readFile(path.join(pagesRoot, "location-selector.h
 const selectorLocales = new Set();
 for (const match of selectorHtml.matchAll(/href=["'][^"']*?\/([a-z]{2}-[a-z]{2})\/home(?:\.html)?/gi)) selectorLocales.add(match[1].toLowerCase());
 // Some markets use a country-cookie URL such as /al-en.html before opening /al-en/home.html.
-for (const match of selectorHtml.matchAll(/<a\\b(?=[^>]*data-cookie=["']country\\|lang["'])[^>]*href=["'][^"']*\\/([a-z]{2}-[a-z]{2})\\.html/gi)) selectorLocales.add(match[1].toLowerCase());
+for (const match of selectorHtml.matchAll(/<a\b(?=[^>]*data-cookie=["']country\|lang["'])[^>]*href=["'][^"']*\/([a-z]{2}-[a-z]{2})\.html/gi)) selectorLocales.add(match[1].toLowerCase());
 for (const locale of selectorLocales) {
   const file = path.join(siteRoot, locale, "home.html");
   if (!localeHomes.includes(file)) localeHomes.push(file);
