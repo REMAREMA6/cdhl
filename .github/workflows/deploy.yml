@@ -284,7 +284,7 @@ jobs:
                   try {
                     const response = await fetch(origin + check.path);
                     const bodyText = await response.text();
-                    result = { status: response.status, url: response.url, title: (bodyText.match(/<title[^>]*>([\\s\\S]*?)<\\/title>/i) || [])[1] || '', body: bodyText };
+                    result = { status: response.status, url: response.url, title: (bodyText.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1] || '', body: bodyText };
                     result.ok = check.valid(result);
                   } catch (error) {
                     result = { ok: false, error: String(error) };
