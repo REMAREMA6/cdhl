@@ -161,7 +161,7 @@ jobs:
           node <<'NODE'
           const fs = require('node:fs');
           const manifest = JSON.parse(fs.readFileSync('manifest.json', 'utf8'));
-          const removed = Object.keys(manifest).filter(key => key.replace(/^\\//, '') === '_worker.js');
+          const removed = Object.keys(manifest).filter(key => key === '_worker.js' || key.endsWith('/_worker.js'));
           for (const key of removed) delete manifest[key];
           fs.writeFileSync('manifest.json', JSON.stringify(manifest));
           console.log('Removed _worker.js from static assets:', removed.length);
