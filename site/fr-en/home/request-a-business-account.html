@@ -6313,16 +6313,16 @@
     var node;
     while((node=walker.nextNode())){
       var value=node.nodeValue;
-      value=value.replace(/\\bFS2\\.[A-Za-z0-9_.-]+\\b/g,function(key){return labels[key]||key;});
-      value=value.replace(/\\bDHL\\b/g,"CDHL");
+      value=value.replace(/\bFS2\.[A-Za-z0-9_.-]+\b/g,function(key){return labels[key]||key;});
+      value=value.replace(/\bDHL\b/g,"CDHL");
       if(value!==node.nodeValue)node.nodeValue=value;
     }
     root.querySelectorAll("[aria-label],[title],[alt],[placeholder]").forEach(function(el){
       ["aria-label","title","alt","placeholder"].forEach(function(attr){
         var value=el.getAttribute(attr);
         if(value){
-          value=value.replace(/\\bFS2\\.[A-Za-z0-9_.-]+\\b/g,function(key){return labels[key]||key;});
-          value=value.replace(/\\bDHL\\b/g,"CDHL");
+          value=value.replace(/\bFS2\.[A-Za-z0-9_.-]+\b/g,function(key){return labels[key]||key;});
+          value=value.replace(/\bDHL\b/g,"CDHL");
           if(value!==el.getAttribute(attr))el.setAttribute(attr,value);
         }
       });
