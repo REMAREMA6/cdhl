@@ -49,6 +49,12 @@ jobs:
             test "$actual" = "$expected"
             printf "%s (%s): verified; %s bytes\n" "$name" "$id" "$(wc -c < "$file")"
           ' < /tmp/form-chunks.tsv
+          config_file="site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json"
+          mkdir -p "$(dirname "$config_file")"
+          curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+            "https://www.dhl.com/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json" -o "$config_file"
+          jq -e '.labels | type == "object" and length > 500' "$config_file" >/dev/null
+          echo "Frequent-shipment form labels: $(jq '.labels | length' "$config_file")"
       - name: Commit restored chunks
         run: |
           git config user.name REMAREMA6
