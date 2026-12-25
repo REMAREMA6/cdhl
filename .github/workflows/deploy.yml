@@ -26,30 +26,41 @@ jobs:
         run: |
           set -euo pipefail
           dir="site/assets/fragments/cj-v2/fs/assets/js/chunks"
-          mkdir -p "$dir"
           base="https://www.dhl.com/fragments/cj-v2/fs/assets/js/chunks"
-          declare -A expected=(
-            [bundle-secondary]="0LXGZC294UfPVIG20qr0L+UhwFCijGl+/OtkidyPtdAuNMDIEIzeDL4HrpOL8vPK"
-            [bundle-buspecific]="yFGhGmW/j8Hw3/YiGY99gpdEAUaft981DaH5PF34/l80SlfPeoIB5crQYf1jmQEK"
-            [9260]="Lrvh69cZmX73mKzsrTUwPsBlExz6tmXrBVYGMLqougIHUpR8ssq5N8fJTsFOvDCb"
-            [9787]="WYylE1TmrpUd6R5lMT0bAlJ0n5It0A5TugH80nmPzVUrKCIJrxRGl00SNe9GkNDT"
-            [5848]="EOCq1dnyT2mBaLaNvAvOxSeH2OzR5m6XKvMJxavYk1b7/Wy6CSH08mPTlle8bl+u"
-            [8703]="cOmwaCk9fVsvoMuQMbIJku2DY/sx8d58pkBsfTltqQjnOGXK4NUh134eudmeLiio"
-          )
-          for name in bundle-secondary bundle-buspecific 9260 9787 5848 8703; do
-            file="$dir/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
-            url="$base/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js"
-            curl --fail --location --silent --show-error --retry 2 --max-time 30 "$url" -o "$file"
-            actual="$(openssl dgst -sha384 -binary "$file" | openssl base64 -A)"
-            test "$actual" = "${expected[$name]}"
-            printf '%s verified (%s bytes)\n' "$name" "$(wc -c < "$file")"
-          done
+          bundle="site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js"
+          mkdir -p "$dir"
+          node - "$bundle" > /tmp/form-chunks.tsv <<'NODE'
+          const fs=require('node:fs');
+          const js=fs.readFileSync(process.argv[2],'utf8');
+          const match=js.match(/a\.sriHashes=\{([^}]+)\}/);
+          if(!match) throw new Error('Cannot find the DHL SRI chunk map');
+          const entries=[...match[1].matchAll(/(\d+):"sha384-([^"]+)"/g)];
+          if(entries.length<50) throw new Error('Unexpectedly small chunk map: '+entries.length);
+          for(const [,id,hash] of entries){
+            const name=id==='6654'?'bundle-secondary':id==='9551'?'bundle-buspecific':id;
+            process.stdout.write([id,name,hash].join('\t')+'\n');
+          }
+          NODE
+          export DIR="$dir" BASE="$base" BUILD="123ba40b-93a4-4403-95ae-14ac38f88b12"
+          echo "Restoring $(wc -l < /tmp/form-chunks.tsv) SRI-verified chunks."
+          xargs -P 8 -n 3 bash -c '
+            id="$0"; name="$1"; expected="$2"
+            file="$DIR/$name.$BUILD.js"
+            actual=""
+            if [ -f "$file" ]; then actual="$(openssl dgst -sha384 -binary "$file" | openssl base64 -A)"; fi
+            if [ "$actual" != "$expected" ]; then
+              curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 "$BASE/$name.$BUILD.js" -o "$file"
+              actual="$(openssl dgst -sha384 -binary "$file" | openssl base64 -A)"
+            fi
+            test "$actual" = "$expected"
+            printf "%s (%s): verified; %s bytes\n" "$name" "$id" "$(wc -c < "$file")"
+          ' < /tmp/form-chunks.tsv
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
           git add "$dir"
           if ! git diff --cached --quiet; then
-            git commit -m "Restore missing business account form chunks"
-            git push
+            git commit -m "Restore all SRI-verified business account chunks"
+            git push || { git pull --rebase origin deploy && git push; }
           fi
       - name: Obtain short-lived Pages upload token
         env:
