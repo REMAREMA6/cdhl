@@ -156,6 +156,16 @@ jobs:
         run: |
           cp new/_worker.js site/_worker.js
           npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
+      - name: Exclude the advanced-mode Worker from the static asset manifest
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const manifest = JSON.parse(fs.readFileSync('manifest.json', 'utf8'));
+          const removed = Object.keys(manifest).filter(key => key.replace(/^\\//, '') === '_worker.js');
+          for (const key of removed) delete manifest[key];
+          fs.writeFileSync('manifest.json', JSON.stringify(manifest));
+          console.log('Removed _worker.js from static assets:', removed.length);
+          NODE
       - name: Create production Pages deployment with simulated backend worker
         env:
           PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
@@ -184,19 +194,15 @@ jobs:
               throw new Error('Pages deployment creation failed: HTTP ' + response.status);
             }
             console.log('Deployment URL: ' + body.result.url + ' | ID: ' + body.result.id);
-            console.log('Worker enabled: ' + body.result.uses_functions);
+            const smoke = await fetch(body.result.url + '/fragments/cj-v2/gaq/api/quote');
+            const type = smoke.headers.get('content-type') || '';
+            const payload = type.includes('application/json') ? await smoke.json() : await smoke.text();
+            console.log('Quote API smoke test:', smoke.status, type, JSON.stringify(payload).slice(0, 500));
+            if (!smoke.ok || !type.includes('application/json') || !Array.isArray(payload.offers)) {
+              throw new Error('Advanced-mode Worker is not serving the quote API');
+            }
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
-      - name: Deploy advanced-mode Worker with Wrangler through Token Proxy
-        env:
-          CLOUDFLARE_API_TOKEN: unused
-          CLOUDFLARE_API_HEADERS: '{"Authorization":"Bearer ${{ secrets.CLOUDFLARE }}"}'
-          CLOUDFLARE_API_BASE_URL: https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4
-          CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
-          WRANGLER_SEND_METRICS: "false"
-        run: |
-          test -f site/_worker.js
-          npx --yes wrangler@4 pages deploy site --project-name cdhl --branch main --commit-message "CDHL simulated backend worker $GITHUB_SHA"
       - name: Preserve uploaded manifest
         continue-on-error: true
         run: |
