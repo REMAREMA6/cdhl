@@ -1,0 +1,32 @@
+name: Token Proxy connectivity check
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/token-proxy-connectivity.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connectivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check proxy host
+        run: |
+          set -euo pipefail
+          curl --silent --show-error --location --max-time 20 \
+            --output /dev/null --write-out 'Proxy root HTTP %{http_code}\n' \
+            https://token-proxy-wb30.onrender.com/
+      - name: Check Cloudflare API forwarding route is reachable
+        run: |
+          set -euo pipefail
+          status=$(curl --silent --show-error --max-time 20 \
+            --output /tmp/proxy-response.txt --write-out '%{http_code}' \
+            'https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4/user/tokens/verify')
+          echo "Unauthenticated API-route HTTP status: $status"
+          if [ "$status" = "000" ]; then
+            echo "Proxy host could not be reached"
+            exit 1
+          fi
+          echo "HTTP response received from proxy; authenticated verification requires the service key as a GitHub Actions secret."
