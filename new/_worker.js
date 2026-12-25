@@ -90,7 +90,8 @@ export default{async fetch(req,env){
         acceptedPaymentOptions:paymentOptions,businessUnit:get('bu','EXP'),
         cutOffDateTime:shippingDate+'T16:00',estimatedDeliveryTime:deliveryDate+'T23:59',
         estimatedDeliveryTimeDisplayType:'LATEST_END_OF_DAY',information:[],literalPaymentMethods:[],
-        ...(method==='CLICK'?{pathToPurchaseLink:'/fr-en/home/book-online.html?cdhlQuote='+id,pathToPurchaseLinkType:'REDBOX_EXPRESS'}:{}),
+        pathToPurchaseLink:'/fragments/cj-v2/gaq/api/purchase/'+(method==='CALL'?'express':'express3')+'?quoteId='+id,
+        ...(method==='CALL'?{}:{pathToPurchaseLinkType:'REDBOX_EXPRESS'}),
         price:{currencyCode:currency,tax:'WITH',amount:Number(amount.toFixed(2)),billingAmount:Number(amount.toFixed(2)),billingCurrencyCode:currency},
         properties,purchaseMethod:method,rank:0,...extra
       };
@@ -101,7 +102,11 @@ export default{async fetch(req,env){
       makeOffer(easyKey,'CLICK',easy,['ONLINE'],[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}]),
       makeOffer(domestic?domesticKey:internationalKey,'CALL',call,['ONLINE'],[{key:'INSURANCE'},{key:'GO_GREEN_PLUS'}],{supportContactInformation:{emails:[],phoneNumbers:[{phoneNumber:get('supportPhone','Contact CDHL customer service')} ]}})
     ];
-    return json({initialSet,metadata:{buildProperties:[],earliestShippingDate:new Date().toISOString().slice(0,10),processingStart:timestamp,processingEnd:new Date(Date.now()+1).toISOString()},offers});
+    return json({initialSet,metadata:{buildProperties:[],earliestShippingDate:new Date().toISOString().slice(0,10),processingStart:timestamp,processingEnd:new Date(Date.now()+1).toISOString()},options:[{key:'DOCUMENTS',type:'boolean',value:get('option.DOCUMENTS','false')},{key:'SHIPPING_DATE',type:'date',value:shippingDate}],staticOffers:[],offers});
+  }
+  if((p==='/fragments/cj-v2/gaq/api/purchase/express3'||p==='/fragments/cj-v2/gaq/api/purchase/express') && req.method==='GET'){
+    const quoteId=u.searchParams.get('quoteId')||'cdhl-quote';
+    return json({status:'SIMULATED',confirmationNumber:'CDHL-'+quoteId.replace(/[^A-Z0-9]/gi,'').slice(0,12).toUpperCase(),quoteId,message:'Quote purchase handoff simulated'});
   }
   if(p==='/fragments/cj-v2/gaq/api/postalLocation' && req.method==='GET'){
     const countryCode=(u.searchParams.get('countryCode')||'FR').toUpperCase();
