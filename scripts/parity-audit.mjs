@@ -36,15 +36,15 @@ async function capture(context, url) {
   page.on("pageerror", e => errors.push(e.message));
   let status = null, screenshot = null, info = null;
   try {
-    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20000 });
     status = response ? response.status() : null;
-    await page.locator("body").waitFor({ timeout: 15000 });
-    await page.waitForTimeout(900);
+    await page.locator("body").waitFor({ timeout: 8000 });
+    await page.waitForTimeout(300);
     const consent = page.getByRole("button", { name: /strictly necessary only/i }).first();
     if (await consent.isVisible().catch(() => false)) await consent.click().catch(() => {});
     await page.evaluate(() => document.fonts.ready);
     await page.evaluate(() => { window.scrollTo(0, document.body.scrollHeight); });
-    await page.waitForTimeout(300);
+    await page.waitForTimeout(120);
     await page.evaluate(() => { window.scrollTo(0, 0); });
     info = await page.evaluate(() => ({
       title: document.title,
@@ -58,7 +58,7 @@ async function capture(context, url) {
   await page.close();
   return { status, screenshot, info, errors };
 }
-for (let i = 0; i < routes.length; i++) {
+async function compareRoute(i) {
   const route = routes[i];
   const pair = await Promise.all([
     capture(contexts[0], "https://www.dhl.com" + route),
@@ -82,8 +82,13 @@ for (let i = 0; i < routes.length; i++) {
       }
     }
   }
-  results.push({ route, dhlStatus: dhl.status, cdhlStatus: cdhl.status, dhlTitle: dhl.info?.title, cdhlTitle: cdhl.info?.title, dhlBrokenImages: dhl.info?.brokenImages, cdhlBrokenImages: cdhl.info?.brokenImages, dhlHeight: dhl.info?.height, cdhlHeight: cdhl.info?.height, sameSize, diffPercent: diff, dhlErrors: dhl.errors, cdhlErrors: cdhl.errors });
+  results[i] = { route, dhlStatus: dhl.status, cdhlStatus: cdhl.status, dhlTitle: dhl.info?.title, cdhlTitle: cdhl.info?.title, dhlBrokenImages: dhl.info?.brokenImages, cdhlBrokenImages: cdhl.info?.brokenImages, dhlHeight: dhl.info?.height, cdhlHeight: cdhl.info?.height, sameSize, diffPercent: diff, dhlErrors: dhl.errors, cdhlErrors: cdhl.errors };
   console.log("[" + (i + 1) + "/" + routes.length + "] " + route + " DHL=" + dhl.status + " CDHL=" + cdhl.status + " diff=" + diff);
+}
+for (let start = 0; start < routes.length; start += 4) {
+  const batch = Array.from({ length: Math.min(4, routes.length - start) }, (_, offset) => compareRoute(start + offset));
+  await Promise.all(batch);
+  await fs.writeFile(path.join(output, "results.json"), JSON.stringify(results.filter(Boolean), null, 2));
 }
 await fs.writeFile(path.join(output, "results.json"), JSON.stringify(results, null, 2));
 const summary = [
