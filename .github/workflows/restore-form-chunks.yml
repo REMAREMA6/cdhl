@@ -64,11 +64,18 @@ jobs:
           jq -e '.featureToggles.showProduct.PARCEL.uiVersion == 2' "$api_dir/configuration/v2/fs/FR.json" >/dev/null
           jq -e '.countryCode == "FR" and (.qualifier | length > 0)' "$api_dir/cj/admin/businessLeadConfiguration/FR.json" >/dev/null
           echo "Business-account API fixtures: both JSON schemas verified"
+          bundle="site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js"
+          sed -i 's/EXP:"CDHL Express"/EXP:"DHL Express"/g; s/FRR:"CDHL Freight"/FRR:"DHL Freight"/g; s/how CDHL uses your personal data/how DHL uses your personal data/g' "$bundle"
+          sri="$(openssl dgst -sha384 -binary "$bundle" | openssl base64 -A)"
+          for page in site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html; do
+            sed -i "/bundle_123ba40b/s|integrity=\"sha384-[^\"]*\"|integrity=\"sha384-$sri\"|" "$page"
+          done
+          echo "DHL form bundle SRI refreshed: sha384-$sri"
       - name: Commit restored chunks
         run: |
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
-          git add site/assets/fragments/cj-v2/fs/assets/js/chunks site/assets/fragments/cj-v2/fs/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json
+          git add site/assets/fragments/cj-v2/fs/assets/js/chunks site/assets/fragments/cj-v2/fs/api site/content/dhl/fr/fr-en/content-api/frequent-shipment.data.json site/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js site/fr-en/home/request-a-business-account.html site/assets/fr-en/home/request-a-business-account.html
           if git diff --cached --quiet; then
             echo "All lazy-loaded chunks are already present and verified."
           else
