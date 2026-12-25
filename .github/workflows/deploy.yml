@@ -152,7 +152,9 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: unused
           CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
-        run: npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
+        run: |
+          cp new/_worker.js site/_worker.js
+          npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
       - name: Create production Pages deployment with simulated backend worker
         env:
           PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
@@ -165,7 +167,7 @@ jobs:
             const base = 'https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4';
             const form = new FormData();
             form.set('manifest', fs.readFileSync('manifest.json', 'utf8'));
-            form.set('_worker.js', new Blob([fs.readFileSync('new/_worker.js')], { type: 'application/javascript+module' }), '_worker.js');
+            form.set('_worker.js', new Blob([fs.readFileSync('site/_worker.js')], { type: 'application/javascript+module' }), '_worker.js');
             form.set('branch', 'main');
             form.set('commit_hash', process.env.COMMIT_SHA);
             form.set('commit_message', 'CDHL parity update with simulated backend');
