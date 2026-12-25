@@ -131,14 +131,16 @@ jobs:
           for (const name of unique) console.log(name);
           NODE
           echo "Restoring $(wc -l < /tmp/booking-assets.txt) booking and quote illustrations."
-          while IFS= read -r name; do
+          export ASSET_DIR="$asset_dir"
+          xargs -P 12 -I{} bash -c '
+            name="$1"
             source_name="$name"
             if [[ "$source_name" == CDHL_* ]]; then source_name="DHL_${source_name#CDHL_}"; fi
             curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
               "https://www.dhl.com/fragments/cj-v2/book-online/assets/$source_name" \
-              -o "$asset_dir/$name"
-            test -s "$asset_dir/$name"
-          done < /tmp/booking-assets.txt
+              -o "$ASSET_DIR/$name"
+            test -s "$ASSET_DIR/$name"
+          ' _ {} < /tmp/booking-assets.txt
           echo "Booking and quote illustration assets restored and verified."
       - name: Locate remaining CDHL Express labels
         run: |
