@@ -25,6 +25,14 @@ export default{async fetch(req,env){
   }
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
   if(p.startsWith('/api/i18n/tracktrace-countries/'))return json(COUNTRIES);
+  if(p==='/fragments/cj-v2/fs/api/configuration/v2/fs/FR'){
+    u.pathname='/assets/fragments/cj-v2/fs/api/configuration/v2/fs/FR.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
+  if(p==='/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR'){
+    u.pathname='/assets/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
   const r=await env.ASSETS.fetch(req);
   // pages ask for sized pictures (image_coreimg_80_1197_jpeg); the copy holds one size (image_coreimg_jpeg)
