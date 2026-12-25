@@ -73,7 +73,7 @@ for (let i = 0; i < routes.length; i++) {
       const count = pixelmatch(a.data, b.data, out.data, a.width, a.height, { threshold: 0.12, includeAA: false });
       diff = Number((100 * count / (a.width * a.height)).toFixed(2));
       if (diff >= 5 && saved < 25) {
-        const slug = route.replace(/^\\//, "").replace(/[^a-z0-9]+/gi, "_").slice(0, 90) || "home";
+        const slug = route.split("/").filter(Boolean).join("_").replace(/[^a-z0-9]+/gi, "_").slice(0, 90) || "home";
         await fs.writeFile(path.join(output, slug + "-dhl.png"), dhl.screenshot);
         await fs.writeFile(path.join(output, slug + "-cdhl.png"), cdhl.screenshot);
         await fs.writeFile(path.join(output, slug + "-diff.png"), PNG.sync.write(out));
