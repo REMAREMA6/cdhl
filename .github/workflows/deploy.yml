@@ -115,6 +115,30 @@ jobs:
             git commit -m "Restore all SRI-verified business account chunks"
             git push || { git pull --rebase origin deploy && git push; }
           fi
+      - name: Restore missing booking and quote illustrations
+        shell: bash
+        run: |
+          set -euo pipefail
+          bundle="site/assets/fragments/cj-v2/book-online/assets/main-DFeFayWw.js"
+          asset_dir="site/assets/fragments/cj-v2/book-online/assets"
+          node - "$bundle" > /tmp/booking-assets.txt <<'NODE'
+          const fs = require('node:fs');
+          const js = fs.readFileSync(process.argv[2], 'utf8');
+          const paths = [...js.matchAll(/["'`](\/assets\/fragments\/cj-v2\/book-online\/assets\/[^"'\`]+)["'`]/g)].map(m => m[1].split('/').pop());
+          const unique = [...new Set(paths)];
+          if (unique.length < 20) throw new Error('Unexpectedly small booking illustration list: ' + unique.length);
+          for (const name of unique) console.log(name);
+          NODE
+          echo "Restoring $(wc -l < /tmp/booking-assets.txt) booking and quote illustrations."
+          while IFS= read -r name; do
+            source_name="$name"
+            if [[ "$source_name" == CDHL_* ]]; then source_name="DHL_${source_name#CDHL_}"; fi
+            curl --fail --location --silent --show-error --retry 2 --connect-timeout 10 --max-time 45 \
+              "https://www.dhl.com/fragments/cj-v2/book-online/assets/$source_name" \
+              -o "$asset_dir/$name"
+            test -s "$asset_dir/$name"
+          done < /tmp/booking-assets.txt
+          echo "Booking and quote illustration assets restored and verified."
       - name: Locate remaining CDHL Express labels
         run: |
           set -euo pipefail
