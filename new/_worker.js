@@ -26,8 +26,9 @@ export default{async fetch(req,env){
     return Response.redirect('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html',302);
   }
   if(p==='/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html'){
-    const page=await env.ASSETS.fetch(req);
-    return new Response(page.body,{status:404,headers:page.headers});
+    const page=await env.ASSETS.fetch(new Request(new URL('/assets/cdhl-404.html',req.url),req));
+    const html=await page.text();
+    return new Response(html,{status:404,headers:page.headers});
   }
   if(p==='/utapi'){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
