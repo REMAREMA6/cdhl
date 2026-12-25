@@ -29,7 +29,7 @@ export default{async fetch(req,env){
     return Response.redirect('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html',302);
   }
   if(p==='/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html'){
-    const page=await env.ASSETS.fetch(new Request(new URL('/cdhl-404.html',req.url),req));
+    const page=await env.ASSETS.fetch(new Request(new URL('/assets/cdhl-404.html',req.url)));
     const html=await page.text();
     return new Response(html,{status:404,headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300'}});
   }
