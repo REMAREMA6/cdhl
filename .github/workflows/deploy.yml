@@ -1,5 +1,5 @@
 name: deploy
-# Upload the committed site assets and publish a Cloudflare Pages deployment.
+# Upload the committed site assets and Pages advanced-mode worker.
 on:
   push:
     branches: [deploy]
@@ -33,7 +33,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: unused
           CLOUDFLARE_ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
         run: npx --yes wrangler@4 pages project upload site --output-manifest-path=manifest.json
-      - name: Create production Pages deployment
+      - name: Create production Pages deployment with simulated backend worker
         env:
           PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
           ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
@@ -45,9 +45,10 @@ jobs:
             const base = 'https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4';
             const form = new FormData();
             form.set('manifest', fs.readFileSync('manifest.json', 'utf8'));
+            form.set('_worker.js', new Blob([fs.readFileSync('new/_worker.js')], { type: 'application/javascript+module' }), '_worker.js');
             form.set('branch', 'main');
             form.set('commit_hash', process.env.COMMIT_SHA);
-            form.set('commit_message', 'CDHL parity update');
+            form.set('commit_message', 'CDHL parity update with simulated backend');
             form.set('commit_dirty', 'false');
             const response = await fetch(base + '/accounts/' + process.env.ACCOUNT_ID + '/pages/projects/cdhl/deployments', {
               method: 'POST',
@@ -60,6 +61,7 @@ jobs:
               throw new Error('Pages deployment creation failed: HTTP ' + response.status);
             }
             console.log('Deployment URL: ' + body.result.url + ' | ID: ' + body.result.id);
+            console.log('Worker enabled: ' + body.result.uses_functions);
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
       - name: Preserve uploaded manifest
