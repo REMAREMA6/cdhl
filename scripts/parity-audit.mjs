@@ -19,6 +19,7 @@ async function scan(dir) {
   }
 }
 await scan(baseDir);
+if (await fs.stat(path.join(root, "site/fr-en/home.html")).then(() => true).catch(() => false)) routes.push("/fr-en/home.html");
 routes.sort();
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
