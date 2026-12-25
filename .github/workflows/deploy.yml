@@ -14,7 +14,7 @@ permissions:
   contents: write
 concurrency:
   group: cdhl-pages-deploy
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   upload-and-deploy:
     runs-on: ubuntu-latest
