@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/deploy.yml
       - site/**
+      - new/_worker.js
   workflow_dispatch:
 permissions:
   contents: write
