@@ -56,6 +56,16 @@ jobs:
             test "$actual" = "$expected"
             printf "%s (%s): SHA-384 OK\\n" "$name" "$id"
           ' < /tmp/form-chunks.tsv
+      - name: Verify simulated business-account APIs
+        run: |
+          set -euo pipefail
+          curl --location --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fragments/cj-v2/fs/api/configuration/v2/fs/FR' -o /tmp/fs-config.json
+          jq -e '.featureToggles.showProduct.PARCEL.uiVersion == 2' /tmp/fs-config.json >/dev/null
+          curl --location --fail --silent --show-error --max-time 30 \
+            'https://cdhl.pages.dev/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR' -o /tmp/business-lead-config.json
+          jq -e '.countryCode == "FR" and (.qualifier | length > 0)' /tmp/business-lead-config.json >/dev/null
+          echo "Business-account configuration APIs: valid JSON responses"
       - name: Verify local simulated business-account configuration
         run: |
           set -euo pipefail
