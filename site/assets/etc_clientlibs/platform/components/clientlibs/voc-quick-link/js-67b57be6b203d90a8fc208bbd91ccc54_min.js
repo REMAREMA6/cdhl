@@ -1,0 +1,2 @@
+/*! project: dhl-digital-experience-platform v2026.11.0 | compilation hash: 6c8c6c43354c95b9f135 | timestamp: Tue Nov 10 2026 16:55:20 GMT+0100 (Central European Standard Time) */
+"use strict";(globalThis.webpackChunkdhl_digital_experience_platform=globalThis.webpackChunkdhl_digital_experience_platform||[]).push([[6640],{891:()=>{}},e=>{var l;l=891,e(e.s=l)}]);
