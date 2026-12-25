@@ -253,6 +253,26 @@ jobs:
               console.log('Quote API smoke test', origin, JSON.stringify(result));
               if (!result.ok) throw new Error('Quote API is not serving offers on ' + origin);
             }
+            const backendChecks = [
+              { name: 'tracking-valid', path: '/utapi?trackingNumber=123456789', valid: p => Array.isArray(p?.shipments) && p.shipments.length === 1 && p.shipments[0].id === '123456789' && Array.isArray(p.shipments[0].events) && p.shipments[0].events.length > 0 },
+              { name: 'tracking-empty', path: '/utapi?trackingNumber=BAD', valid: p => Array.isArray(p?.shipments) && p.shipments.length === 0 },
+              { name: 'postal-location', path: '/fragments/cj-v2/gaq/api/postalLocation?countryCode=FR&city=PARIS&postalCode=75001', valid: p => Array.isArray(p?.postalLocationList) && p.postalLocationList.some(x => x.city === 'PARIS' && x.postalCode === '75001') },
+              { name: 'postal-countries', path: '/fragments/cj-v2/gaq/api/postalLocation/countries', valid: p => p && (Array.isArray(p) ? p.length > 0 : Object.keys(p).length > 0) },
+              { name: 'quote-ots-config', path: '/fragments/cj-v2/gaq/api/configuration/v2/ots/FR', valid: p => p && typeof p === 'object' && Object.keys(p).length > 0 },
+              { name: 'quote-adt-config', path: '/fragments/cj-v2/gaq/api/configuration/v2/adt/FR', valid: p => p && typeof p === 'object' && Object.keys(p).length > 0 },
+              { name: 'business-account-config', path: '/fragments/cj-v2/fs/api/configuration/v2/fs/FR', valid: p => p && typeof p === 'object' && Object.keys(p).length > 0 },
+              { name: 'business-lead-config', path: '/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR', valid: p => p && typeof p === 'object' && Object.keys(p).length > 0 }
+            ];
+            for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
+              for (const check of backendChecks) {
+                const response = await fetch(origin + check.path);
+                const type = response.headers.get('content-type') || '';
+                const payload = type.includes('application/json') ? await response.json() : null;
+                const ok = response.ok && check.valid(payload);
+                console.log('Backend parity smoke test', origin, check.name, JSON.stringify({ status: response.status, type, ok }));
+                if (!ok) throw new Error(check.name + ' failed on ' + origin);
+              }
+            }
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
       - name: Preserve uploaded manifest
