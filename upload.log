@@ -1,11 +1,11 @@
 
  ⛅️ wrangler 4.177.0
 ────────────────────
+Uploading... (410/2419)
+Uploading... (1079/2419)
+Uploading... (1749/2419)
+Uploading... (2419/2419)
+✨ Success! Uploaded 2009 files (410 already uploaded) (2.90 sec)
 
-[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNot logged in. Could not authenticate because no credentials were found and the environment is non-interactive. Set a CLOUDFLARE_API_TOKEN environment variable or run `wrangler login` in an interactive terminal first.[0m
-
-  Run `wrangler whoami` to check your current authentication status.
-
-
-🪵  Logs were written to "/home/runner/.config/.wrangler/logs/wrangler-2026-12-25_13-08-16_473.log"
-exit 1
+✨ Upload complete!
+exit 0
