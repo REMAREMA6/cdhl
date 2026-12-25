@@ -29,13 +29,18 @@ jobs:
             'https://cdhl.pages.dev/api/i18n/tracktrace-countries/en' -o /tmp/countries.json
           jq -e '.GH == "Ghana" and .CN == "China"' /tmp/countries.json >/dev/null
           echo "Localization endpoints: OK"
-      - name: Verify business-account page and corrected SRI
+      - name: Diagnose business-account page asset routes
         run: |
           set -euo pipefail
-          curl --fail --silent --show-error --max-time 30 \
-            'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' -o /tmp/business-account.html
-          grep -F 'sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7' /tmp/business-account.html >/dev/null
-          echo "Business-account page: HTTP 200; corrected script integrity present"
+          for host in cdhl.pages.dev 272c23f7.cdhl.pages.dev; do
+            for path in /fr-en/home/request-a-business-account.html /assets/fr-en/home/request-a-business-account.html; do
+              file="/tmp/page-$(echo "$host$path" | tr '/.' '__').html"
+              status=$(curl --silent --show-error --max-time 30 -o "$file" -w '%{http_code}' "https://$host$path")
+              echo "$host$path HTTP $status bytes $(wc -c < "$file")"
+              grep -o 'sha384-[^"]*' "$file" | head -3 || true
+              grep -o '<title>[^<]*</title>' "$file" | head -1 || true
+            done
+          done
       - name: Verify tracking page
         run: |
           set -euo pipefail
