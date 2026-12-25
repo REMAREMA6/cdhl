@@ -42,7 +42,7 @@ async function capture(context, url) {
     await page.waitForTimeout(300);
     const consent = page.getByRole("button", { name: /strictly necessary only/i }).first();
     if (await consent.isVisible().catch(() => false)) await consent.click().catch(() => {});
-    await page.evaluate(() => document.fonts.ready);
+    await Promise.race([page.evaluate(() => document.fonts.ready), page.waitForTimeout(1500)]);
     await page.evaluate(() => { window.scrollTo(0, document.body.scrollHeight); });
     await page.waitForTimeout(120);
     await page.evaluate(() => { window.scrollTo(0, 0); });
@@ -52,7 +52,7 @@ async function capture(context, url) {
       brokenImages: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).length,
       brokenImageUrls: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.currentSrc || i.src).slice(0, 30)
     }));
-    screenshot = await page.screenshot({ fullPage: true, animations: "disabled" });
+    screenshot = await page.screenshot({ fullPage: true, animations: "disabled", timeout: 20000 });
   } catch (e) {
     errors.push(e.message);
   }
