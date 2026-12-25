@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           base='https://cdhl.pages.dev/fragments/cj-v2/fs/assets/js/chunks'
-          for name in bundle-secondary bundle-buspecific 9260 5848; do
+          for name in bundle-secondary bundle-buspecific 9260 9787 5848; do
             file="/tmp/$name.js"
             curl --location --fail --silent --show-error --max-time 30 "$base/$name.123ba40b-93a4-4403-95ae-14ac38f88b12.js" -o "$file"
             actual="$(openssl dgst -sha384 -binary "$file" | openssl base64 -A)"
@@ -41,6 +41,7 @@ jobs:
               bundle-secondary) expected='0LXGZC294UfPVIG20qr0L+UhwFCijGl+/OtkidyPtdAuNMDIEIzeDL4HrpOL8vPK' ;;
               bundle-buspecific) expected='yFGhGmW/j8Hw3/YiGY99gpdEAUaft981DaH5PF34/l80SlfPeoIB5crQYf1jmQEK' ;;
               9260) expected='Lrvh69cZmX73mKzsrTUwPsBlExz6tmXrBVYGMLqougIHUpR8ssq5N8fJTsFOvDCb' ;;
+              9787) expected='WYylE1TmrpUd6R5lMT0bAlJ0n5It0A5TugH80nmPzVUrKCIJrxRGl00SNe9GkNDT' ;;
               5848) expected='EOCq1dnyT2mBaLaNvAvOxSeH2OzR5m6XKvMJxavYk1b7/Wy6CSH08mPTlle8bl+u' ;;
             esac
             test "$actual" = "$expected"
