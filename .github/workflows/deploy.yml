@@ -126,9 +126,17 @@ jobs:
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
       - name: Preserve uploaded manifest
+        continue-on-error: true
         run: |
           git config user.name REMAREMA6
           git config user.email 214837131+REMAREMA6@users.noreply.github.com
           git add -f manifest.json
           git commit -qm "Update uploaded Pages manifest" || true
           git push
+      - name: Archive Pages manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cdhl-pages-manifest
+          path: manifest.json
+          if-no-files-found: warn
