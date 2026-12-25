@@ -77,11 +77,11 @@ export default{async fetch(req,env){
     const allPayments=['VISA','MASTERCARD','AMEX','PAYPAL','CASH','VISA_ELECTRON','MAESTRO'];
     const properties=[{key:'OFFER_ENDOFDAY',priority:1,promoted:true},{key:'TRACKING',priority:2,promoted:false},{key:'PROOF',priority:5,promoted:false}];
     const internationalKey='EXP_INTERNATIONAL_ENDOFDAY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NONDOC');
-    const easyKey='EXP_EASY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NON_DOC');
-    const domesticKey='EXP_DOMESTIC_ENDOFDAY_'+(get('option.DOCUMENTS','false')==='true'?'DOC':'NONDOC');
-    const base=domestic?34.5+weight*2.75:69.35+weight*2.125;
-    const easy=domestic?42+weight*3:73+weight*2.5;
-    const call=easy+10.6;
+    const easyKey=domestic?'EXP_EASY_DOC':'EXP_EASY_NON_DOC';
+    const domesticKey='EXP_DOMESTIC_ENDOFDAY';
+    const base=domestic?22.24+weight*1.5:69.35+weight*2.125;
+    const easy=domestic?26+weight*2.5:73+weight*2.5;
+    const call=easy+(domestic?12.24:10.6);
     const uuid=(method,key)=>{const h=hash([marketCountry,originCountry,destinationCountry,shippingDate,weight,method,key].join('|'));return h+'-'+h.slice(0,4)+'-4'+h.slice(1,4)+'-8'+h.slice(2,5)+'-'+h+h.slice(0,4)};
     const makeOffer=(key,method,amount,paymentOptions,addOns,extra={})=>{
       const id=uuid(method,key);
