@@ -1,0 +1,39 @@
+name: Inspect CDHL Cloudflare Pages project
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/inspect-pages.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: List Cloudflare accounts and Pages projects
+        env:
+          PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
+        run: |
+          set -euo pipefail
+          if [ -z "${PROXY_SERVICE_KEY:-}" ]; then
+            echo "GitHub Actions secret CLOUDFLARE is empty or unavailable."
+            exit 1
+          fi
+          BASE='https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4'
+          curl --fail-with-body --silent --show-error --max-time 30 \
+            -H "Authorization: Bearer ${PROXY_SERVICE_KEY}" -H 'Accept: application/json' \
+            "$BASE/accounts?per_page=50" -o /tmp/accounts.json
+          jq -e '.success == true' /tmp/accounts.json >/dev/null
+          echo '=== CLOUDFLARE ACCOUNTS ==='
+          jq -r '.result[] | [.id, .name] | @tsv' /tmp/accounts.json
+          while IFS= read -r account_id; do
+            [ -n "$account_id" ] || continue
+            echo "=== PAGES PROJECTS FOR ACCOUNT $account_id ==="
+            curl --fail-with-body --silent --show-error --max-time 30 \
+              -H "Authorization: Bearer ${PROXY_SERVICE_KEY}" -H 'Accept: application/json' \
+              "$BASE/accounts/$account_id/pages/projects?per_page=100" -o /tmp/projects.json
+            jq -e '.success == true' /tmp/projects.json >/dev/null
+            jq -r '.result[] | [.name, .subdomain, (.production_branch // ""), (.latest_deployment.url // ""), (.latest_deployment.id // "")] | @tsv' /tmp/projects.json
+          done < <(jq -r '.result[].id' /tmp/accounts.json)
