@@ -275,7 +275,9 @@ jobs:
             }
             const routeBehaviorChecks = [
               { path: '/fr-en/home/global-forwarding/products-and-solutions/international-supply-chain.html', valid: response => response.status === 404 && /404 Page - CDHL/i.test(response.body) },
-              { path: '/fr-en/home/redirect/express/terms-and-conditions.html', valid: response => response.status === 200 && response.url.startsWith('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html') }
+              { path: '/fr-en/home/redirect/express/terms-and-conditions.html', valid: response => response.status === 200 && response.url.startsWith('https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html') },
+              { path: '/fr-en/home/tracking/tracking-parcel.html', valid: response => response.status === 200 && response.url.endsWith('/fr-en/home/tracking.html') },
+              { path: '/fr-en/home/tracking/tracking-freight.html', valid: response => response.status === 200 && response.url.endsWith('/fr-en/home/tracking.html') }
             ];
             for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
               for (const check of routeBehaviorChecks) {
