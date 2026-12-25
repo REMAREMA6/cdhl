@@ -1,0 +1,145 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+
+const root = process.cwd();
+const pagesRoot = path.join(root, "site/fr-en/home");
+const assetsRoot = path.join(root, "site/assets");
+const origin = "https://www.dhl.com";
+const concurrency = 12;
+const maxAssets = 2500;
+const headers = { "user-agent": "Mozilla/5.0 (compatible; CDHLParityRestore/1.0)", "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" };
+
+async function walk(dir) {
+  const out = [];
+  for (const entry of await fs.readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      if (entry.name !== "_jcr_content") out.push(...await walk(full));
+    } else if (entry.isFile() && entry.name.endsWith(".html")) out.push(full);
+  }
+  return out;
+}
+async function runPool(items, limit, fn) {
+  let next = 0;
+  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (true) {
+      const index = next++;
+      if (index >= items.length) return;
+      await fn(items[index], index);
+    }
+  });
+  await Promise.all(workers);
+}
+function isPlaceholder(html) {
+  const canonical = html.match(/<link[^>]+rel=["']canonical["'][^>]+href=["']([^"']+)/i)?.[1] || "";
+  const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "";
+  return /\/fr-en\/home\/tracking\.html(?:$|[?#])/i.test(canonical) && !/\/tracking\.html$/i.test(canonical) &&
+    /tracking\s*-\s*cdhl/i.test(title);
+}
+function resourcePath(value, base) {
+  if (!value || /^(?:data:|blob:|javascript:|mailto:|tel:|#)/i.test(value)) return null;
+  try {
+    const url = new URL(value, base);
+    if (url.hostname !== "www.dhl.com") return null;
+    let pathname = decodeURI(url.pathname);
+    if (!(/^\/content\//.test(pathname) || /^\/etc\.clientlibs\//.test(pathname) || /^\/etc\//.test(pathname))) return null;
+    return { url: url.href, pathname };
+  } catch { return null; }
+}
+function localAssetPath(pathname) {
+  if (pathname.startsWith("/etc.clientlibs/")) pathname = "/etc/clientlibs/" + pathname.slice("/etc.clientlibs/".length);
+  const target = path.resolve(assetsRoot, "." + pathname);
+  if (!target.startsWith(assetsRoot + path.sep)) throw new Error("Unsafe asset path: " + pathname);
+  return target;
+}
+function collectResources(html, base) {
+  const found = new Map();
+  const attr = /\b(?:src|href|poster|data-src|data-original)\s*=\s*(["'])(.*?)\1/gi;
+  for (const match of html.matchAll(attr)) {
+    const item = resourcePath(match[2], base);
+    if (item) found.set(item.pathname, item);
+  }
+  const srcset = /\bsrcset\s*=\s*(["'])(.*?)\1/gi;
+  for (const match of html.matchAll(srcset)) {
+    for (const candidate of match[2].split(",")) {
+      const item = resourcePath(candidate.trim().split(/\s+/)[0], base);
+      if (item) found.set(item.pathname, item);
+    }
+  }
+  return [...found.values()];
+}
+
+const htmlFiles = (await walk(pagesRoot)).sort();
+const restore = [];
+for (const file of htmlFiles) {
+  const current = await fs.readFile(file, "utf8");
+  if (isPlaceholder(current)) restore.push({ file, route: "/" + path.relative(path.join(root, "site"), file).split(path.sep).join("/") });
+}
+console.log("Tracking-template placeholders found:", restore.length);
+let restoredPages = 0, failedPages = 0;
+const resourceQueue = new Map();
+
+await runPool(restore, 6, async item => {
+  try {
+    const response = await fetch(origin + item.route, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const source = await response.text();
+    const title = source.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || "";
+    if (source.length < 20000 || !title || /tracking\s*-\s*dhl/i.test(title)) {
+      console.log("SKIP not a real page:", item.route, response.status, source.length, title);
+      return;
+    }
+    const rewritten = source.replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, "CDHL");
+    await fs.writeFile(item.file, rewritten);
+    restoredPages++;
+    for (const asset of collectResources(source, origin + item.route)) resourceQueue.set(asset.pathname, asset);
+    console.log("RESTORED", item.route, "=>", title.replace(/\s+/g, " ").trim(), source.length, "bytes");
+  } catch (error) {
+    failedPages++;
+    console.log("PAGE FAILED", item.route, error.message);
+  }
+});
+
+const pending = [...resourceQueue.values()].filter(item => {
+  try { return !requireExists(localAssetPath(item.pathname)); } catch { return false; }
+});
+function requireExists(file) {
+  try { return fsSync.statSync(file).isFile(); } catch { return false; }
+}
+
+import fsSync from "node:fs";
+const assetSeen = new Set();
+let restoredAssets = 0, failedAssets = 0;
+const queue = pending.slice(0, maxAssets);
+console.log("Missing source-page assets queued:", queue.length, "of", resourceQueue.size);
+await runPool(queue, concurrency, async item => {
+  if (assetSeen.has(item.pathname)) return;
+  assetSeen.add(item.pathname);
+  const target = localAssetPath(item.pathname);
+  try {
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    const response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    const bytes = Buffer.from(await response.arrayBuffer());
+    if (!bytes.length || bytes.length > 20 * 1024 * 1024) throw new Error("Unexpected asset size: " + bytes.length);
+    await fs.writeFile(target, bytes);
+    restoredAssets++;
+    const type = response.headers.get("content-type") || "";
+    if (type.includes("text/css") || item.pathname.endsWith(".css")) {
+      const css = bytes.toString("utf8");
+      const refs = [...css.matchAll(/url\(\s*(['"]?)(.*?)\1\s*\)|@import\s+(['"])(.*?)\3/gi)];
+      for (const match of refs) {
+        const value = match[2] || match[4];
+        const child = resourcePath(value, item.url);
+        if (!child || resourceQueue.has(child.pathname) || assetSeen.has(child.pathname)) continue;
+        if (resourceQueue.size < maxAssets * 2) resourceQueue.set(child.pathname, child);
+      }
+    }
+    console.log("ASSET", item.pathname, bytes.length);
+  } catch (error) {
+    failedAssets++;
+    console.log("ASSET FAILED", item.pathname, error.message);
+  }
+});
+console.log(JSON.stringify({ restoredPages, failedPages, discoveredAssets: resourceQueue.size, restoredAssets, failedAssets }));
+if (failedPages > 0) console.log("Some page restores were unavailable; the existing pages remain unchanged.");
