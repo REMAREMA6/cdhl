@@ -1,0 +1,19 @@
+name: pictures
+on:
+  push:
+    branches: [pictures]
+permissions:
+  contents: write
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 pictures.py | tee pictures.txt
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add site pictures.txt
+          git commit -m "Restore pictures"
+          git push
