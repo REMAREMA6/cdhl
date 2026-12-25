@@ -1,4 +1,5 @@
 name: deploy
+# Re-upload current site assets after parity fix
 on: { push: { branches: [deploy], paths: ['.github/workflows/deploy.yml'] } }
 permissions: { contents: write }
 jobs:
