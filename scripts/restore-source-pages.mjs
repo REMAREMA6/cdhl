@@ -110,36 +110,39 @@ function requireExists(file) {
 import fsSync from "node:fs";
 const assetSeen = new Set();
 let restoredAssets = 0, failedAssets = 0;
-const queue = pending.slice(0, maxAssets);
-console.log("Missing source-page assets queued:", queue.length, "of", resourceQueue.size);
-await runPool(queue, concurrency, async item => {
-  if (assetSeen.has(item.pathname)) return;
-  assetSeen.add(item.pathname);
-  const target = localAssetPath(item.pathname);
-  try {
-    await fs.mkdir(path.dirname(target), { recursive: true });
-    const response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    const bytes = Buffer.from(await response.arrayBuffer());
-    if (!bytes.length || bytes.length > 20 * 1024 * 1024) throw new Error("Unexpected asset size: " + bytes.length);
-    await fs.writeFile(target, bytes);
-    restoredAssets++;
-    const type = response.headers.get("content-type") || "";
-    if (type.includes("text/css") || item.pathname.endsWith(".css")) {
-      const css = bytes.toString("utf8");
-      const refs = [...css.matchAll(/url\(\s*(['"]?)(.*?)\1\s*\)|@import\s+(['"])(.*?)\3/gi)];
-      for (const match of refs) {
-        const value = match[2] || match[4];
-        const child = resourcePath(value, item.url);
-        if (!child || resourceQueue.has(child.pathname) || assetSeen.has(child.pathname)) continue;
-        if (resourceQueue.size < maxAssets * 2) resourceQueue.set(child.pathname, child);
+console.log("Missing source-page assets queued:", pending.length, "of", resourceQueue.size);
+let batch = pending.slice(0, maxAssets);
+while (batch.length && restoredAssets + failedAssets < maxAssets) {
+  await runPool(batch, concurrency, async item => {
+    if (assetSeen.has(item.pathname)) return;
+    assetSeen.add(item.pathname);
+    const target = localAssetPath(item.pathname);
+    try {
+      await fs.mkdir(path.dirname(target), { recursive: true });
+      const response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const bytes = Buffer.from(await response.arrayBuffer());
+      if (!bytes.length || bytes.length > 20 * 1024 * 1024) throw new Error("Unexpected asset size: " + bytes.length);
+      await fs.writeFile(target, bytes);
+      restoredAssets++;
+      const type = response.headers.get("content-type") || "";
+      if (type.includes("text/css") || item.pathname.endsWith(".css")) {
+        const css = bytes.toString("utf8");
+        const refs = [...css.matchAll(/url\(\s*(['"]?)(.*?)\1\s*\)|@import\s+(['"])(.*?)\3/gi)];
+        for (const match of refs) {
+          const value = match[2] || match[4];
+          const child = resourcePath(value, item.url);
+          if (!child || resourceQueue.has(child.pathname) || assetSeen.has(child.pathname)) continue;
+          if (resourceQueue.size < maxAssets * 2) resourceQueue.set(child.pathname, child);
+        }
       }
+      console.log("ASSET", item.pathname, bytes.length);
+    } catch (error) {
+      failedAssets++;
+      console.log("ASSET FAILED", item.pathname, error.message);
     }
-    console.log("ASSET", item.pathname, bytes.length);
-  } catch (error) {
-    failedAssets++;
-    console.log("ASSET FAILED", item.pathname, error.message);
-  }
-});
+  });
+  batch = [...resourceQueue.values()].filter(item => !assetSeen.has(item.pathname) && !requireExists(localAssetPath(item.pathname))).slice(0, maxAssets - restoredAssets - failedAssets);
+}
 console.log(JSON.stringify({ restoredPages, failedPages, discoveredAssets: resourceQueue.size, restoredAssets, failedAssets }));
 if (failedPages > 0) console.log("Some page restores were unavailable; the existing pages remain unchanged.");
