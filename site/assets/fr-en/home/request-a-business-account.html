@@ -6259,7 +6259,17 @@
                 <div class="c-mf-container--skeleton-grey placeholder"></div>
             </div>
         
-        <div id="dhl-redbox-frequent-shipment-v2-v4-139-0" class="dhl-cj-main dhl-cj-fs"></div><script defer="defer" src="/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js" integrity="sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7" crossorigin="anonymous"></script>
+        <script>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  params.set("mock","1");
+  params.set("leadSubmitMock","1");
+  var next=window.location.pathname+"?"+params.toString()+window.location.hash;
+  var current=window.location.pathname+window.location.search+window.location.hash;
+  if(next!==current)window.history.replaceState(null,"",next);
+})();
+</script>
+<div id="dhl-redbox-frequent-shipment-v2-v4-139-0" class="dhl-cj-main dhl-cj-fs"></div><script defer="defer" src="/assets/fragments/cj-v2/fs/assets/js/bundle_123ba40b-93a4-4403-95ae-14ac38f88b12.js" integrity="sha384-001yXDV/RjG0IfWohYzqNcBe+zvRtce9rSnvNCZGN14FnbTGKuSEqTvEZudWZGn7" crossorigin="anonymous"></script>
         
     
 </div>
