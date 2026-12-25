@@ -1,0 +1,34 @@
+name: DHL parity audit
+on:
+  push:
+    branches: [deploy]
+    paths:
+      - "scripts/parity-audit.mjs"
+      - ".github/workflows/parity-audit.yml"
+      - "site/fr-en/home/**"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare-live-sites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright and image comparison packages
+        run: |
+          npm install --no-save playwright pixelmatch pngjs
+          npx playwright install --with-deps chromium
+      - name: Compare all captured France-English pages
+        run: node scripts/parity-audit.mjs
+      - name: Upload screenshots and report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhl-cdhl-parity-audit
+          path: parity-audit-results/
+          if-no-files-found: warn
+          retention-days: 14
