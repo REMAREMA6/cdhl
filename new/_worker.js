@@ -91,6 +91,10 @@ export default{async fetch(req,env){
     u.pathname='/assets/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR.json';
     return env.ASSETS.fetch(new Request(u,req));
   }
+  if(p.startsWith('/content/')||p.startsWith('/etc/')||p.startsWith('/etc.clientlibs/')){
+    u.pathname='/assets'+(p.startsWith('/etc.clientlibs/')?'/etc/clientlibs/'+p.slice('/etc.clientlibs/'.length):p);
+    return env.ASSETS.fetch(new Request(u,req));
+  }
   if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
   if(p==='/assets/bLFIq/8oIB1/KSSiBv/dFKo/zwh3/LiNi/ZQQ/RIHwfCSpY'){
     const asset=await env.ASSETS.fetch(req);
