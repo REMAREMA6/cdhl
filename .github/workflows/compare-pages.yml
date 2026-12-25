@@ -1,0 +1,107 @@
+name: Compare CDHL pages against DHL
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/compare-pages.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright and image comparison libraries
+        run: |
+          npm install --no-save playwright pixelmatch pngjs
+          npx playwright install --with-deps chromium
+      - name: Capture and compare matching DHL/CDHL pages
+        run: |
+          mkdir -p comparison
+          cat > compare.cjs <<'NODE'
+          const { chromium } = require('playwright');
+          const pixelmatchModule = require('pixelmatch');
+          const pixelmatch = pixelmatchModule.default || pixelmatchModule;
+          const { PNG } = require('pngjs');
+          const fs = require('node:fs');
+          const path = require('node:path');
+
+          const pairs = [
+            { name: 'home', dhl: 'https://www.dhl.com/fr-en/home.html', cdhl: 'https://cdhl.pages.dev/fr-en/home.html' },
+            { name: 'tracking', dhl: 'https://www.dhl.com/fr-en/home/tracking.html', cdhl: 'https://cdhl.pages.dev/fr-en/home/tracking.html' },
+            { name: 'business-account', dhl: 'https://www.dhl.com/fr-en/home/request-a-business-account.html', cdhl: 'https://cdhl.pages.dev/fr-en/home/request-a-business-account.html' }
+          ];
+          const viewports = [
+            { name: 'desktop', width: 1440, height: 900 },
+            { name: 'mobile', width: 390, height: 844 }
+          ];
+
+          (async () => {
+            const browser = await chromium.launch({ headless: true });
+            const report = [];
+            for (const viewport of viewports) {
+              for (const pair of pairs) {
+                const captures = {};
+                for (const [site, url] of [['dhl', pair.dhl], ['cdhl', pair.cdhl]]) {
+                  const page = await browser.newPage({
+                    viewport: { width: viewport.width, height: viewport.height },
+                    deviceScaleFactor: 1,
+                    locale: 'en-GB',
+                    timezoneId: 'Europe/Paris'
+                  });
+                  const failures = [];
+                  page.on('requestfailed', request => failures.push({ url: request.url(), error: request.failure()?.errorText }));
+                  let response;
+                  try {
+                    response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+                    await page.waitForLoadState('networkidle', { timeout: 25000 }).catch(() => {});
+                    await page.evaluate(() => document.fonts.ready);
+                    await page.waitForTimeout(1200);
+                    const file = path.join('comparison', pair.name + '-' + viewport.name + '-' + site + '.png');
+                    await page.screenshot({ path: file, animations: 'disabled' });
+                    captures[site] = {
+                      file,
+                      status: response?.status() ?? null,
+                      finalUrl: page.url(),
+                      title: await page.title(),
+                      failures: failures.slice(0, 10)
+                    };
+                  } catch (error) {
+                    captures[site] = { error: String(error), status: response?.status() ?? null, failures: failures.slice(0, 10) };
+                  }
+                  await page.close();
+                }
+                const row = { page: pair.name, viewport: viewport.name, ...captures };
+                if (captures.dhl?.file && captures.cdhl?.file) {
+                  const a = PNG.sync.read(fs.readFileSync(captures.dhl.file));
+                  const b = PNG.sync.read(fs.readFileSync(captures.cdhl.file));
+                  if (a.width === b.width && a.height === b.height) {
+                    const diff = new PNG({ width: a.width, height: a.height });
+                    const changed = pixelmatch(a.data, b.data, diff.data, a.width, a.height, { threshold: 0.12, includeAA: false });
+                    const diffFile = path.join('comparison', pair.name + '-' + viewport.name + '-diff.png');
+                    fs.writeFileSync(diffFile, PNG.sync.write(diff));
+                    row.diff = { file: diffFile, changedPixels: changed, totalPixels: a.width * a.height, ratio: Number((changed / (a.width * a.height)).toFixed(4)) };
+                  } else {
+                    row.diff = { error: 'Screenshot dimensions differ', dhl: [a.width, a.height], cdhl: [b.width, b.height] };
+                  }
+                }
+                report.push(row);
+                console.log(JSON.stringify(row));
+              }
+            }
+            fs.writeFileSync('comparison/report.json', JSON.stringify(report, null, 2));
+            await browser.close();
+          })().catch(error => { console.error(error); process.exit(1); });
+          NODE
+          node compare.cjs
+      - name: Upload screenshots and pixel-difference report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cdhl-dhl-visual-comparison
+          path: comparison/
+          if-no-files-found: warn
