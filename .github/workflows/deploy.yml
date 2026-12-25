@@ -255,7 +255,8 @@ jobs:
               { path: '/fr-en/home/about-us.html', title: /About Us/i },
               { path: '/ng-en/home.html', title: /Nigeria/i, lang: 'en-NG' },
               { path: '/fr-fr/home.html', title: /France/i, lang: 'fr-FR' },
-              { path: '/ae-ar/home.html', title: /الإمارات/i, lang: 'ar-AE' }
+              { path: '/ae-ar/home.html', title: /الإمارات/i, lang: 'ar-AE' },
+              { path: '/al-en/home.html', title: /Albania/i, lang: 'en-AL' }
             ];
             for (const origin of [body.result.url, 'https://cdhl.pages.dev']) {
               for (const check of pageChecks) {

@@ -77,12 +77,20 @@ for (const entry of await fs.readdir(siteRoot, { withFileTypes: true })) {
   const file = path.join(siteRoot, entry.name, "home.html");
   if (await fs.stat(file).then(() => true).catch(() => false)) localeHomes.push(file);
 }
+// Also discover every locale in DHL's own location selector, including markets
+// that do not yet have a local homepage file in this repository.
+const selectorHtml = await fs.readFile(path.join(pagesRoot, "location-selector.html"), "utf8");
+for (const match of selectorHtml.matchAll(/href=["'][^"']*?\/([a-z]{2}-[a-z]{2})\/home(?:\.html)?/gi)) {
+  const file = path.join(siteRoot, match[1].toLowerCase(), "home.html");
+  if (!localeHomes.includes(file)) localeHomes.push(file);
+}
 const candidates = [...new Set([...htmlFiles, ...localeHomes])].sort();
 const restore = [];
 for (const file of candidates) {
-  const current = await fs.readFile(file, "utf8");
+  const exists = await fs.stat(file).then(() => true).catch(() => false);
+  const current = exists ? await fs.readFile(file, "utf8") : "";
   const route = "/" + path.relative(siteRoot, file).split(path.sep).join("/");
-  if (isPlaceholder(current, route)) restore.push({ file, route });
+  if (!exists || isPlaceholder(current, route)) restore.push({ file, route });
 }
 console.log("Tracking-template placeholders found:", restore.length);
 let restoredPages = 0, failedPages = 0;
