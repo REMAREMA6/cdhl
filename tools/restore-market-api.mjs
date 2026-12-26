@@ -49,9 +49,9 @@ for (const cc of markets) {
 const bookAssets = path.join(site, 'assets/fragments/cj-v2/book-online/assets');
 const flagNames = new Set();
 for (const name of await fs.readdir(bookAssets)) {
-  if (!/\\.(?:js|css)$/i.test(name)) continue;
+  if (!/\.(?:js|css)$/i.test(name)) continue;
   const source = await fs.readFile(path.join(bookAssets, name), 'utf8');
-  for (const match of source.matchAll(/[A-Z]{2}-[A-Za-z0-9_-]+\\.svg/g)) flagNames.add(match[0]);
+  for (const match of source.matchAll(/[A-Z]{2}-[A-Za-z0-9_-]+\.svg/g)) flagNames.add(match[0]);
 }
 for (const name of [...flagNames].sort()) {
   const file = 'fragments/cj-v2/book-online/assets/' + name;
