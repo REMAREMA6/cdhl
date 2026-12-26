@@ -1,0 +1,3319 @@
+{
+  "schemaVersion": 1,
+  "comparedAt": "2026-12-26T09:26:46.602Z",
+  "reference": "crawl/asset-manifest.json",
+  "second": "/tmp/crawl-repro/asset-manifest.json",
+  "verdict": "differences-detected",
+  "deterministic": {
+    "compared": 9132,
+    "identical": 4761,
+    "changedCount": 2263,
+    "missingCount": 2108,
+    "addedCount": 57,
+    "changed": [
+      {
+        "url": "https://dhl.com/",
+        "reference": {
+          "url": "https://dhl.com/",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://dhl.com/",
+          "result": "failed",
+          "status": null,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "timeout",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/Business-mail.png?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/Business-mail.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "20293f9ad69b4a4f34404735bf7dc704df32426f63d447626bc5868a6207dc52",
+          "bytes": 2281,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/Business-mail.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "82ca6d267a74eb582d54805120cb5c7732080bbc1fffa146f5fae3da834c2b96",
+          "bytes": 16987,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/dp-int-teaser-gogreen.jpg?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/dp-int-teaser-gogreen.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "3cb76c41feb9ad7f9a5c41f463cf8413b6a12bb6a6053d256e809b093660ffcc",
+          "bytes": 7222,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/dp-int-teaser-gogreen.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "a07f2bb0dcbe6c4db83057561bd69339a88d7e4b1f715de99783c0f2305707bb",
+          "bytes": 10604,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/european-parcel-delivery.png?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/european-parcel-delivery.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "8b2b39d0d3ea9d089accff04f571e5a7c1b781626d7d72c8c9079d79a46a2c40",
+          "bytes": 1741,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/european-parcel-delivery.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "28cb8b58d29577ebeffecff2cdd2c1324e9444a5633ade3852be662ec8086eb8",
+          "bytes": 6916,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/international-direct-mail.png?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/international-direct-mail.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2ad113c477f963862e5e0e9c927e9992df8073ebab900a89f3cbc4b3f8030cd3",
+          "bytes": 2572,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/international-direct-mail.png?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "8fdc3b4a20dc025ef3ae87a8c5c424a9ac3279140939fee564ca87e165e9f347",
+          "bytes": 11742,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/teaser_packet-ecommerce-calender.jpg?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/teaser_packet-ecommerce-calender.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "3ba69ac816120f2217f1ebaef54e7e5b74962049f2d667a368aeef5c2376a9fe",
+          "bytes": 6940,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dp-int/Business-Customers-Europe/Startseiten/teaser_packet-ecommerce-calender.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "a11667207345a9beb09e61c4f4292c953d0a6b2f8531c9b917df037af6448326",
+          "bytes": 12950,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/H_h/Homepage/dp-teaser-dialogpost-ab.jpg?im=Resize=(348,174)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/H_h/Homepage/dp-teaser-dialogpost-ab.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "5a70f5b186ef6584b38b5122433fd9cd07e7222de073518d54e1a8cc36e2d186",
+          "bytes": 6268,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/H_h/Homepage/dp-teaser-dialogpost-ab.jpg?im=Resize=(348,174)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "72615f5d48e5dce441b99018b43dcd5a2a831020a8716f11ffe2ec29333d8682",
+          "bytes": 7999,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-briefe-ins-ausland-schwarzgelb-380x280.png?im=Resize=(222,167)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-briefe-ins-ausland-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "1c63f058f517f7aa4dec7ce824f2436ef87ad8a6a2d771bfd1b5ba67375e2bc4",
+          "bytes": 1777,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-briefe-ins-ausland-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "6a1d933592deebd4f79694e81f36817ddc1cb3488ec4c0c7d2c43d01d1b1211d",
+          "bytes": 6748,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-grusskarte-schwarzgelb-380x280.png?im=Resize=(222,167)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-grusskarte-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "9533ea61fcb2b00b08303be67f214dd165495591e4c96af23fd65f8c8e88eb25",
+          "bytes": 1065,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-grusskarte-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "6962a0f3fb33675225bc77f546ace340d411d2895ba714c5936b2e6c6ee708c6",
+          "bytes": 3221,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-warentragende-sendung-schwarzgelb-380x280.png?im=Resize=(222,167)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-warentragende-sendung-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2f7016922497e7f0a9240affd40d1531deac85b61d0e3f14092f6f8ae65eca00",
+          "bytes": 1421,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-brief-warentragende-sendung-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "fc74a1822ef64cb9a2d98da1d22983fb253ae1e71dc9fced202c48cdb9743f10",
+          "bytes": 6426,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-business-standortanalyse-schwarzgelb-380x280.png?im=Resize=(222,167)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-business-standortanalyse-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "018944940be55e066d307d230dbe111d7e039eed138904516848dbf883d9546c",
+          "bytes": 2416,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-business-standortanalyse-schwarzgelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "57bcff37b0cb6a53c77285169fbf0757f2f1ce102041e4f3cb079ef746aa31e4",
+          "bytes": 10574,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-paket-paket-paeckchen-schwarz-gelb-380x280.png?im=Resize=(222,167)",
+        "reference": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-paket-paket-paeckchen-schwarz-gelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "65583c9beb37f5e78f6a6f473a1483665cf7eb26f9b58ab6d8aa0122b857d39e",
+          "bytes": 888,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://www.deutschepost.com/.imaging/default/dam/dpag/images/logos-icons/piktogramme/380x280-picture-navi/dp-paket-paket-paeckchen-schwarz-gelb-380x280.png?im=Resize=(222,167)",
+          "result": "verified",
+          "status": 200,
+          "sha256": "9d635c9c82349e52ba4e838632572092c970e4d82356e0846f6b61cf237979d6",
+          "bytes": 1302,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-sustainability-eco-van-women-header-new-image.png",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-sustainability-eco-van-women-header-new-image.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-sustainability-eco-van-women-header-new-image.png",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%204_3/2fglo-sme-hub-banner4.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%204_3/2fglo-sme-hub-banner4.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%204_3/2fglo-sme-hub-banner4.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20auto-mobility-hp-2022-ocean-freight.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20auto-mobility-hp-2022-ocean-freight.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20auto-mobility-hp-2022-ocean-freight.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-energy-hp-solar-feild.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-energy-hp-solar-feild.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-energy-hp-solar-feild.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-engineering-manufacturing-smart-stage.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-engineering-manufacturing-smart-stage.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-engineering-manufacturing-smart-stage.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-technology-focus-topics.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-technology-focus-topics.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-technology-focus-topics.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2fglo-csi-hallway-people-png.png",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2fglo-csi-hallway-people-png.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2fglo-csi-hallway-people-png.png",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20battery-logistics-solutions.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20battery-logistics-solutions.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20battery-logistics-solutions.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20csi-energy-power-our-world-together-banner-image.png",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20csi-energy-power-our-world-together-banner-image.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20csi-energy-power-our-world-together-banner-image.png",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-cranes-sunset.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-cranes-sunset.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-cranes-sunset.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-dhl-plane-loading.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-dhl-plane-loading.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-dhl-plane-loading.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20dhl-express/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20exp-frontdoor-planes-stage-003.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20dhl-express/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20exp-frontdoor-planes-stage-003.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20dhl-express/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20exp-frontdoor-planes-stage-003.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/badges/special-badge.svg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/badges/special-badge.svg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/badges/special-badge.svg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/basic/service.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/basic/service.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/basic/service.jpg",
+          "result": "failed",
+          "status": 404,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-404-not-found",
+          "change": null
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1024.321.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1024.321.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1024.321.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "ab5eea2cbaa2a4a89ffbbeab7ad585b21295c2e0fcbd21c87e9415cce97bd0b4",
+          "bytes": 739324,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1365.428.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1365.428.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1365.428.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "903f776a6e405ce7e4632695d340856fb0fb1da2ca6894fb1e288eb02e2e8ee7",
+          "bytes": 1262728,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2048.642.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2048.642.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2048.642.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f627c7796aaea6b443fd3bdecb08ad80d26fc3c01e64ed132b457a5803f0a357",
+          "bytes": 2655079,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2730.854.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2730.854.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2730.854.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "72fbc96b1807c1f58b518f75aaf59504547fbe3781affdf6c07b43d3534cbc98",
+          "bytes": 4416255,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.3840.1200.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.3840.1200.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.3840.1200.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "72fbc96b1807c1f58b518f75aaf59504547fbe3781affdf6c07b43d3534cbc98",
+          "bytes": 4416255,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1024.321.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1024.321.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1024.321.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "8373a0dd26b79cd99c6e0146217040db24ed891271c5be5a9d732fd5b3e119f9",
+          "bytes": 729041,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1365.428.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1365.428.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1365.428.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "befd03d01742639149766b0bddf2c3f420a551ea88234ba1c11393fe9f990057",
+          "bytes": 1184921,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2048.642.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2048.642.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2048.642.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "a472c58dbdc07f0bb20ff3dc60750e39f55559a8b3a8af73fa0da102d609d747",
+          "bytes": 2343870,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2730.854.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2730.854.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2730.854.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f61eff0f526fab410dbe09fca9b5fb555ef64f632b11a3c09745e0773b3416db",
+          "bytes": 3635269,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.3840.1200.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.3840.1200.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.3840.1200.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f61eff0f526fab410dbe09fca9b5fb555ef64f632b11a3c09745e0773b3416db",
+          "bytes": 3635269,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1024.321.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1024.321.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1024.321.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "22239da9a1444836392e566f1d410c9f243941019ebafe751c9d3496315b988d",
+          "bytes": 966943,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1365.428.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1365.428.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.1365.428.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "0105af6a6470ebdaa97ebc540fda59ee0fd6d9a1055dbed426d1fcdaf7ed3e66",
+          "bytes": 1681716,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2048.642.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2048.642.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2048.642.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "0eb3f8d8536503687679a58c511c8f4179d7b3f625d1625d3806910d56dd2a6f",
+          "bytes": 3640906,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2730.854.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2730.854.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.2730.854.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "3f2fb5ef67e82e09c90868f97a9484abe67d55d4b2079e96dd2a6b75887d84de",
+          "bytes": 6178554,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.3840.1200.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.3840.1200.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/east-asia-core-homepage-banner.web.3840.1200.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "3f2fb5ef67e82e09c90868f97a9484abe67d55d4b2079e96dd2a6b75887d84de",
+          "bytes": 6178554,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1024.321.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1024.321.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1024.321.jpg",
+          "result": "verified",
+          "status": 200,
+          "sha256": "e8d33c7b8a3432167352ce2102eae67d0bebfe0885ec1eef02d534d5f027a5ad",
+          "bytes": 38450,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1365.428.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1365.428.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.1365.428.jpg",
+          "result": "verified",
+          "status": 200,
+          "sha256": "fa300ed3935c81827019e1d9417674b0356c57c9d4b933b7fb9596350da6d75b",
+          "bytes": 59922,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2048.642.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2048.642.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2048.642.jpg",
+          "result": "verified",
+          "status": 200,
+          "sha256": "fdcf81a8f314eb92fd47436f92a8c718052a4e1a561943e767d10ac7f690bb8c",
+          "bytes": 104969,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2730.854.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2730.854.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.2730.854.jpg",
+          "result": "verified",
+          "status": 200,
+          "sha256": "7a0d4639f312fff44dc12778ba40ed2cbc9cec024080348239fa922fbf95a8e8",
+          "bytes": 148731,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.3840.1200.jpg",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.3840.1200.jpg",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/employee-receives-customer-signature-0001.web.3840.1200.jpg",
+          "result": "verified",
+          "status": 200,
+          "sha256": "7a0d4639f312fff44dc12778ba40ed2cbc9cec024080348239fa922fbf95a8e8",
+          "bytes": 148731,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1024.321.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1024.321.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1024.321.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "1372263f04384331a2e14ba9ea70a97d74d7283e79df867c061133811d0e8a50",
+          "bytes": 881464,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1365.428.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1365.428.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.1365.428.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "ecaaaa2cd7ffc1231aad552117ff33b7db8586333552a52501712180743daaec",
+          "bytes": 1514708,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2048.642.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2048.642.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2048.642.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "d5fab94e1cb8079c0a99368b096994a5a7a9a197e68b9d9f74485a4021ad8d1a",
+          "bytes": 3204923,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2730.854.png",
+        "reference": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2730.854.png",
+          "result": "failed",
+          "status": 429,
+          "sha256": null,
+          "bytes": 0,
+          "reason": "http-429-rate-limited",
+          "change": null
+        },
+        "second": {
+          "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/north-america-core-homepage-banner.web.2730.854.png",
+          "result": "verified",
+          "status": 200,
+          "sha256": "8dd3407156ceb0d85ad57bb534ed03bd4a28d635774f5e0ec230711c145e6f09",
+          "bytes": 5307946,
+          "reason": null,
+          "change": "new"
+        }
+      }
+    ],
+    "missing": [
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-k6K6bf3dYAB5dTanXmmzH/storyboard?format=webp&cache-buster=abafb5&__token__=exp=1798360149~acl=/private/videos/-k6K6bf3dYAB5dTanXmmzH/storyboard*~hmac=c666bbd14a0234e74f2bf4c1a021c232cb839c2813d34f16d9edde8fab456acb",
+        "result": "verified",
+        "status": 200,
+        "sha256": "10650ac81b288500cafacc6cf7cf50d8bfa1acdfa76a685f7d0b336da78e3b99",
+        "bytes": 279904,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active?quality=360p&cache-buster=2820b9&__token__=exp=1798360976~acl=/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active*~hmac=1873b66c8fed85cfe3e7a2f18d73a0dcdf16e2c1751523a2477016cf8e5ab70b&file-name=1428332.14415.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f0cc291680594ea6cb843863b83dfd8e98dc3feff807b1b9c9e51cd4173b6571",
+        "bytes": 190120,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active?quality=480p&format=webp&cache-buster=2820b9&__token__=exp=1798360149~acl=/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active*~hmac=bf130724124ce2dea179e8dd2b7bcd5ff27f2cee218a236daca152163f62ac8c&file-name=1428332.14415.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4fff13460bbd150803928e0920dd16275011928a7d86b12e568f7e80c816d60c",
+        "bytes": 71556,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-v-FXrin5KRYDAhPJhBmrt/storyboard?format=webp&cache-buster=c20489&__token__=exp=1798359997~acl=/private/videos/-v-FXrin5KRYDAhPJhBmrt/storyboard*~hmac=0bba04788d9016ec932a7742ec2273cd09dec4c8d932641294c3209022564b7c",
+        "result": "verified",
+        "status": 200,
+        "sha256": "505d9a9b0232db04ef1e9afcb8b0774b20b735a7175f4f0ce79e3427746d9e17",
+        "bytes": 81220,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active?quality=360p&cache-buster=171e92&__token__=exp=1798360802~acl=/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active*~hmac=c1fcb64473729b0c105e114f89f7facd9b15da2b97c2aacbf6e598ec06889020&file-name=1241562.18259.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "52241780f3b15f42128f9f171a5a33d17352a09bdbc6b6859b9bba0212ddbcbf",
+        "bytes": 50128,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active?quality=480p&format=webp&cache-buster=171e92&__token__=exp=1798359997~acl=/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active*~hmac=1d86d6bc6513aed55016adea40dad3bdc63e612bd314c5aeddfa158ab8bd5bd1&file-name=1241562.18259.720p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "aba1523aa86c6b13dcb4c3f489ffe499e2b9cd0fc8d75221e06de059263fe8d8",
+        "bytes": 7674,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1AtD1GZsvBYXNHUKpHDLcz/storyboard?format=webp&cache-buster=0a2b0b&__token__=exp=1798359937~acl=/private/videos/1AtD1GZsvBYXNHUKpHDLcz/storyboard*~hmac=52decce83ee0fa3f5189f0beafc858ccc3340c3cef0e1394f89632e33a77daab",
+        "result": "verified",
+        "status": 200,
+        "sha256": "69d77fe341393c1f765ae83e053f9348742f41b926523517ae378d01e0ddcee5",
+        "bytes": 105362,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active?quality=360p&cache-buster=695f93&__token__=exp=1798360729~acl=/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active*~hmac=2378e46bfa1215304c55e274510045720688475375c40b9aa079ecf8dcd67101&file-name=1270136.3458.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "205b2fe1add4c91e0a93d3fa3100a20c563d8407c0916417ffdc00483db24c22",
+        "bytes": 56758,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active?quality=480p&format=webp&cache-buster=695f93&__token__=exp=1798359937~acl=/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active*~hmac=f79fb7b8a31099069b87cefbffd5ef5af4bafd5e63c1b3772ccd3f68f8587224&file-name=1270136.3458.720p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f615922b25ca6072bbdbd40c7e96dfcdbdbe05d43ce0723875e125ce70207ff1",
+        "bytes": 9752,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dfM2MZetMibFPKj6nLNQc/storyboard?format=webp&cache-buster=a80f08&__token__=exp=1798360268~acl=/private/videos/1dfM2MZetMibFPKj6nLNQc/storyboard*~hmac=c8f17896209b158f6bd189fd3a21ba93a8c2200f5cb9aa57ef31ae15351ce3c6",
+        "result": "verified",
+        "status": 200,
+        "sha256": "50f99842f71e58426af8431204d573c760c0d032c1daf7a2c9b670d34e58cbb5",
+        "bytes": 215178,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active?quality=360p&cache-buster=b06d5c&__token__=exp=1798361115~acl=/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active*~hmac=0b5c4b58740151354a3a8202d95d5119d6626b43257701eca4150bbd1c206b2a&file-name=1043915.28332.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "b3b9ee2e093b0b51c7c035112467bfb0d22c797287219aec75e53ac660ad6963",
+        "bytes": 78954,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active?quality=480p&format=webp&cache-buster=b06d5c&__token__=exp=1798360268~acl=/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active*~hmac=f6488a8a35e19615d4e063015219d4fdd27b1b99e6d9a2cd51e9806c6756153d&file-name=1043915.28332.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "a94a420b58abf05dd104e314935f8627c4176a4a026f31ba4496c20be9836f42",
+        "bytes": 10440,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dxMhfxGDXpjWVGUYgQHvx/storyboard?format=webp&cache-buster=bae81c&__token__=exp=1798360160~acl=/private/videos/1dxMhfxGDXpjWVGUYgQHvx/storyboard*~hmac=440c87ea152ebacf11d2dc530b459711f6c4bf57bab79fee2ecfc503f9483533",
+        "result": "verified",
+        "status": 200,
+        "sha256": "50a94d060950cd4760d86681222db7ba8d6f55f3a075987c7bb0787dbe8e269a",
+        "bytes": 208450,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active?quality=360p&cache-buster=06895d&__token__=exp=1798360989~acl=/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active*~hmac=265a82d0d9a79f94102b3597fcb3387bd474ec34c9458d6003791d828f07f787&file-name=1628330.2375.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5bbc431a6dc4d0ef61b2b67b8318ea72ae0263d2f6427356a7f9214ff24ce5b9",
+        "bytes": 44827,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active?quality=480p&format=webp&cache-buster=06895d&__token__=exp=1798360160~acl=/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active*~hmac=4e73ac2edb48386f03c274ad2ddb4e9a20e587a87de5e83d11316c8b25e23687&file-name=1628330.2375.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "3dc08aff6d4eca5f050545ab77c87bc1754941b743cf4eb9a9c5b1c2dc7034ab",
+        "bytes": 39322,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1RJQV6BvWM4E_t9hXbTdYX/storyboard?format=webp&cache-buster=10f30a&__token__=exp=1798360118~acl=/private/videos/1RJQV6BvWM4E_t9hXbTdYX/storyboard*~hmac=3e4d309eb6218e50a92c233f91663a9929d95dfa674a676e7c541487160dbe81",
+        "result": "verified",
+        "status": 200,
+        "sha256": "ec15beefaee8bede7cda5c04b1a9c3a8463d4c128ab42a8d526f0e35ef49e3e9",
+        "bytes": 195126,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active?quality=360p&cache-buster=8c68c2&__token__=exp=1798360939~acl=/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active*~hmac=f98f31ae84f6c9e04417efffd162583505e795041a3eb5e23ce8d138f28f09f2&file-name=1411951.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "aff4357904465c50218f6893173ef7426e6f21f3a09f43a95f014f0a66134409",
+        "bytes": 153086,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active?quality=480p&format=webp&cache-buster=8c68c2&__token__=exp=1798360118~acl=/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active*~hmac=d5de573c4416be274d8b1370e7aaba826b535f86756835141c4fc534ad78530a&file-name=1411951.20000.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4d241c34a32afdaa421c3c796191ab4d068e755bc58368a4c6b61dbefa2dd648",
+        "bytes": 43430,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2FQpDyQApboohg-chEei6p/storyboard?format=webp&cache-buster=b5ed90&__token__=exp=1798360162~acl=/private/videos/2FQpDyQApboohg-chEei6p/storyboard*~hmac=27703725f765f5ae4235d0fd93099f438b90065f727f8eaae9f94560b8e8eaf1",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5fb276ef53dd5313958f225440a0aadaed622e0c04cd9b0e44484458a698dc34",
+        "bytes": 335324,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active?quality=360p&cache-buster=5d1a39&__token__=exp=1798360990~acl=/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active*~hmac=c9380fa7d6ba4a8ba488b31cea518fbe0ff3a3fa84ba4b10bdda724b0665474f&file-name=1799573.920477.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "677f435a346fb5477deae4527a568762d628e3357cb287c26e840196cfefcefd",
+        "bytes": 32178,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active?quality=360p&format=webp&cache-buster=5d1a39&__token__=exp=1798360162~acl=/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active*~hmac=a27af4710f21521609ee091dac381ab153808b81355c1add5dd55a7d88b150fc&file-name=1799573.920477.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "ea2c98dea1a33929b097488dd4695a3caf8b3efa5c779c35faf4a10a07597fcc",
+        "bytes": 17596,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2jFXqdxNbjDWiM-Sx_gc63/storyboard?format=webp&cache-buster=aab78e&__token__=exp=1798360217~acl=/private/videos/2jFXqdxNbjDWiM-Sx_gc63/storyboard*~hmac=218928482ed8f8785eea64fdf652c3d1c0f82db98002f8d1c55ca5496be35cc1",
+        "result": "verified",
+        "status": 200,
+        "sha256": "a8f84dc9c8af9e620cecdb957a1bc6247cc2876f6e7a82d258e68dd77797c6ed",
+        "bytes": 225306,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active?quality=360p&cache-buster=0fdb5d&__token__=exp=1798361054~acl=/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active*~hmac=cc2416a33930d4f46dcaf3ba48d734771419d102babc00a56189769548180567&file-name=1810342.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "988bd4924c054de430b5dda672a59983dcfd6fd8aa9a5dfafafd860f1f5ee17d",
+        "bytes": 35668,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active?quality=480p&format=webp&cache-buster=0fdb5d&__token__=exp=1798360217~acl=/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active*~hmac=8b6859b4359b83a758028b6b124aadc554a38e82c79b1dcb4f1011f2870c50b0&file-name=1810342.20000.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "c42768474b2b99b1295f6a5c0deb5a430298db3034f3b7fc41ed9d32e95d22aa",
+        "bytes": 24178,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2SPv1JjkmKtx-5N4W1NGeM/storyboard?format=webp&cache-buster=6f2755&__token__=exp=1798360018~acl=/private/videos/2SPv1JjkmKtx-5N4W1NGeM/storyboard*~hmac=86909031ebedf91da64ae785327a7435740333002704527d2e6128f395b7449a",
+        "result": "verified",
+        "status": 200,
+        "sha256": "dcc320201948cf828ede208256b8877898d3b04948aa86bbab5dc6dbe01a5fa2",
+        "bytes": 187814,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active?quality=360p&cache-buster=5176ee&__token__=exp=1798360824~acl=/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active*~hmac=2d1946afd683fbfac467898ed1dc7771122d2b2be3bd60781965e1ca68572e3c&file-name=1807978.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5ea90f7bc14a4b08090e58775a2cf8c56d5203d80e02c4784b95e522de834c97",
+        "bytes": 50483,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active?quality=480p&format=webp&cache-buster=5176ee&__token__=exp=1798360018~acl=/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active*~hmac=1a9ea2d079107248a08ed85e9ab6725f68b4660a8d4237dae395ef90eb64f12d&file-name=1807978.20000.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "71518e3c90b6d9b2bcb154ed16d83c5343d2b6c741a402f3fe93bd389618062b",
+        "bytes": 47028,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/32GfGfYudxD8eGpzyRvLyu/storyboard?format=webp&cache-buster=2e35d0&__token__=exp=1798360162~acl=/private/videos/32GfGfYudxD8eGpzyRvLyu/storyboard*~hmac=a41d59f7e4508e3cd25bdd940a32ddeee1a5959bf8bed62391e1cbcc7310044e",
+        "result": "verified",
+        "status": 200,
+        "sha256": "bf183a65e4187ef2e4991763efab95b63543e25f33e9ce9e932551df6afa28e4",
+        "bytes": 278542,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active?quality=360p&cache-buster=33f06d&__token__=exp=1798360989~acl=/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active*~hmac=5c1fa659625d9629513e1f607c805794dca7ac7b3d51f20950516e1c93f8b86e&file-name=1849858.20000.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "de8c42b8e84c653d1459c589152c31e29876e316dc9637fb0d554a0a8e6d6ecb",
+        "bytes": 24475,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active?quality=360p&format=webp&cache-buster=33f06d&__token__=exp=1798360162~acl=/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active*~hmac=2b07bba6aca322bd534731c15911ae16e4dfb652c9d101343dd97b4cbf536ad8&file-name=1849858.20000.2160p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "3d01f6be7089a40425abc5c182359e465204e28492afba052200dbcdcaed9fca",
+        "bytes": 10470,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/36huu_7x_PHcP3WcRTrLJS/storyboard?format=webp&cache-buster=65aa1a&__token__=exp=1798360015~acl=/private/videos/36huu_7x_PHcP3WcRTrLJS/storyboard*~hmac=70e27f49755bf726c81625ae61de54762c59eb22d5e6027b49223a2aa16ccbfb",
+        "result": "verified",
+        "status": 200,
+        "sha256": "9c94737b05b0da8a44c8a9d87884cfb0ea300821501128840cb068f1a455b21c",
+        "bytes": 175274,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active?quality=360p&cache-buster=73d8e6&__token__=exp=1798360822~acl=/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active*~hmac=3a59a9dfb4ff414a0abd2257fa146ac673a9cd5a565534d1272b3222f1deb1ff&file-name=1843350.6094.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "bf31d1992be55caa289eeddc75d1f4f13cd8130e9fdc1625153963827e9186ce",
+        "bytes": 30584,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active?quality=360p&format=webp&cache-buster=73d8e6&__token__=exp=1798360015~acl=/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active*~hmac=e83d0b0be36449a90d8b3b962b5bd22b221fe085504e561fb54ba4c04085336a&file-name=1843350.6094.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "917c715e36d5c2bce79ad552db1028c50f20620b4a94545b2375653fdb9ed763",
+        "bytes": 17260,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3jMib59X9UchnMnNq_DUQM/storyboard?format=webp&cache-buster=1cd5f9&__token__=exp=1798359914~acl=/private/videos/3jMib59X9UchnMnNq_DUQM/storyboard*~hmac=f1cc443ef5d2f832a0e28f151b56855f1ab6cd7304c15e574268ceac07b6c8e0",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5af2ca1d3da33d3b19486c1727a84e96340207f565fa018bcaa61e0b58b530a0",
+        "bytes": 241306,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active?quality=360p&cache-buster=f89215&__token__=exp=1798360704~acl=/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active*~hmac=11c5a7b1e15879a2516b5980093c2ecc8284765fbbadf9651019ecbbc9bcac86&file-name=1766800.16800.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "dcf9eb94505bb83d9365ea37059f45245f9a81d376c86db0085128c98df78d54",
+        "bytes": 67916,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active?quality=480p&format=webp&cache-buster=f89215&__token__=exp=1798359914~acl=/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active*~hmac=c315baacd592c7987214e996239779d921ebece5e8082111c8fb2dbe9ac5020b&file-name=1766800.16800.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "6e0ec770564fad7f9f215f91b490344b21047fc9141d107e37140d93fbfecc42",
+        "bytes": 66372,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3vMAadpBHFSzBVHWXp3xry/storyboard?format=webp&cache-buster=22e433&__token__=exp=1798360075~acl=/private/videos/3vMAadpBHFSzBVHWXp3xry/storyboard*~hmac=51e75a2d70b8f14f24771677bd81ef7000982295390bce4e5dd773750e964808",
+        "result": "verified",
+        "status": 200,
+        "sha256": "16685639943a980cf1ccc6c1633c6997738983d087626ffb86a0257df165368d",
+        "bytes": 271978,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active?quality=360p&cache-buster=15884d&__token__=exp=1798360893~acl=/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active*~hmac=07e91d664a439a011053635463bd55864de468babb95ce482fe15cc2feb6c020&file-name=1142314.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "2dfd2c1e7dc9adc3fac7b873dd1b1377928202fb35fa308e5c49f206aea497ab",
+        "bytes": 123902,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active?quality=480p&format=webp&cache-buster=15884d&__token__=exp=1798360075~acl=/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active*~hmac=22b26bff2d41c3d300f5619f838be1fbc844b259d2b1d23d6f0972c8a40f23fa&file-name=1142314.20000.720p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4aa25db8aeec11e57723d71bbe0c78109478d1d32def7c8793d97ce7e33d0d9e",
+        "bytes": 25480,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4NZRG_K_rEHboevQNKY9UP/storyboard?format=webp&cache-buster=ab08cb&__token__=exp=1798360286~acl=/private/videos/4NZRG_K_rEHboevQNKY9UP/storyboard*~hmac=bf2baf2d776918919f17a583a6ee59922737a534b05f17d636b82bc752a1367f",
+        "result": "verified",
+        "status": 200,
+        "sha256": "02107d70255b3ed0e559c383be752e6d73ab046eec4ce2b0929dc0d3d82019e0",
+        "bytes": 129374,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active?quality=360p&cache-buster=e27fd2&__token__=exp=1798361136~acl=/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active*~hmac=c36aac0641508305a3fceeb28dc7299e8234623187bab8d9a70319586d9d35ff&file-name=1095464.3227.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "70549b494667003f0408892088fd248452015e90b3b046e2b2f4b3f06269d5f2",
+        "bytes": 58683,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active?quality=480p&format=webp&cache-buster=e27fd2&__token__=exp=1798360286~acl=/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active*~hmac=67058aa152895cf0209bcd06db91226c16f3609d502e9b1b1338427f65845b0e&file-name=1095464.3227.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "8571448e26db335ffb8da0c837855875586b5fe04b4475f8a284b7488ee23654",
+        "bytes": 11244,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4tDogB79ZLf7GAMP-ETcMq/storyboard?format=webp&cache-buster=4982bc&__token__=exp=1798359938~acl=/private/videos/4tDogB79ZLf7GAMP-ETcMq/storyboard*~hmac=09c1302678b77c90b26a1ed0706e40e31d683b6cd559b156f20df053de260ff8",
+        "result": "verified",
+        "status": 200,
+        "sha256": "6cb8a61501c2f76a0c6a86637a216b54b1ffbd83bbc1d0925fd4739e02615ea2",
+        "bytes": 140858,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active?quality=360p&cache-buster=b6716f&__token__=exp=1798360732~acl=/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active*~hmac=e4045e04c39bb58ba872b93bab3db823465d92d2843c23ee04864b01a6a3154d&file-name=1270108.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "cc09accb840ef00b419d728e93c17069a961f28f390df37657ccc464f71247ed",
+        "bytes": 108141,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active?quality=480p&format=webp&cache-buster=b6716f&__token__=exp=1798359938~acl=/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active*~hmac=ce7731d4dd12dae6ae3cc87f00d960fa575f48d43aee1735ea22ceed09d1d397&file-name=1270108.20000.1080p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "880542bc3b2de0f8b7365d2e49d02d0c002bd8032e5e3415708eb5d34d05fbb6",
+        "bytes": 24698,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55ancG21PGB72eo26oH7Ew/storyboard?format=webp&cache-buster=8fb479&__token__=exp=1798360295~acl=/private/videos/55ancG21PGB72eo26oH7Ew/storyboard*~hmac=e9d9a7bf2e1b7739bf9cccd9542d39b1b2b3c2ea7d2b3704113e20a69f6a2f9c",
+        "result": "verified",
+        "status": 200,
+        "sha256": "2fa3f34340ebe77b4fb763bbf854b4a8b55297f4c4da10828e5134abbb9ac257",
+        "bytes": 301784,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active?quality=360p&cache-buster=7e33d2&__token__=exp=1798361145~acl=/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active*~hmac=d841312adf2c38c59bd5ce52e1db85f23ea8c41afbd93cb3659b4d7cd52e2a7b&file-name=1709594.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "8ec6028a36a7eec793a3335c1386f0b59da4d4fea77bb6858fb7dd7aebd14ada",
+        "bytes": 62465,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active?quality=480p&format=webp&cache-buster=7e33d2&__token__=exp=1798360295~acl=/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active*~hmac=034f59c30567fc1185aec6801dd48de02b1999fe60c2e8e4ebe0bc630ed88ea2&file-name=1709594.20000.720p.webp",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e0faa492f9caff8b0d8026dac80b1dc990e50dc972d49518f58cd1e44b61a465",
+        "bytes": 59056,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55uyHxuqjtinJ3aVg8jnPa/storyboard?format=webp&cache-buster=3654c5&__token__=exp=1798360292~acl=/private/videos/55uyHxuqjtinJ3aVg8jnPa/storyboard*~hmac=a1e359d947ccdd7d0299d63f0ab7bb49f0aa4f1a84f0830e5239b531750bd02b",
+        "result": "verified",
+        "status": 200,
+        "sha256": "d7214f7635bdefccc04e0e34d33cf8abcbd2481f1e7d1fe5021f3a2dc55f1c49",
+        "bytes": 153438,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55uyHxuqjtinJ3aVg8jnPa/thumbnails/active?quality=360p&cache-buster=ed2c6a&__token__=exp=1798361144~acl=/private/videos/55uyHxuqjtinJ3aVg8jnPa/thumbnails/active*~hmac=165c120d2c4b2dd179e6053c9ae09cedcdb51f39751c3d6801a33255d803f79e&file-name=1219002.1667.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "1b286a1f0b6a7b5dc658dd3ea43c31720ba2a32b933ff668ca16b6723e921144",
+        "bytes": 32362,
+        "reason": null,
+        "change": "new"
+      }
+    ],
+    "added": [
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active?quality=360p&cache-buster=2820b9&__token__=exp=1798362872~acl=/private/videos/-k6K6bf3dYAB5dTanXmmzH/thumbnails/active*~hmac=209eb5f1eedd1506b4f8bf3de33aefc09592f76333ca850e772ce5a20fc961db&file-name=1428332.14415.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f0cc291680594ea6cb843863b83dfd8e98dc3feff807b1b9c9e51cd4173b6571",
+        "bytes": 190120,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active?quality=360p&cache-buster=171e92&__token__=exp=1798362702~acl=/private/videos/-v-FXrin5KRYDAhPJhBmrt/thumbnails/active*~hmac=3c2e5a81a379ef5e8af27308696d364b648f29304f70a88ead5ade630591e52d&file-name=1241562.18259.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "52241780f3b15f42128f9f171a5a33d17352a09bdbc6b6859b9bba0212ddbcbf",
+        "bytes": 50128,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active?quality=360p&cache-buster=695f93&__token__=exp=1798362633~acl=/private/videos/1AtD1GZsvBYXNHUKpHDLcz/thumbnails/active*~hmac=d944c03d827dbe12e40365961837b47372c104d18b7eda60291c5f3d64b15c64&file-name=1270136.3458.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "205b2fe1add4c91e0a93d3fa3100a20c563d8407c0916417ffdc00483db24c22",
+        "bytes": 56758,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active?quality=360p&cache-buster=b06d5c&__token__=exp=1798363016~acl=/private/videos/1dfM2MZetMibFPKj6nLNQc/thumbnails/active*~hmac=c579d8a424021f45b9bd71757ac461e216c63ebf5dfb0c788b8fc7e7a3cbfe04&file-name=1043915.28332.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "b3b9ee2e093b0b51c7c035112467bfb0d22c797287219aec75e53ac660ad6963",
+        "bytes": 78954,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active?quality=360p&cache-buster=06895d&__token__=exp=1798362884~acl=/private/videos/1dxMhfxGDXpjWVGUYgQHvx/thumbnails/active*~hmac=7ab8c926e368bce282d5ef96fc2d715caa1ad64b242b36dcc5dbe755d0928208&file-name=1628330.2375.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5bbc431a6dc4d0ef61b2b67b8318ea72ae0263d2f6427356a7f9214ff24ce5b9",
+        "bytes": 44827,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active?quality=360p&cache-buster=8c68c2&__token__=exp=1798362838~acl=/private/videos/1RJQV6BvWM4E_t9hXbTdYX/thumbnails/active*~hmac=892c107b612b93e8127dd4a8fd3e6a12ee2f59b7d94bbdf25a18e8810233d059&file-name=1411951.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "aff4357904465c50218f6893173ef7426e6f21f3a09f43a95f014f0a66134409",
+        "bytes": 153086,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active?quality=360p&cache-buster=5d1a39&__token__=exp=1798362886~acl=/private/videos/2FQpDyQApboohg-chEei6p/thumbnails/active*~hmac=94f4f5e60d837b36a965f64465be591c34c99e33b21a6139fc03b9f45ede6f85&file-name=1799573.920477.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "677f435a346fb5477deae4527a568762d628e3357cb287c26e840196cfefcefd",
+        "bytes": 32178,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active?quality=360p&cache-buster=0fdb5d&__token__=exp=1798362954~acl=/private/videos/2jFXqdxNbjDWiM-Sx_gc63/thumbnails/active*~hmac=34a1dfaf6d5453a7131c568b1ed1ad3952445b5ff0ab6962b3e1ba0a1d48bc7c&file-name=1810342.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "988bd4924c054de430b5dda672a59983dcfd6fd8aa9a5dfafafd860f1f5ee17d",
+        "bytes": 35668,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active?quality=360p&cache-buster=5176ee&__token__=exp=1798362724~acl=/private/videos/2SPv1JjkmKtx-5N4W1NGeM/thumbnails/active*~hmac=5863f130e7ecfa6f4507cd2951125ec6d16afa196b1128e8947d44b54f38adb9&file-name=1807978.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5ea90f7bc14a4b08090e58775a2cf8c56d5203d80e02c4784b95e522de834c97",
+        "bytes": 50483,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active?quality=360p&cache-buster=33f06d&__token__=exp=1798362886~acl=/private/videos/32GfGfYudxD8eGpzyRvLyu/thumbnails/active*~hmac=381878069f592ddfba28a2f103cffa9e9f82322102962ea4ff1ec4351263059a&file-name=1849858.20000.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "de8c42b8e84c653d1459c589152c31e29876e316dc9637fb0d554a0a8e6d6ecb",
+        "bytes": 24475,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active?quality=360p&cache-buster=73d8e6&__token__=exp=1798362722~acl=/private/videos/36huu_7x_PHcP3WcRTrLJS/thumbnails/active*~hmac=31fb00567c35fe49ac44eaa3051cf761d2b1acbfb08ddad0c266d14cd202c654&file-name=1843350.6094.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "bf31d1992be55caa289eeddc75d1f4f13cd8130e9fdc1625153963827e9186ce",
+        "bytes": 30584,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active?quality=360p&cache-buster=f89215&__token__=exp=1798362609~acl=/private/videos/3jMib59X9UchnMnNq_DUQM/thumbnails/active*~hmac=16ce96cd8a116950a54eda11ca0724054db1d95998bf243020ee59557c519833&file-name=1766800.16800.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "dcf9eb94505bb83d9365ea37059f45245f9a81d376c86db0085128c98df78d54",
+        "bytes": 67916,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active?quality=360p&cache-buster=15884d&__token__=exp=1798362792~acl=/private/videos/3vMAadpBHFSzBVHWXp3xry/thumbnails/active*~hmac=fdfff071d262ed2cbea386f72548c51f8b0148a609227d2c6d70c7fd8cd2e9f6&file-name=1142314.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "2dfd2c1e7dc9adc3fac7b873dd1b1377928202fb35fa308e5c49f206aea497ab",
+        "bytes": 123902,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active?quality=360p&cache-buster=e27fd2&__token__=exp=1798363037~acl=/private/videos/4NZRG_K_rEHboevQNKY9UP/thumbnails/active*~hmac=8e7f8bb3fdc3962235162dc84bbdc1867092ae913f46bff3a04e9fde95293a43&file-name=1095464.3227.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "70549b494667003f0408892088fd248452015e90b3b046e2b2f4b3f06269d5f2",
+        "bytes": 58683,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active?quality=360p&cache-buster=b6716f&__token__=exp=1798362635~acl=/private/videos/4tDogB79ZLf7GAMP-ETcMq/thumbnails/active*~hmac=6415c1a131e0b56f244ac793abb1d0eaf7bee591911a6f9bebc43935fe6b34ee&file-name=1270108.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "cc09accb840ef00b419d728e93c17069a961f28f390df37657ccc464f71247ed",
+        "bytes": 108141,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active?quality=360p&cache-buster=7e33d2&__token__=exp=1798363046~acl=/private/videos/55ancG21PGB72eo26oH7Ew/thumbnails/active*~hmac=40e36f2d9ab168905e1bd249b5a95108114902fda7a9906978084cf14430079d&file-name=1709594.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "8ec6028a36a7eec793a3335c1386f0b59da4d4fea77bb6858fb7dd7aebd14ada",
+        "bytes": 62465,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/55uyHxuqjtinJ3aVg8jnPa/thumbnails/active?quality=360p&cache-buster=ed2c6a&__token__=exp=1798363047~acl=/private/videos/55uyHxuqjtinJ3aVg8jnPa/thumbnails/active*~hmac=3d7651a82476da7afd1c6a81c3068d0eb6696839ec5ea8f06b8abf7c433209e1&file-name=1219002.1667.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "1b286a1f0b6a7b5dc658dd3ea43c31720ba2a32b933ff668ca16b6723e921144",
+        "bytes": 32362,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/6_7pQiH9X6EPx9S57tFjuM/thumbnails/active?quality=360p&cache-buster=a9ff9d&__token__=exp=1798362614~acl=/private/videos/6_7pQiH9X6EPx9S57tFjuM/thumbnails/active*~hmac=d535717681afcc283834908ccc275c5072ec6c02061bf3357c75d72d1545f8ec&file-name=1843777.20000.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "6c8a61215d25c4fef3e8539d3bc652198bce4576f1532f2bbf79dac8308424db",
+        "bytes": 60066,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/6Z1gW5bi1ykqGBPrXEnGuv/thumbnails/active?quality=360p&cache-buster=ffb139&__token__=exp=1798362833~acl=/private/videos/6Z1gW5bi1ykqGBPrXEnGuv/thumbnails/active*~hmac=3d7b39a60fce99c7516b97e14ca5bc0b7015cadd81aa217c4b129f5d320253ab&file-name=1142372.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e1402759646fe98e9ad619d92857081e85b05c340ca94bbebcdbddb37da5752d",
+        "bytes": 173703,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/7gpmR-uH3mcRdjdr-HuQRk/thumbnails/active?quality=360p&cache-buster=91504e&__token__=exp=1798362868~acl=/private/videos/7gpmR-uH3mcRdjdr-HuQRk/thumbnails/active*~hmac=ba9cab9a2eb8a480f865448532d32466b2c331e7058131529bbbad7b6a89f97d&file-name=1735403.13598.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "00516dac63df6f334a1a5117efe129fea87081a9e69b7b04a2ce6a7c641772cc",
+        "bytes": 49532,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/88Aajq1E2mwPY4SzHZZUN7/thumbnails/active?quality=360p&cache-buster=cc6d0b&__token__=exp=1798362886~acl=/private/videos/88Aajq1E2mwPY4SzHZZUN7/thumbnails/active*~hmac=62b2b1f0a0b300b8ac1f43ca63a5979c505a1c695a57b7d240fbf8d9bc0c7950&file-name=1828072.78405.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e267bb00b4107f78e0097825bd329eb02f88036a11df2de1171c7e4e4d180276",
+        "bytes": 56458,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/88ATKiG1-RQJQY1hbdJHz-/thumbnails/active?quality=360p&cache-buster=647458&__token__=exp=1798362721~acl=/private/videos/88ATKiG1-RQJQY1hbdJHz-/thumbnails/active*~hmac=a6c6c782cc07d19a7cfdd0f2964043ac20ae797baa103757b38137d4b5352394&file-name=1297806.75939.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "8878c628dc6f17d1d6f07c4e96caec1da6c2b8460778fb3d639519899d5c4174",
+        "bytes": 140460,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/8bGLvRMNi1j2ubZdJVcEPc/thumbnails/active?quality=360p&cache-buster=9b5912&__token__=exp=1798362608~acl=/private/videos/8bGLvRMNi1j2ubZdJVcEPc/thumbnails/active*~hmac=f0846e90340e6e897f89b290adf7cc0ac5792a4469cdf1c1517a4b82e8ce4c88&file-name=1508334.34149.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "61385ee05b5e13d61859dfb164ecbc90edf43f6075685accbc25ddbbae953237",
+        "bytes": 157475,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/8sHYJBFnj8rb4QYkM5KHef/thumbnails/active?quality=360p&cache-buster=e7d06d&__token__=exp=1798362773~acl=/private/videos/8sHYJBFnj8rb4QYkM5KHef/thumbnails/active*~hmac=49447b298afc87b95dc437a429a2a2b206d7f1eca056f754711485fbe9f9044a&file-name=1424255.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4cdc411bb93073bd923858c0997efd677e385f27def82f5ecbdd98901f3c2fe7",
+        "bytes": 139475,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/8YLN91E_6F12N1p-QnjCKn/thumbnails/active?quality=360p&cache-buster=087ad3&__token__=exp=1798362615~acl=/private/videos/8YLN91E_6F12N1p-QnjCKn/thumbnails/active*~hmac=dfbb46a0f2791870f5522b811310bb3357b99fed16704ff6c96d0c108b443c96&file-name=1549966.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "0b4f477f716c74ffbb22f8020a82e2d5b5ada5ac808e70e57a9e8d78e75b370a",
+        "bytes": 37466,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/9fkwBV7UGDh6EuVXXJ4Mhw/thumbnails/active?quality=360p&cache-buster=f22664&__token__=exp=1798362994~acl=/private/videos/9fkwBV7UGDh6EuVXXJ4Mhw/thumbnails/active*~hmac=156908603545f92abe1827bb79b12027ab66d9bb0de9c9cfce9a9a1443ef8a99&file-name=1815824.20000.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "54d0a3f8adb94cae23fd6a856f66fad14f97907add8949badbb11c0774939081",
+        "bytes": 55632,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/9ny2JCnPT6mNzFtNhdkDhw/thumbnails/active?quality=360p&cache-buster=4ec13c&__token__=exp=1798362706~acl=/private/videos/9ny2JCnPT6mNzFtNhdkDhw/thumbnails/active*~hmac=1e068ba70012f375648903ded7641e6c3e97d3eaa4a3cfcb283a40e6e8c31423&file-name=1241527.23000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "ee26d039780f2f15862a5e60acbcb88856fda73e58534e384e0a5ff0a843926b",
+        "bytes": 48096,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/AFjj7iSeYM62_tWkB-fPDk/thumbnails/active?quality=360p&cache-buster=fc802c&__token__=exp=1798362873~acl=/private/videos/AFjj7iSeYM62_tWkB-fPDk/thumbnails/active*~hmac=eaca4eb1cd586492cb7050777e2fa810b9b9952ed886eefa077edf244df19fe6&file-name=1728129.20000.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "acae3013a88c5f73a2b3370e641875e9d2cf5be73ec47416f4b81bca538c75fc",
+        "bytes": 52450,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/ATn2uvdv4bR7VSnk-kzASa/thumbnails/active?quality=360p&cache-buster=43afcc&__token__=exp=1798363052~acl=/private/videos/ATn2uvdv4bR7VSnk-kzASa/thumbnails/active*~hmac=353a6a103a6ec0b1731734d58a0f4e540b1094330dc91a03be1fe7756e743528&file-name=1117093.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "91c7ae0d99f5d728980b0885f59a9f553113c9365802a50ccab20d7b6f2b4775",
+        "bytes": 138992,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/B8bMtRHeu5pv-4zxi3VEPT/thumbnails/active?quality=360p&cache-buster=1658cf&__token__=exp=1798363053~acl=/private/videos/B8bMtRHeu5pv-4zxi3VEPT/thumbnails/active*~hmac=ec11d1eb6a094bd10ff6ee50d4de71aec9419dfdc5f57db5c71b5b3a7833af33&file-name=1117092.3217.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "1ff611d793eb0cdad28ae88da4238669555904e9b6d643e43a23fecf377f9dc1",
+        "bytes": 158343,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/B9Quc1hiLgTfXkMLtk83MP/thumbnails/active?quality=360p&cache-buster=98b10b&__token__=exp=1798362716~acl=/private/videos/B9Quc1hiLgTfXkMLtk83MP/thumbnails/active*~hmac=3c1d5ee340a07243276de37c6a37b2c28347b6164e89ae301b8e4f4d0ead6e73&file-name=1297811.45531.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5f7d73810716aeaae9013e35f61cc1f9f8d0bb30e72cd319e2655041dc738611",
+        "bytes": 150362,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/BW_xxfbdmQ6tA614kBZJGs/thumbnails/active?quality=360p&cache-buster=955d6b&__token__=exp=1798363032~acl=/private/videos/BW_xxfbdmQ6tA614kBZJGs/thumbnails/active*~hmac=92595e8fb335eeacb1363c4b07e6e05e0371b77872eb8265cf00c61d97dc24b7&file-name=1095452.3522.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5ab5b08b7a22b10a770baf8805cebf10d38ea8aef274d38a01f5ca715cf40efa",
+        "bytes": 79694,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/CMvCZpnekaVZcUewk2djsF/thumbnails/active?quality=360p&cache-buster=a302fe&__token__=exp=1798363039~acl=/private/videos/CMvCZpnekaVZcUewk2djsF/thumbnails/active*~hmac=575f6bb35817409d79034254360beeabd9126df05b2ffd9ef560d16d84ce96eb&file-name=1663280.65543.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "978cf5afe2c0363c2f57e91c2df66011d4b3fcdae9746e50e33c5621ead813e1",
+        "bytes": 43295,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/CRwoT7-mVGdgvpX5scBAQH/thumbnails/active?quality=360p&cache-buster=2c6167&__token__=exp=1798363078~acl=/private/videos/CRwoT7-mVGdgvpX5scBAQH/thumbnails/active*~hmac=30adc8dd712d6664fd8edb62b7ae6c99f9d1f879bedb369ed055525529a96ee1&file-name=1810283.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "275d551035a23ae2cae6f2769735dde6ac7dede7ed15d69f160cd897990c4ad1",
+        "bytes": 24802,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/DE2BPX2rssHMMhcpgJr4Ga/thumbnails/active?quality=360p&cache-buster=2a6963&__token__=exp=1798362880~acl=/private/videos/DE2BPX2rssHMMhcpgJr4Ga/thumbnails/active*~hmac=14d9f2e69121a02df1b67ae44195b90b0170945f04050e89ca18898eb2d70454&file-name=1766795.134174.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "67a8af03872601f3832dfbef8c1b89259a5287e86d5ebb089b9811714e273d42",
+        "bytes": 34792,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/DiRZfB3zvRRbFqVegWdaoN/thumbnails/active?quality=360p&cache-buster=8e7030&__token__=exp=1798363048~acl=/private/videos/DiRZfB3zvRRbFqVegWdaoN/thumbnails/active*~hmac=a9388254bde6bc6fb8bc97a53b2387982ef983b749717b8a09dd6f1a53e6c550&file-name=1625395.1191.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "53df5de1e42e1e87259d2c623e84a4e742b75ce049952d3c9862d760a80c613b",
+        "bytes": 67574,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/Div2eV8K-TAxjLnfyGwxS2/thumbnails/active?quality=360p&cache-buster=3cb08f&__token__=exp=1798362886~acl=/private/videos/Div2eV8K-TAxjLnfyGwxS2/thumbnails/active*~hmac=2b7d2025d6999e07ef66b054aaf8a34ee4977b98082463ad85859c88e3b118d0&file-name=1896989.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "713076b1755de9e61362e73bde62cc4b1e99dd5a40c4d179dc9f5e3fdb231d0f",
+        "bytes": 29696,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/DVaJVetb6Cq5wxXMdWBRpg/thumbnails/active?quality=360p&cache-buster=e5eac5&__token__=exp=1798362826~acl=/private/videos/DVaJVetb6Cq5wxXMdWBRpg/thumbnails/active*~hmac=07bdefc4b09f422e319783684fd2989a8ba8854d9679c18356eb17f0d882848a&file-name=1834495.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "434c332516a9e8be7fb2ae18d5e372787671cfae84edae582dc63e8f2dc49bf4",
+        "bytes": 32379,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/DvpzHxapRjKbnwdY-s9Q2W/thumbnails/active?quality=360p&cache-buster=9b614f&__token__=exp=1798362699~acl=/private/videos/DvpzHxapRjKbnwdY-s9Q2W/thumbnails/active*~hmac=c0dc8197ecea0232c4237f575ab987402ad6c014b8c5b641714323e19714fb53&file-name=1111594.20000.720p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "34d580a3aceaf879b4e5455238e818160ccdbf3500612b520387440c8c44e73a",
+        "bytes": 50436,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/EHdvVtRFpCgWWDRoZPEE2b/thumbnails/active?quality=360p&cache-buster=7f047b&__token__=exp=1798363074~acl=/private/videos/EHdvVtRFpCgWWDRoZPEE2b/thumbnails/active*~hmac=9583c0ff1ce378c70bc7e32ddc6b5becccdca9359a9ded1bca17e72c59932b49&file-name=1800118.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "db15baa15a366eb0fe5c3d01d5859e2931241d879171f11388cf3356368dfcea",
+        "bytes": 15617,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/Eqk-_h8BP_kCezVj5FNbcm/thumbnails/active?quality=360p&cache-buster=87a840&__token__=exp=1798363063~acl=/private/videos/Eqk-_h8BP_kCezVj5FNbcm/thumbnails/active*~hmac=9605df95833abe16a810a570d8854e49b89e769a9e6f4edd3b0f0cdb07b1fdfb&file-name=1836790.64902.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "de59c6a68809c07eac1d2e21406b3b278913612a8d5e5f99f4e16191c0a3fc18",
+        "bytes": 54816,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/F3C4UXpTFjV9YwAS7JLDa-/thumbnails/active?quality=360p&cache-buster=6863ce&__token__=exp=1798363068~acl=/private/videos/F3C4UXpTFjV9YwAS7JLDa-/thumbnails/active*~hmac=fe38c5a8eea02542e1143eb19fc7a0ab8f565f2555d156c4fb79e8e2fad9e0a3&file-name=1800119.20000.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "912294af97f9324355f0c032ae345eee0eada289bbf52e6e1f9d8d9468e5c760",
+        "bytes": 34242,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/F3XWPWiLawi-NU3YPpskJo/thumbnails/active?quality=360p&cache-buster=258f11&__token__=exp=1798363025~acl=/private/videos/F3XWPWiLawi-NU3YPpskJo/thumbnails/active*~hmac=058e13b9f17ab8f4c7a792f504519b9430f68ed121afd4f7b361afc33c1aa6ed&file-name=1463106.0.2160p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "15d7b3d4bbadbb21b3e29220d0933ef13bb9e6e90ee2a9bb02158dbc0c7bfd39",
+        "bytes": 248871,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/FDKsedkie8YCt2QLar_H5X/thumbnails/active?quality=360p&cache-buster=878279&__token__=exp=1798362840~acl=/private/videos/FDKsedkie8YCt2QLar_H5X/thumbnails/active*~hmac=70bf782a780e8bb789905a627f9ac815bddc000e212a3595b3b61633d58f073f&file-name=866331.0.1080p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "abe0a73438663f0fe8c87522fd4ae60c87ed723b4472f38e297fd1472b790bc9",
+        "bytes": 43505,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://asset-out-cdn.video-cdn.net/private/videos/FEjZzTWa5My3v3SBm4d_sw/thumbnails/active?quality=360p&cache-buster=c57883&__token__=exp=1798362877~acl=/private/videos/FEjZzTWa5My3v3SBm4d_sw/thumbnails/active*~hmac=7e9d8a9683be42b85b482c410cd4fcd37c35dbb00a0c35c152f74d085777d71e&file-name=1756419.121428.1440p.jpeg",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f213c9f2fc4ee87a0ea9a5ac73568b0a5e79ea44903fd87bd1fe14f560de5557",
+        "bytes": 34249,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://cdn-bot.phenompeople.com/chatbot-builds/prod-ir/initiators/cx/chatbot-trigger.js?v=1798276247581",
+        "result": "verified",
+        "status": 200,
+        "sha256": "d0e9087ccafc21f4e8335ddbad9f2bc836c24f7c3ece27b42610a69ec08009b3",
+        "bytes": 18075,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://cdn-bot.phenompeople.com/txm-bot/prod-ir/prod-ir.js?v=1798276247152",
+        "result": "verified",
+        "status": 200,
+        "sha256": "3b2b930520b307e51c1b875d2eaa5c9039e618013ae89ea619fa256945e64160",
+        "bytes": 2972,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://delivery.dhl.com/akam/13/5e824ad6",
+        "result": "verified",
+        "status": 200,
+        "sha256": "587ac3b98fcf0209c606a75b38b3754c6a6f64e6343355b8f757b28f2dc76933",
+        "bytes": 26710,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://delivery.dhl.com/akam/13/pixel_5e824ad6?a=dD03MTUzYjEzMTk3MDk3OWJmNGRkZjUyOGUxNTJmZmUzN2EyMmUwNTNlJmpzPW9mZg==",
+        "result": "failed",
+        "status": 200,
+        "sha256": null,
+        "bytes": 0,
+        "reason": "empty-body",
+        "change": null
+      },
+      {
+        "url": "https://delivery.dhl.com/prg/javax.faces.resource/jsf.js.xhtml;jsessionid=D11AC270A42CCECECD108C0E1B4F8B81?ln=javax.faces&amp;v=20261106",
+        "result": "verified",
+        "status": 200,
+        "sha256": "213fc8f1d91e05cf3c65637a29d06f6a10e8f5549b55ed0954b3a2a83c78e031",
+        "bytes": 47245,
+        "reason": null,
+        "change": "new"
+      }
+    ]
+  },
+  "dynamic": {
+    "compared": 1507,
+    "identical": 250,
+    "changedCount": 292,
+    "missingCount": 965,
+    "addedCount": 464,
+    "changedSample": [
+      {
+        "url": "https://careers.dhl.com/global/en",
+        "reference": {
+          "url": "https://careers.dhl.com/global/en",
+          "result": "verified",
+          "status": 200,
+          "sha256": "c0d98f109bc27d84f71323e2e45e3326315007a4bd72349a1693d62b546e72a7",
+          "bytes": 2147870,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://careers.dhl.com/global/en",
+          "result": "verified",
+          "status": 200,
+          "sha256": "4e419911d1cc310f3a845fba0cd22100a0e663a5da2336325804f1ef9eaaa10a",
+          "bytes": 2147870,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://delivery.dhl.com/prg/on-demand-delivery.xhtml?ctrycode=FR",
+        "reference": {
+          "url": "https://delivery.dhl.com/prg/on-demand-delivery.xhtml?ctrycode=FR",
+          "result": "verified",
+          "status": 200,
+          "sha256": "1ce5e6b5d83c5626d79f29e3b23465f5e62c9b2acf12fa383a3dfb0ba02ac23b",
+          "bytes": 48325,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://delivery.dhl.com/prg/on-demand-delivery.xhtml?ctrycode=FR",
+          "result": "verified",
+          "status": 200,
+          "sha256": "1b1fc718682219122e0337d55e9dbdffce8fd53afbdb6286792273775a534ce7",
+          "bytes": 48325,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-k6K6bf3dYAB5dTanXmmzH/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-k6K6bf3dYAB5dTanXmmzH/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "b73bf65baebc2b0f7223eae009b9dc6f91617e2b3726abf2958ea3ae04a8d21c",
+          "bytes": 9181,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-k6K6bf3dYAB5dTanXmmzH/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "ab042867b2afba8037dc05645c2f2e5edc8c7f2d8a81fe45d14feb8ae3625749",
+          "bytes": 9181,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-v-FXrin5KRYDAhPJhBmrt/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-v-FXrin5KRYDAhPJhBmrt/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "c8ab439997dc8ef82d4f9c8560022d4d4ecb593a5f35f3c5d46481f126d94e6f",
+          "bytes": 8441,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/-v-FXrin5KRYDAhPJhBmrt/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "30fba3f83b7d57d25e10588a0e80f1375fe2b40901926b4d5b93063b88489f3c",
+          "bytes": 8441,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1AtD1GZsvBYXNHUKpHDLcz/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1AtD1GZsvBYXNHUKpHDLcz/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2f8b774b3b87db2e3236465259ca538172229018fdb96bb92f75a86d4a9e336a",
+          "bytes": 8475,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1AtD1GZsvBYXNHUKpHDLcz/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "a15a956b08a12b1539f8c8d967f83edae3614b0b1861a7331d7a77102e775465",
+          "bytes": 8475,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dfM2MZetMibFPKj6nLNQc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dfM2MZetMibFPKj6nLNQc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "e8950f1949ab771fc5d6fcbaae500ecb4f69d3d2773f4b3e011f81061a72870a",
+          "bytes": 9610,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dfM2MZetMibFPKj6nLNQc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "333c42ee672880a8de093f888b16568cb6d7ade0b09dd36d4f4faf671690bf6c",
+          "bytes": 9610,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dxMhfxGDXpjWVGUYgQHvx/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dxMhfxGDXpjWVGUYgQHvx/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "82b3b82ff49d9d50b47b746c711e7be32882a3df4023784fa02d7754c7baae34",
+          "bytes": 9537,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1dxMhfxGDXpjWVGUYgQHvx/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2fa6ef947261e97f9ff2f328868690743f1f0e07e034469b6807b1e5ad748dd7",
+          "bytes": 9537,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1RJQV6BvWM4E_t9hXbTdYX/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1RJQV6BvWM4E_t9hXbTdYX/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "194d0db77990889263aedd66c5fdf5dcb95cfd8091f72a894d1c4a33f7bdb742",
+          "bytes": 9586,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/1RJQV6BvWM4E_t9hXbTdYX/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "c21c1993e37b2dad28b0405059e915eee239e217b7bb54faeadca006ba97481a",
+          "bytes": 9586,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2FQpDyQApboohg-chEei6p/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2FQpDyQApboohg-chEei6p/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "7e5ab52788922705fde2b31e32b2cf69047855bf957f8295a8e71a2157e50fbe",
+          "bytes": 9608,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2FQpDyQApboohg-chEei6p/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f21ce9effaaeaa137eaaa18a3845b5cb9db46cccf3a9c449f98cd12a55ec772b",
+          "bytes": 9608,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2jFXqdxNbjDWiM-Sx_gc63/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2jFXqdxNbjDWiM-Sx_gc63/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "847101131078f98b681aa8b1e33b81df39cb1aacf719216fc917847bcfd4bdeb",
+          "bytes": 9578,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2jFXqdxNbjDWiM-Sx_gc63/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "56e1b256e6a87c35247155c0aa47a0f1fbb69f3e15ba4f953987287b3404e244",
+          "bytes": 9578,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2SPv1JjkmKtx-5N4W1NGeM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2SPv1JjkmKtx-5N4W1NGeM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "3fac23a5e4629f855ad20768bcb7a99add5ebf32679628233e5b07e79da02ab0",
+          "bytes": 9565,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/2SPv1JjkmKtx-5N4W1NGeM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f8f1287acb85546dadb3601e072955dec8325066cae727d6811450fa1fb6dd18",
+          "bytes": 9565,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/32GfGfYudxD8eGpzyRvLyu/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/32GfGfYudxD8eGpzyRvLyu/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "93601585dccfc14578a0cad82998a6f89c39405bd35d8fa37187e5dc2fae3c65",
+          "bytes": 11725,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/32GfGfYudxD8eGpzyRvLyu/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "0f6f5a2f795eb2d9ae0f33f376e805e70c7fa003dfb5745a41069c3e3603533e",
+          "bytes": 11725,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/36huu_7x_PHcP3WcRTrLJS/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/36huu_7x_PHcP3WcRTrLJS/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "d5ebb1ab6cfccc2e77126b61e4c1a68f2aadfd2be83c84f77c065cd065ef4e06",
+          "bytes": 9552,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/36huu_7x_PHcP3WcRTrLJS/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "1b275c9078659cfb64fb871e23e5fce832266d3a1967011aced5af2ea14f2418",
+          "bytes": 9552,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3jMib59X9UchnMnNq_DUQM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3jMib59X9UchnMnNq_DUQM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f4d5dd464b337ff627a3428c5b2e07fa44f9be53651f7ec5dbbb8b06ee111bcb",
+          "bytes": 9561,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3jMib59X9UchnMnNq_DUQM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2951f4b8828f9c5ac46889a839c36d966c250b631615ca2dbf1105d240601685",
+          "bytes": 9561,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3vMAadpBHFSzBVHWXp3xry/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3vMAadpBHFSzBVHWXp3xry/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "5025f5d8df7c9a3cecb20b8699b00c6719a465cba017876da5ef3485f86b1498",
+          "bytes": 8759,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/3vMAadpBHFSzBVHWXp3xry/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "e0d79e54a250038f5ed717bdd99ba8c0c9896af3e61a5ae82003e7862e5baf5f",
+          "bytes": 8759,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4NZRG_K_rEHboevQNKY9UP/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4NZRG_K_rEHboevQNKY9UP/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "b6653c8bc7f4edc2647654e40c045af23a8477f5063c86dcbdf525e20938d49f",
+          "bytes": 9651,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4NZRG_K_rEHboevQNKY9UP/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "b01e5f219224877a37bfd03bf8994854cd9a09814489a552587f37f5987031d3",
+          "bytes": 9651,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4tDogB79ZLf7GAMP-ETcMq/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4tDogB79ZLf7GAMP-ETcMq/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "2fdad0190ad11ff50e4099b8ccc2c5779fc0c31d4b896d98b6609ed41ad342ed",
+          "bytes": 9571,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/4tDogB79ZLf7GAMP-ETcMq/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "33c6fffe8f3ea68e5a5e6c3fa68aa8971375e74647be3b0d9c86f00dbfc58bf5",
+          "bytes": 9571,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55ancG21PGB72eo26oH7Ew/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55ancG21PGB72eo26oH7Ew/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "5bdd6ef91bfd360ea9aa867b2fc116bed8265dbfa52024c986c1de77a090fcf0",
+          "bytes": 8490,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55ancG21PGB72eo26oH7Ew/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "f2886f425e46d775e21163a08e96a0fc7a246d1d88eb0c1592fba0e518a77238",
+          "bytes": 8490,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55uyHxuqjtinJ3aVg8jnPa/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55uyHxuqjtinJ3aVg8jnPa/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "5d8a7954d3439be8ef6a0155d609096aec094e65b45cea6f697dbc65e5b48047",
+          "bytes": 9540,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/55uyHxuqjtinJ3aVg8jnPa/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "b4f116bf0148d51b4b8df0c042052c1bc494de4501a24498dd7aa26e0a1d874e",
+          "bytes": 9540,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6_7pQiH9X6EPx9S57tFjuM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6_7pQiH9X6EPx9S57tFjuM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "62097bc854732911b4053a0c8bbffd260327bff4bee5bc474d8bc9a19e71db6d",
+          "bytes": 11722,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6_7pQiH9X6EPx9S57tFjuM/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "fa51b97251231a71d89e2c33868fb227ba1a438b2de5ed9138a9d4fb23990ae8",
+          "bytes": 11722,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6Z1gW5bi1ykqGBPrXEnGuv/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6Z1gW5bi1ykqGBPrXEnGuv/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "d36705de8bdb34f7ffdcd675dc88b24aa25c10ba391f7a645a72f14dabc5c3bc",
+          "bytes": 8832,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/6Z1gW5bi1ykqGBPrXEnGuv/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "43e52b110f33051e0e707cc87a4cf0084023bffb4ccc1ac52b4710ca6c7832a5",
+          "bytes": 8832,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/7gpmR-uH3mcRdjdr-HuQRk/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/7gpmR-uH3mcRdjdr-HuQRk/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "e54cffdd2160cfc1fdb32c5c70a478392402449d96532d844af253ab5406c114",
+          "bytes": 11743,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/7gpmR-uH3mcRdjdr-HuQRk/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "ce022e38ffc1f45c197621ad93e9b567c6cf37c36c724f30a3b6a5599a49bf09",
+          "bytes": 11743,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88Aajq1E2mwPY4SzHZZUN7/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88Aajq1E2mwPY4SzHZZUN7/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "b9d0104743aaa9c1fbc72a1316c3311e8934cab4e27c2a05c42e3644daf71dfa",
+          "bytes": 9601,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88Aajq1E2mwPY4SzHZZUN7/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "41fd8200102254d8868c78b45301e1cde77cc97dbdf1dfb2d1e226f7dd39b5e1",
+          "bytes": 9601,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88ATKiG1-RQJQY1hbdJHz-/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88ATKiG1-RQJQY1hbdJHz-/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "a1b98b859d4ef2f065243c7b68f5406ee7cbc61f1b1f187d9bf4521b9eed16c7",
+          "bytes": 9596,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/88ATKiG1-RQJQY1hbdJHz-/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "9927650c4d63d263538515149ffea14566ef234684fe33988047f040924e8b7c",
+          "bytes": 9596,
+          "reason": null,
+          "change": "new"
+        }
+      },
+      {
+        "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/8bGLvRMNi1j2ubZdJVcEPc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+        "reference": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/8bGLvRMNi1j2ubZdJVcEPc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "864627dec7cd536b48ec9432fdf5c2301b10b1ae29f0a69d22d4a2b0819d4992",
+          "bytes": 9563,
+          "reason": null,
+          "change": "new"
+        },
+        "second": {
+          "url": "https://e.video-cdn.net/players/6vcZa2Evr9zyMDkhfq6WGQ/videos/8bGLvRMNi1j2ubZdJVcEPc/config?ref=https%3A%2F%2Fwww.dhl.com%2F",
+          "result": "verified",
+          "status": 200,
+          "sha256": "fe2e6474b0f56b2d51592fce05c4d3d955e5a497cdedeefa90b799d1b16a40c9",
+          "bytes": 9563,
+          "reason": null,
+          "change": "new"
+        }
+      }
+    ],
+    "missingSample": [
+      {
+        "url": "https://20-161-78-67_s-23-205-106-157_ts-1798273808-clienttons-s.akamaihd.net/eum/results.txt",
+        "result": "verified",
+        "status": 200,
+        "sha256": "662efaf46c617ddbcb8ff4a2a8f64cffd3d93630f1003f8e66511f369b87730f",
+        "bytes": 8,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.009608381510389674&username=Unknown&timemark=1798274573097",
+        "result": "verified",
+        "status": 200,
+        "sha256": "dd13d0ee22db36909642372e6f1eafa968672668ca5c8d9bcb1d8c89d0f38384",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.02511623430265686&username=Unknown&timemark=1798274422447",
+        "result": "verified",
+        "status": 200,
+        "sha256": "81c8e99c508dc49f2c03278a6e5e9a1296d18470857de6b22f04ed5d58fd430c",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.06109164271820644&username=Unknown&timemark=1798273764479",
+        "result": "verified",
+        "status": 200,
+        "sha256": "c4fd2f6dca8b16e813f78c200e8e66a849f52e7ffc11fc3feaa6a626bcc4b32f",
+        "bytes": 108,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.06938661603645324&username=Unknown&timemark=1798273538513",
+        "result": "verified",
+        "status": 200,
+        "sha256": "efc4598b7e7d1f595b03693ab513909cc2b93a91654d088ef98e3e16f88c484c",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.08493637314140234&username=Unknown&timemark=1798274527120",
+        "result": "verified",
+        "status": 200,
+        "sha256": "88165352b918a311438b053d83fb19a3ea93d235440b83dc0b627fe5657236e6",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.08751676348605297&username=Unknown&timemark=1798274539604",
+        "result": "verified",
+        "status": 200,
+        "sha256": "082fd5be42eb18380acce5ffc4bc220dfd9a99a0deed70319af1ac443b5abe02",
+        "bytes": 100,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.09088545479811827&username=Unknown&timemark=1798273893225",
+        "result": "verified",
+        "status": 200,
+        "sha256": "be33b8b82ee968754dda19c3582686e2bd206b1c92682b8f064b3b08de3376f1",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.10621693550379652&username=Unknown&timemark=1798274752400",
+        "result": "verified",
+        "status": 200,
+        "sha256": "b981d086afcd414000020f8bff8ba530ad4892870bc644c144110eecafb33ecd",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.10863367286958148&username=Unknown&timemark=1798273601642",
+        "result": "verified",
+        "status": 200,
+        "sha256": "6a53d3e118a4b70345d5a184ee46f04973b21cccc09ad3422c1f3673104e46d5",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.12792579981409802&username=Unknown&timemark=1798274772158",
+        "result": "verified",
+        "status": 200,
+        "sha256": "ea31e530b670da50d1bf32d446ebd7f6f72bc2e5523fd87259030fd44b3211a9",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.13620988863807015&username=Unknown&timemark=1798273749576",
+        "result": "verified",
+        "status": 200,
+        "sha256": "2bca0b9d6a373de86683621d98d4c5b1268a15c9a9c05fe3ebb6dcf4d1f056ca",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.1376231640722987&username=Unknown&timemark=1798274590955",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4c7282c770e7b2c99335ae5c5f5f86a4600f5e3f3632025a5b444d715fcf4083",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.14463339469824732&username=Unknown&timemark=1798273676156",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e9cafaae322c370eee4ebe3fe7d4816f7704b5dfa16f84362ec8d2b5092b7472",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.14514398917955795&username=Unknown&timemark=1798273889516",
+        "result": "verified",
+        "status": 200,
+        "sha256": "9aecd2121d5c88719a05cf086ad883f779ec0c6a67d0377dc0fc2ab780725b2c",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.1455806696401778&username=Unknown&timemark=1798273895442",
+        "result": "verified",
+        "status": 200,
+        "sha256": "11e68c502c60768d853fbfb0fda09d2a53afbe15770cb790926b63e99b4abff2",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.14941921725728002&username=Unknown&timemark=1798273760539",
+        "result": "verified",
+        "status": 200,
+        "sha256": "467ca1130d0445d8ae71741e5aef6ef83dc03f41816ec6c2a40bd80ef0b6c3f8",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.15799449597534854&username=Unknown&timemark=1798274494040",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e90b47366eb9a93251d499213e82ad93bbfc98a2e32af7d0857e32426a801764",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.1607840252280589&username=Unknown&timemark=1798273515434",
+        "result": "verified",
+        "status": 200,
+        "sha256": "dfed2b59a8945bb0d7eccd0a7ffb14ac5a743ccc472fb24cda09a276cd741afa",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.16425723930550307&username=Unknown&timemark=1798274585818",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5de55da24416080178b9f8c3f4f3d8ee6293ebc2b841e2723ad40071282e663a",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.17783435995054264&username=Unknown&timemark=1798273764084",
+        "result": "verified",
+        "status": 200,
+        "sha256": "eb316b46c2d22e0cb4a3fe3814c06274de78f1b1a68447854dd424f9b992437c",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.20991082661612326&username=Unknown&timemark=1798274329753",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e8fb2cf24f9d9215814d4c0b1bdd49b66f884d8386a20ba66538e742f55b19a6",
+        "bytes": 108,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.21027493935261699&username=Unknown&timemark=1798274776253",
+        "result": "verified",
+        "status": 200,
+        "sha256": "987ef280161cf8110b4f8becb58be6b6147cfc1460b85a013f7803646aa1a6bb",
+        "bytes": 99,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.22121723739073218&username=Unknown&timemark=1798273593193",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4c2f6de41cc034e8c0ed124b67f1fe704e56db211394f53b9d9fef10853d94bc",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.2367969509769564&username=Unknown&timemark=1798274539946",
+        "result": "verified",
+        "status": 200,
+        "sha256": "8ed1bcca3509e1cccec7d9d198cc05ca73437e67535829c1f85679e2b1d85374",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      }
+    ],
+    "addedSample": [
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.00009493713659036729&username=Unknown&timemark=1798276473522",
+        "result": "verified",
+        "status": 200,
+        "sha256": "256897375fc924ffb9195fefaa419ed1f0ff266b04ee081d18a2155eca9864e0",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.06006038483127829&username=Unknown&timemark=1798276302762",
+        "result": "verified",
+        "status": 200,
+        "sha256": "85d56907ede25efe25d1f420b3c4e4bc9e0df2aa6f43b093035d75f89f12f77c",
+        "bytes": 100,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.09027612579784394&username=Unknown&timemark=1798276473014",
+        "result": "verified",
+        "status": 200,
+        "sha256": "46314b99c5eb02881668ae456e0e55ee09437b78a787958108955991bfde3814",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.1297977589884315&username=Unknown&timemark=1798276235512",
+        "result": "verified",
+        "status": 200,
+        "sha256": "2f4278a516c75a0c7b70fb41ff0dbd6560ccce6a9fa39a5bd1c2b40aa2cca5d4",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.1578083955219638&username=Unknown&timemark=1798276426558",
+        "result": "verified",
+        "status": 200,
+        "sha256": "803a03e49d0cd5b584c0d19857a1a7398bf068090b0f8e3a968b76713ffc8eeb",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.17845355117416783&username=Unknown&timemark=1798276616684",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4b78d8cf5e06162feb1c063b1d1d5eb30d7d14c91fb0dcd5d6148863f7b50785",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.18401225703415458&username=Unknown&timemark=1798276632856",
+        "result": "verified",
+        "status": 200,
+        "sha256": "cc73c8408914f3e9571028ea527de7917c0c5aeb0d6e3002933629a8119749ae",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.20003396561030706&username=Unknown&timemark=1798276307003",
+        "result": "verified",
+        "status": 200,
+        "sha256": "9369b89d681b4d83423537251872aec810a2083c235e5786a5efd2f210bdf0ef",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.2271987905022016&username=Unknown&timemark=1798276440821",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f9da6bd0e04347e3fdb6c8ff95a0874de40655af9b72b4cc83bdaf69f6224680",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.2521684232060545&username=Unknown&timemark=1798276668679",
+        "result": "verified",
+        "status": 200,
+        "sha256": "0a398c975d4905a3a9c6ece513f8f0d4f47643c3f6a144f0f697f838985397a9",
+        "bytes": 108,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.2897615906729686&username=Unknown&timemark=1798276480944",
+        "result": "verified",
+        "status": 200,
+        "sha256": "bd140322483f9c20300fa3e4de3337c4429ca48ee3813b44f8105b28c93a78bd",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.29433789077411865&username=Unknown&timemark=1798276639269",
+        "result": "verified",
+        "status": 200,
+        "sha256": "e67d1019152bff7c32f8ccd76a6f09def599ac9960ad4eabae04222c2cee756d",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.31070116085492183&username=Unknown&timemark=1798276648380",
+        "result": "verified",
+        "status": 200,
+        "sha256": "f4b494707079a2bd51f190f4e4eb95aa8e1da876b0e99886f9ecee97b742eace",
+        "bytes": 100,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.34447501451451634&username=Unknown&timemark=1798276299537",
+        "result": "verified",
+        "status": 200,
+        "sha256": "ea25b59af8a5ac635610dc9ea76fc56660e0a2980c5ae5574cca84c6f8a6d0aa",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.4089570299587131&username=Unknown&timemark=1798276322636",
+        "result": "verified",
+        "status": 200,
+        "sha256": "08fea6a923fb2c5dbd6d815c80c4ddcd66f43672798e8e10ce208a0dbb870d1e",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.4107313219991673&username=Unknown&timemark=1798276625258",
+        "result": "verified",
+        "status": 200,
+        "sha256": "4e3499446d98b4a0e6ea90463840a966d9a2b36ca489f5e590cd7886b657f74e",
+        "bytes": 100,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.41517392753180593&username=Unknown&timemark=1798276647318",
+        "result": "verified",
+        "status": 200,
+        "sha256": "97a9d857aeab69d41f6ca4a5cc766d4e04cc5aaf6aba30ac6abaeb5e047f2cde",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.4509213830179942&username=Unknown&timemark=1798276477899",
+        "result": "verified",
+        "status": 200,
+        "sha256": "5fde490528cd7df423802074216d85e7af7a57f8db663c44a2260ac488019363",
+        "bytes": 108,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.4612205427960835&username=Unknown&timemark=1798276484984",
+        "result": "verified",
+        "status": 200,
+        "sha256": "c7b23c509129522dda0c583b9d3d828ac746a5afc342b777ab4d03e838437e16",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.48851397322461776&username=Unknown&timemark=1798276649429",
+        "result": "verified",
+        "status": 200,
+        "sha256": "de9e37561b6b3adeb57c2ca4c512f07a276aacf55b721aaa50bee064b2850886",
+        "bytes": 100,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.4999513774666653&username=Unknown&timemark=1798276678561",
+        "result": "verified",
+        "status": 200,
+        "sha256": "98f6711cf6d9648328dbdaa0d6093b692bb3fa32fb995f3d7d7883e84e6eba25",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.5211734621011032&username=Unknown&timemark=1798276438811",
+        "result": "verified",
+        "status": 200,
+        "sha256": "1570b7dc2a7a84f14375dc3aacae1b08febb83280d2dcfdd4d781102809289f2",
+        "bytes": 98,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.5214170012050378&username=Unknown&timemark=1798276487683",
+        "result": "verified",
+        "status": 200,
+        "sha256": "d3d8671bf48bcbf907b6e3ca86b385ca395ac0624e43321632608300b7123ace",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.5395490477818009&username=Unknown&timemark=1798276324887",
+        "result": "verified",
+        "status": 200,
+        "sha256": "1e76c1c6a20e89903528f662dde213cff9341c547a237df34ad3c4c903f4d000",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      },
+      {
+        "url": "https://a-fds.youborafds01.com/data?outputformat=json&system=movingimage&pluginVersion=6.8.67-adapterless-js&requestNumber=0.546509571165838&username=Unknown&timemark=1798276434248",
+        "result": "verified",
+        "status": 200,
+        "sha256": "7349e4727c8391377cd5feaddb018168cc18e10f599dcc83e5e643c8bd030b1d",
+        "bytes": 109,
+        "reason": null,
+        "change": "new"
+      }
+    ]
+  },
+  "coverage": {
+    "available": true,
+    "visits": {
+      "reference": 662,
+      "second": 662,
+      "identical": 244
+    },
+    "missingVisitsCount": 0,
+    "extraVisitsCount": 0,
+    "statusChangedCount": 418,
+    "finalPathChangedCount": 11,
+    "missingVisits": [],
+    "extraVisits": [],
+    "statusChanged": [
+      {
+        "key": "/ae-ar/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fr-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fr-en/home/tracking.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fr-en/home/request-a-business-account.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fr-en/home/book-online.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/af-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/al-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ao-pt/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ar-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/at-de/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ba-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bb-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/au-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bd-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/be-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bg-bg/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bh-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bm-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bj-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bn-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bo-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bt-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bs-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/br-pt/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bw-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/bz-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cd-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cg-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ca-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ch-de/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ci-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cl-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cm-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cn-zh/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/co-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cr-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cw-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cy-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/cz-cs/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/de-de/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/do-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/dk-da/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ec-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ee-et/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/eg-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/et-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/es-es/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fj-en/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/fi-fi/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      },
+      {
+        "key": "/ga-fr/home.html@desktop",
+        "reference": 200,
+        "second": 429
+      }
+    ],
+    "finalPathChanged": [
+      {
+        "key": "/cw-en/home.html@desktop",
+        "reference": "https://mydhl.express.dhl/xc/en/home.html",
+        "second": "https://www.dhl.com/cw-en/home.html"
+      },
+      {
+        "key": "/fr-en/home/careers.html@desktop",
+        "reference": "https://careers.dhl.com/global/en",
+        "second": "https://www.dhl.com/fr-en/home/careers.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/create-new-shipment.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/home.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/create-new-shipment.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/exp-customs-services.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/ship/customs-services.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/exp-customs-services.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/mydhl-privacy-and-cookies.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/footer/privacy-and-cookies.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/mydhl-privacy-and-cookies.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/get-a-quote.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/home.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/get-a-quote.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/rate-and-quote.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/shipment.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/rate-and-quote.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/portal.html@desktop",
+        "reference": "https://mydhl.express.dhl/fr/en/home.html",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/portal.html"
+      },
+      {
+        "key": "/fr-en/home/redirect/express/schedule-on-demand-delivery.html@desktop",
+        "reference": "https://delivery.dhl.com/prg/on-demand-delivery.xhtml",
+        "second": "https://www.dhl.com/fr-en/home/redirect/express/schedule-on-demand-delivery.html"
+      },
+      {
+        "key": "/fr-en/home/ship/direct-mail-for-business.html@desktop",
+        "reference": "https://www.deutschepost.com/en/business-customers.html",
+        "second": "https://www.dhl.com/fr-en/home/ship/direct-mail-for-business.html"
+      },
+      {
+        "key": "/cw-en/home.html@mobile",
+        "reference": "https://mydhl.express.dhl/xc/en/home.html",
+        "second": "https://www.dhl.com/cw-en/home.html"
+      }
+    ]
+  },
+  "totals": {
+    "reference": {
+      "routesCrawled": 331,
+      "verified": 7530,
+      "failed": 3090,
+      "redirect": 19,
+      "bytesStored": 705516817,
+      "thisRun": {
+        "observed": 10639,
+        "verified": 7530,
+        "failed": 3090,
+        "redirect": 19,
+        "new": 7530,
+        "changed": 0,
+        "unchanged": 0,
+        "bytesVerified": 705516817,
+        "bytesNew": 705516817
+      }
+    },
+    "second": {
+      "routesCrawled": 331,
+      "verified": 7298,
+      "failed": 775,
+      "redirect": 14,
+      "bytesStored": 1043045167,
+      "thisRun": {
+        "observed": 8087,
+        "verified": 7298,
+        "failed": 775,
+        "redirect": 14,
+        "new": 7298,
+        "changed": 0,
+        "unchanged": 0,
+        "bytesVerified": 1043045167,
+        "bytesNew": 1043045167
+      }
+    }
+  }
+}
