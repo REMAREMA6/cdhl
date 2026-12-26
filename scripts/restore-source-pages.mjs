@@ -119,6 +119,7 @@ await runPool(restore, 6, async item => {
       return;
     }
     const rewritten = source.replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, "CDHL");
+    await fs.mkdir(path.dirname(item.file), { recursive: true });
     await fs.writeFile(item.file, rewritten);
     restoredPages++;
     for (const asset of collectResources(source, response.url || origin + item.route)) resourceQueue.set(asset.pathname, asset);
@@ -128,6 +129,28 @@ await runPool(restore, 6, async item => {
     console.log("PAGE FAILED", item.route, error.message);
   }
 });
+
+// Restore the quote app's locale dictionaries; without these files its form renders i18n keys.
+let restoredQuoteLocales = 0, skippedQuoteLocales = 0;
+await runPool([...selectorLocales], 8, async locale => {
+  const country = locale.split("-")[0];
+  const url = origin + "/content/dhl/" + country + "/" + locale + "/content-api/book-online-express.data.json";
+  try {
+    const response = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+    if (!response.ok) { skippedQuoteLocales++; return; }
+    const data = await response.json();
+    if (!data?.labels || Object.keys(data.labels).length < 100) { skippedQuoteLocales++; return; }
+    const target = path.join(root, "site/content/dhl", country, locale, "content-api/book-online-express.data.json");
+    await fs.mkdir(path.dirname(target), { recursive: true });
+    const content = JSON.stringify(data).replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, "CDHL");
+    await fs.writeFile(target, content);
+    restoredQuoteLocales++;
+  } catch (error) {
+    skippedQuoteLocales++;
+    console.log("QUOTE I18N FAILED", locale, error.message);
+  }
+});
+console.log("Quote translation fixtures:", JSON.stringify({ restoredQuoteLocales, skippedQuoteLocales }));
 
 const pending = [...resourceQueue.values()].filter(item => {
   try { return !requireExists(localAssetPath(item.pathname)); } catch { return false; }
