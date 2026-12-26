@@ -5,7 +5,7 @@ const root = process.cwd();
 const pagesRoot = path.join(root, "site/fr-en/home");
 const assetsRoot = path.join(root, "site/assets");
 const origin = "https://www.dhl.com";
-const concurrency = 12;
+const concurrency = 6;
 const maxAssets = 2500;
 const headers = { "user-agent": "Mozilla/5.0 (compatible; CDHLParityRestore/1.0)", "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" };
 
@@ -171,7 +171,15 @@ while (batch.length && restoredAssets + failedAssets < maxAssets) {
     const target = localAssetPath(item.pathname);
     try {
       await fs.mkdir(path.dirname(target), { recursive: true });
-      const response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+      let response;
+      for (let attempt = 0; attempt < 4; attempt++) {
+        response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
+        if (response.status === 429 && attempt < 3) {
+          await new Promise(resolve => setTimeout(resolve, 3000 * (attempt + 1)));
+          continue;
+        }
+        break;
+      }
       if (!response.ok) throw new Error("HTTP " + response.status);
       const bytes = Buffer.from(await response.arrayBuffer());
       if (!bytes.length || bytes.length > 20 * 1024 * 1024) throw new Error("Unexpected asset size: " + bytes.length);
