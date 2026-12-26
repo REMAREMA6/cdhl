@@ -14,55 +14,24 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Find and delete only the old cdhl Pages project
+      - name: Verify and delete the old cdhl Pages project through the token proxy
         env:
-          CLOUDFLARE: ${{ secrets.CLOUDFLARE }}
+          PROXY_SERVICE_KEY: ${{ secrets.CLOUDFLARE }}
+          ACCOUNT_ID: 23e69bd189dea7425b487edc54c9a8d9
+          BASE: https://token-proxy-wb30.onrender.com/api/forward/375d65e4-92d8-4f09-8d70-716da898e7c4/api.cloudflare.com/client/v4
         shell: bash
         run: |
           set -euo pipefail
-          if [ -z "${CLOUDFLARE:-}" ]; then
-            echo "::error::The CLOUDFLARE Actions secret is not available."
+          if [ -z "${PROXY_SERVICE_KEY:-}" ]; then
+            echo "::error::The CLOUDFLARE Actions secret is unavailable."
             exit 1
           fi
-
-          accounts_json="$(curl --fail --silent --show-error \
-            -H "Authorization: Bearer $CLOUDFLARE" \
-            -H "Content-Type: application/json" \
-            "https://api.cloudflare.com/client/v4/accounts")"
-          echo "$accounts_json" | jq -e '.success == true' >/dev/null
-
-          mapfile -t account_ids < <(echo "$accounts_json" | jq -r '.result[].id')
-          if [ "${#account_ids[@]}" -eq 0 ]; then
-            echo "::error::No Cloudflare accounts are accessible with CLOUDFLARE."
-            exit 1
-          fi
-
-          matches=()
-          for account_id in "${account_ids[@]}"; do
-            projects="$(curl --fail --silent --show-error \
-              -H "Authorization: Bearer $CLOUDFLARE" \
-              -H "Content-Type: application/json" \
-              "https://api.cloudflare.com/client/v4/accounts/$account_id/pages/projects?per_page=100")"
-            echo "$projects" | jq -e '.success == true' >/dev/null
-            if echo "$projects" | jq -e '.result[]? | select(.name == "cdhl")' >/dev/null; then
-              matches+=("$account_id")
-            fi
-          done
-
-          if [ "${#matches[@]}" -eq 0 ]; then
-            echo "No Cloudflare Pages project named cdhl found; nothing to delete."
-            exit 0
-          fi
-          if [ "${#matches[@]}" -ne 1 ]; then
-            echo "::error::Found cdhl Pages projects in multiple accounts; refusing ambiguous deletion."
-            exit 1
-          fi
-
-          account_id="${matches[0]}"
-          echo "Found the exact Pages project cdhl in account $account_id."
-          response="$(curl --fail --silent --show-error -X DELETE \
-            -H "Authorization: Bearer $CLOUDFLARE" \
-            -H "Content-Type: application/json" \
-            "https://api.cloudflare.com/client/v4/accounts/$account_id/pages/projects/cdhl")"
-          echo "$response" | jq -e '.success == true' >/dev/null
-          echo "Deleted Cloudflare Pages project cdhl."
+          headers=(-H "Authorization: Bearer $PROXY_SERVICE_KEY" -H "Accept: application/json")
+          project="$(curl --fail-with-body --silent --show-error --max-time 30 "${headers[@]}" \
+            "$BASE/accounts/$ACCOUNT_ID/pages/projects/cdhl")"
+          echo "$project" | jq -e '.success == true and .result.name == "cdhl" and .result.subdomain == "cdhl.pages.dev"' >/dev/null
+          echo "Verified the exact old project cdhl (cdhl.pages.dev)."
+          result="$(curl --fail-with-body --silent --show-error --max-time 30 -X DELETE "${headers[@]}" \
+            "$BASE/accounts/$ACCOUNT_ID/pages/projects/cdhl")"
+          echo "$result" | jq -e '.success == true' >/dev/null
+          echo "Cloudflare Pages project cdhl deleted successfully."
