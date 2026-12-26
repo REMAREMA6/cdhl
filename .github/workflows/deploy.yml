@@ -252,7 +252,7 @@ jobs:
             const pageChecks = [
               { path: '/fr-en/home/aerospace-and-industrial-technologies/aerospace.html', title: /Aerospace/i },
               { path: '/fr-en/home/auto-mobility-logistics/case-studies.html', title: /Auto-Mobility Case Studies/i },
-              { path: '/fr-en/home/about-us.html', title: /About Us/i },
+              { path: '/fr-en/home/about-us.html', title: /About Us/i, cookieConsent: true },
               { path: '/ng-en/home.html', title: /Nigeria/i, lang: 'en-NG' },
               { path: '/fr-fr/home.html', title: /France/i, lang: 'fr-FR' },
               { path: '/ae-ar/home.html', title: /الإمارات/i, lang: 'ar-AE' },
@@ -267,7 +267,7 @@ jobs:
                     const html = await response.text();
                     const title = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '';
                     const lang = (html.match(/<html[^>]+lang=[\"']([^\"']+)/i) || [])[1] || '';
-                    result = { status: response.status, title, lang, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) && (!check.lang || check.lang === lang) };
+                    result = { status: response.status, title, lang, ok: response.ok && check.title.test(title) && !/Tracking\s*-\s*CDHL/i.test(title) && (!check.lang || check.lang === lang) && (!check.cookieConsent || html.includes('cdhl-cookie-consent-script')) };
                   } catch (error) {
                     result = { ok: false, error: String(error) };
                   }
