@@ -23,6 +23,10 @@
     {
       "source": "/utapi",
       "destination": "/api/worker"
+    },
+    {
+      "source": "/bLFIq/:path*",
+      "destination": "/api/worker"
     }
   ]
 }
