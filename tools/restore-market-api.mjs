@@ -46,6 +46,20 @@ for (const cc of markets) {
   }
 }
 
+const bookAssets = path.join(site, 'assets/fragments/cj-v2/book-online/assets');
+const flagNames = new Set();
+for (const name of await fs.readdir(bookAssets)) {
+  if (!/\\.(?:js|css)$/i.test(name)) continue;
+  const source = await fs.readFile(path.join(bookAssets, name), 'utf8');
+  for (const match of source.matchAll(/[A-Z]{2}-[A-Za-z0-9_-]+\\.svg/g)) flagNames.add(match[0]);
+}
+for (const name of [...flagNames].sort()) {
+  const file = 'fragments/cj-v2/book-online/assets/' + name;
+  if (!await fs.access(path.join(site, 'assets', file)).then(() => true).catch(() => false)) {
+    jobs.push({ kind: 'flag', file, url: 'https://www.dhl.com/assets/' + file });
+  }
+}
+const expectedFiles = locales.length + markets.length * 4 + flagNames.size;
 const outcomes = [];
 for (let index = 0; index < jobs.length; index++) {
   const job = jobs[index];
@@ -54,7 +68,7 @@ for (let index = 0; index < jobs.length; index++) {
     if (index > 0) await sleep(1200);
     try {
       const response = await fetch(job.url, {
-        headers: { 'User-Agent': ua, 'Accept': 'application/json,*/*', 'Accept-Language': 'en-US,en;q=0.9' },
+        headers: { 'User-Agent': ua, 'Accept': job.kind === 'flag' ? 'image/svg+xml,*/*' : 'application/json,*/*', 'Accept-Language': 'en-US,en;q=0.9' },
         signal: AbortSignal.timeout(30000)
       });
       outcome.status = response.status;
@@ -73,18 +87,35 @@ for (let index = 0; index < jobs.length; index++) {
         await sleep(10000 * attempt);
         continue;
       }
-      if (!response.ok || !outcome.contentType.includes('application/json')) {
+      if (!response.ok) {
         outcome.error = 'HTTP ' + response.status + ' ' + outcome.contentType;
         break;
       }
-      const data = await response.json();
+      const buffer = Buffer.from(await response.arrayBuffer());
+      if (job.kind === 'flag') {
+        if (!/svg|xml/i.test(outcome.contentType) || !buffer.toString('utf8').includes('<svg')) {
+          outcome.error = 'Response was not an SVG flag';
+          break;
+        }
+        const destination = path.join(site, 'assets', job.file);
+        await fs.mkdir(path.dirname(destination), { recursive: true });
+        await fs.writeFile(destination, buffer);
+        outcome.saved = true;
+        outcome.bytes = buffer.length;
+        break;
+      }
+      if (!outcome.contentType.includes('application/json')) {
+        outcome.error = 'Unexpected content type ' + outcome.contentType;
+        break;
+      }
+      const data = JSON.parse(buffer.toString('utf8'));
       if (!job.valid(data)) {
         outcome.error = 'JSON did not match expected schema';
         break;
       }
       const destination = path.join(site, 'assets', job.file);
       await fs.mkdir(path.dirname(destination), { recursive: true });
-      const serialized = JSON.stringify(data);
+      const serialized = JSON.stringify(data).replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, 'CDHL');
       await fs.writeFile(destination, serialized);
       outcome.saved = true;
       outcome.bytes = Buffer.byteLength(serialized);
@@ -100,14 +131,14 @@ for (let index = 0; index < jobs.length; index++) {
   }
 }
 
-const counts = Object.fromEntries(['dictionary', 'ots', 'adt', 'fs', 'lead'].map(kind => [kind, {
+const counts = Object.fromEntries(['dictionary', 'ots', 'adt', 'fs', 'lead', 'flag'].map(kind => [kind, {
   attempted: outcomes.filter(item => item.kind === kind).length,
   saved: outcomes.filter(item => item.kind === kind && item.saved).length,
   failed: outcomes.filter(item => item.kind === kind && !item.saved).length
 }]));
 const requiredFailures = outcomes.filter(item =>
   ['FR', 'NG', 'AE', 'DE', 'GB', 'US'].includes(item.market) &&
-  item.kind !== 'dictionary' && !item.saved);
+  !['dictionary', 'flag'].includes(item.kind) && !item.saved);
 const requiredLocales = ['fr-en', 'ng-en', 'ae-ar', 'de-de', 'gb-en', 'us-en'];
 const requiredDictionaryFailures = outcomes.filter(item =>
   requiredLocales.includes(item.locale) && !item.saved);
@@ -115,7 +146,8 @@ const report = {
   generatedAt: new Date().toISOString(),
   localeCount: locales.length,
   marketCount: markets.length,
-  skippedExistingFiles: locales.length + markets.length * 4 - jobs.length,
+  expectedFiles,
+  skippedExistingFiles: expectedFiles - jobs.length,
   counts,
   requiredFailures,
   requiredDictionaryFailures,
