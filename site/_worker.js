@@ -198,6 +198,11 @@ export default{async fetch(req,env){
     }
     return local;
   }
+  if(p.startsWith('/logos/')){
+    const target=new URL('/assets/cdn.cookielaw.org'+p,req.url);
+    const r=await env.ASSETS.fetch(new Request(target,req));
+    if(r.ok)return r;
+  }
   if(p.startsWith('/bLFIq/')){
     const target=new URL('/assets'+p,req.url);
     const as=await env.ASSETS.fetch(new Request(target,req));

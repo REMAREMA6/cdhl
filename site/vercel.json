@@ -27,6 +27,10 @@
     {
       "source": "/bLFIq/:path*",
       "destination": "/api/worker"
+    },
+    {
+      "source": "/logos/:path*",
+      "destination": "/api/worker"
     }
   ]
 }
