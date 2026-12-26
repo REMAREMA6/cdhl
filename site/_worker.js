@@ -44,6 +44,11 @@ export default{async fetch(req,env){
     const html=await page.text();
     return new Response(html,{status:404,headers:{'content-type':'text/html; charset=utf-8','cache-control':'public, max-age=300'}});
   }
+  // Business-account logger: DHL returns a numeric transaction id (text body).
+  if(p==='/fragments/guest/api/v2/logger/start_business_transaction'){
+    const id=String(Date.now())+String(Math.floor(Math.random()*1e6)).padStart(6,'0');
+    return new Response(id,{headers:{'content-type':'application/json','cache-control':'no-store'}});
+  }
   if(p==='/utapi'){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
     return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
