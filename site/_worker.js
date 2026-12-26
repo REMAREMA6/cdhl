@@ -158,7 +158,7 @@ export default{async fetch(req,env){
     const origin=new URL(req.url);
     origin.protocol='https:';
     origin.hostname='www.dhl.com';
-    origin.pathname=p.replace(/^\\/assets/,'');
+    origin.pathname=p.replace(/^\/assets/,'');
     return fetch(new Request(origin,req));
   }
   if(p.startsWith('/fragments/')){
