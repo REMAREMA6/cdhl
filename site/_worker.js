@@ -152,7 +152,28 @@ export default{async fetch(req,env){
     u.pathname='/assets'+(p.startsWith('/etc.clientlibs/')?'/etc/clientlibs/'+p.slice('/etc.clientlibs/'.length):p);
     return env.ASSETS.fetch(new Request(u,req));
   }
-  if(p.startsWith('/fragments/')){u.pathname='/assets'+p;return env.ASSETS.fetch(new Request(u,req));}
+  if(p.startsWith('/fragments/')){
+    const localPath='/assets'+p;
+    u.pathname=localPath;
+    const local=await env.ASSETS.fetch(new Request(u,req));
+    if(local.ok)return local;
+    // The captured guest remote was saved with an underscore in its filename,
+    // while DHL's live HTML requests the dot-separated original filename.
+    if(p==='/fragments/guest/main.4d5f5ceabe422a19b195.js'){
+      const alias=new URL('/assets/fragments/guest/main_4d5f5ceabe422a19b195.js',req.url);
+      const response=await env.ASSETS.fetch(new Request(alias,req));
+      if(response.ok)return response;
+    }
+    // DHL loads lazy CSS/JS chunks and some market SVGs only after the page
+    // starts. If a captured asset is absent, fetch that exact original path.
+    if(p.startsWith('/fragments/guest/')||p.startsWith('/fragments/cj-v2/book-online/assets/')){
+      const origin=new URL(req.url);
+      origin.protocol='https:';
+      origin.hostname='www.dhl.com';
+      return fetch(new Request(origin,req));
+    }
+    return local;
+  }
   if(p==='/assets/bLFIq/8oIB1/KSSiBv/dFKo/zwh3/LiNi/ZQQ/RIHwfCSpY'){
     const asset=await env.ASSETS.fetch(req);
     const headers=new Headers(asset.headers);
