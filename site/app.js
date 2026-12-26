@@ -69,7 +69,12 @@ async function track() {
         renderError(body.message || 'No shipment found for this tracking number.');
         return;
       }
-      all.push(body.shipment);
+      const shipment = body.shipment || (Array.isArray(body.shipments) ? body.shipments[0] : null);
+      if (!shipment) {
+        renderError('No shipment found for this tracking number.');
+        return;
+      }
+      all.push(shipment);
     }
     results.innerHTML = '';
     for (const s of all) {
