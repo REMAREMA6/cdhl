@@ -1,0 +1,156 @@
+name: Crawl DHL frontend assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      route_filter:
+        description: "Optional substring filter on route paths (smoke test only; not committed)"
+        required: false
+        default: ""
+      limit:
+        description: "Max routes to crawl (smoke test only; 0 = all; not committed)"
+        required: false
+        default: "0"
+      viewports:
+        description: "Comma-separated viewports to crawl (desktop,mobile)"
+        required: false
+        default: "desktop,mobile"
+      concurrency:
+        description: "Parallel page visits per viewport"
+        required: false
+        default: "5"
+      second_pass:
+        description: "Run a second full crawl to check reproducibility"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cdhl-asset-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl-assets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Checkout deploy branch
+        uses: actions/checkout@v4
+        with:
+          ref: deploy
+          fetch-depth: 1
+          lfs: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+
+      - name: Decide run mode
+        id: mode
+        env:
+          ROUTE_FILTER: ${{ inputs.route_filter }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ -n "$ROUTE_FILTER" ] || [ "$LIMIT" != "0" ]; then
+            echo "smoke=true" >> "$GITHUB_OUTPUT"
+            echo "out=/tmp/crawl-smoke" >> "$GITHUB_OUTPUT"
+          else
+            echo "smoke=false" >> "$GITHUB_OUTPUT"
+            echo "out=crawl" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Crawl DHL frontend assets at runtime
+        env:
+          ROUTE_FILTER: ${{ inputs.route_filter }}
+          LIMIT: ${{ inputs.limit }}
+          VIEWPORTS: ${{ inputs.viewports }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+        run: |
+          set -euo pipefail
+          node crawl/scripts/crawl-assets.mjs \
+            --out "${{ steps.mode.outputs.out }}" \
+            --site site \
+            --filter "$ROUTE_FILTER" \
+            --limit "$LIMIT" \
+            --viewports "$VIEWPORTS" \
+            --concurrency "$CONCURRENCY"
+
+      - name: Verify manifest, stored files and dependency closure
+        run: node crawl/scripts/verify-manifest.mjs "${{ steps.mode.outputs.out }}"
+
+      - name: Stage large binary assets with Git LFS
+        if: steps.mode.outputs.smoke == 'false'
+        run: bash crawl/scripts/stage-lfs.sh
+
+      - name: Commit crawl outputs to deploy
+        if: steps.mode.outputs.smoke == 'false'
+        run: |
+          set -euo pipefail
+          git config user.name "REMAREMA6"
+          git config user.email "rema6rema6rema6@gmail.com"
+          git add crawl .gitattributes
+          if git diff --cached --quiet; then
+            echo "No crawl output changes to commit"
+            exit 0
+          fi
+          git commit -m "Crawl DHL frontend assets ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git pull --rebase origin deploy
+          git push origin HEAD:deploy
+
+      - name: Second crawl pass for reproducibility check
+        if: steps.mode.outputs.smoke == 'false' && inputs.second_pass
+        env:
+          VIEWPORTS: ${{ inputs.viewports }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/crawl-repro
+          node crawl/scripts/crawl-assets.mjs \
+            --out /tmp/crawl-repro \
+            --site site \
+            --routes crawl/routes.json \
+            --viewports "$VIEWPORTS" \
+            --concurrency "$CONCURRENCY"
+          node crawl/scripts/compare-runs.mjs \
+            crawl/asset-manifest.json \
+            /tmp/crawl-repro/asset-manifest.json \
+            crawl/reproducibility.json
+
+      - name: Commit reproducibility report
+        if: steps.mode.outputs.smoke == 'false' && inputs.second_pass
+        run: |
+          set -euo pipefail
+          git config user.name "REMAREMA6"
+          git config user.email "rema6rema6rema6@gmail.com"
+          git add crawl/reproducibility.json
+          if git diff --cached --quiet; then
+            echo "No reproducibility report change"
+            exit 0
+          fi
+          git commit -m "Record crawler reproducibility check ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git pull --rebase origin deploy
+          git push origin HEAD:deploy
+
+      - name: Upload crawl reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhl-asset-crawl-report
+          path: |
+            ${{ steps.mode.outputs.out }}/asset-manifest.json
+            ${{ steps.mode.outputs.out }}/coverage.json
+            ${{ steps.mode.outputs.out }}/unresolved.json
+            ${{ steps.mode.outputs.out }}/dependency-graph.json
+            ${{ steps.mode.outputs.out }}/run-report.json
+            ${{ steps.mode.outputs.out }}/verification.json
+            ${{ steps.mode.outputs.out }}/routes.json
+            crawl/reproducibility.json
+          if-no-files-found: warn
