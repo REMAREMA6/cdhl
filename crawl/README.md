@@ -36,6 +36,10 @@ this project, run in GitHub Actions (`.github/workflows/crawl-assets.yml`) and c
 2. **Runtime capture** — every route is visited in desktop (1365×900, DPR 1) and mobile
    (390×844, DPR 2, touch) viewports with a fresh browser context, real Chrome user agent,
    HTTP cache bypassed by isolation and service workers blocked so every request is visible.
+   Playwright launches full Chromium in new-headless mode (`channel: 'chromium'`; falls back
+   to the bundled headless shell only if that launch fails — the headless shell tripped
+   `ERR_HTTP2_PROTOCOL_ERROR` on www.dhl.com during testing). Each visit has a hard 75 s
+   limit; 8 consecutive visits with no HTTP status abort the run instead of hanging.
    Each visit: loads the page, clicks cookie consent (`Strictly necessary only` preferred),
    scrolls top → bottom in steps (triggering lazy images / `srcset` selection), runs the core
    interactions (menu trigger on the homepage, dummy tracking-number lookup on the tracker,
@@ -145,3 +149,7 @@ bash crawl/scripts/stage-lfs.sh   # requires git-lfs
   their failures are counted separately from `unresolvedRequired`.
 - Dynamic documents/XHR responses can change between runs (nonces, timestamps); the
   reproducibility comparison reports them separately from deterministic assets.
+- Bot protection / geo / consent behaviour can differ between the local machine and GitHub
+  Actions runner IPs; failures are recorded as `failed` with the exact response/error and are
+  never papered over. A visit timeout is recorded as a visit error and contributes no
+  invented resources.

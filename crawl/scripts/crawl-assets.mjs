@@ -38,6 +38,7 @@ const MAX_TEXT_SCAN_BYTES = 6 * 1024 * 1024;
 const MAX_CANDIDATES = 12000;
 const FETCH_CONCURRENCY = 6;
 const BODY_TIMEOUT_MS = 25000;
+const VISIT_MAX_MS = 75000;
 
 const VIEWPORTS = {
   desktop: { viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1, isMobile: false, hasTouch: false },
@@ -220,6 +221,7 @@ const state = {
   coverage: [],
   userAgent: '',
   browserVersion: '',
+  browserChannel: '',
   playwrightVersion: '',
   tmpSeq: 0,
   routeStats: null,
@@ -711,39 +713,42 @@ async function visitRoute(browser, routeRec, viewportName, opts) {
       try { handleRequestFailed(req, info, viewportName); } catch (e) { errors.push('requestfailed-handler: ' + shortErr(e)); }
     });
     page.on('pageerror', e => { if (errors.length < 20) errors.push('pageerror: ' + shortErr(e)); });
-    try {
-      const resp = await page.goto(routeRec.url, { waitUntil: 'domcontentloaded' });
-      status = resp ? resp.status() : null;
-    } catch (e) {
-      errors.push('goto: ' + shortErr(e));
-    }
-    try { await page.waitForLoadState('load', { timeout: 8000 }); } catch {}
-    await sleep(800);
-    try {
-      consent = await clickConsent(page);
-      if (consent !== 'none') states.push({ name: 'cookie-consent', ok: true, detail: consent });
-    } catch (e) { errors.push('consent: ' + shortErr(e)); }
-    try {
-      const scroll = await autoScroll(page);
-      states.push({ name: 'scroll', ok: true, detail: `height=${scroll.height} steps=${scroll.steps}` });
-    } catch (e) { errors.push('scroll: ' + shortErr(e)); }
-    await sleep(500);
-    if (!opts.noInteractions) {
-      try { await runInteractions(page, routeRec.route, states); }
-      catch (e) { errors.push('interaction: ' + shortErr(e)); states.push({ name: 'interaction-error', ok: false, detail: shortErr(e) }); }
-    }
-    await sleep(300);
-    try { finalUrl = page.url(); } catch {}
-    try { title = (await page.title()).replace(/\s+/g, ' ').trim().slice(0, 300); } catch {}
-    try { await page.evaluate(() => window.scrollTo(0, 0)); } catch {}
-    await sleep(500);
-    await settlePending(pending, 30000);
-    await sleep(200);
-    await settlePending(pending, 5000);
+    const runPage = async () => {
+      try {
+        const resp = await page.goto(routeRec.url, { waitUntil: 'domcontentloaded' });
+        status = resp ? resp.status() : null;
+      } catch (e) {
+        errors.push('goto: ' + shortErr(e));
+      }
+      try { await page.waitForLoadState('load', { timeout: 8000 }); } catch {}
+      await sleep(800);
+      try {
+        consent = await clickConsent(page);
+        if (consent !== 'none') states.push({ name: 'cookie-consent', ok: true, detail: consent });
+      } catch (e) { errors.push('consent: ' + shortErr(e)); }
+      try {
+        const scroll = await autoScroll(page);
+        states.push({ name: 'scroll', ok: true, detail: `height=${scroll.height} steps=${scroll.steps}` });
+      } catch (e) { errors.push('scroll: ' + shortErr(e)); }
+      await sleep(500);
+      if (!opts.noInteractions) {
+        try { await runInteractions(page, routeRec.route, states); }
+        catch (e) { errors.push('interaction: ' + shortErr(e)); states.push({ name: 'interaction-error', ok: false, detail: shortErr(e) }); }
+      }
+      await sleep(300);
+      try { finalUrl = page.url(); } catch {}
+      try { title = (await page.title()).replace(/\s+/g, ' ').trim().slice(0, 300); } catch {}
+      try { await page.evaluate(() => window.scrollTo(0, 0)); } catch {}
+      await sleep(500);
+      await settlePending(pending, 30000);
+      await sleep(200);
+      await settlePending(pending, 5000);
+    };
+    await withTimeout(runPage(), VISIT_MAX_MS, 'visit-hard-timeout');
   } catch (e) {
     errors.push('visit: ' + shortErr(e));
   } finally {
-    if (context) await context.close().catch(() => {});
+    if (context) await withTimeout(context.close(), 6000, 'context-close-timeout').catch(() => {});
   }
   const rec = {
     route: routeRec.route,
@@ -767,25 +772,37 @@ async function crawlWithBrowser(routes, viewports, opts, browser) {
   for (const vp of viewports) {
     let next = 0;
     let done = 0;
+    let consecutiveNoStatus = 0;
+    let abortError = null;
     const total = routes.length;
     const workers = Array.from({ length: Math.min(opts.concurrency, total) }, async () => {
       while (true) {
+        if (abortError) return;
         const i = next++;
         if (i >= total) return;
         const rec = routes[i];
         try {
           const result = await visitRoute(browser, rec, vp, opts);
+          if (result.status == null) consecutiveNoStatus++; else consecutiveNoStatus = 0;
           if (result.errors.length && done < 3) {
             console.log(`[crawl] ${vp} ${rec.route} visit notes: ${result.errors.slice(0, 2).join(' | ')}`);
           }
+          if (consecutiveNoStatus >= 8 && !abortError) {
+            abortError = new Error(`aborted: ${consecutiveNoStatus} consecutive ${vp} visits returned no HTTP status (last route ${rec.route})`);
+          }
         } catch (e) {
+          consecutiveNoStatus++;
           console.error(`[crawl] ${vp} ${rec.route} visit failed: ${shortErr(e)}`);
+          if (consecutiveNoStatus >= 8 && !abortError) {
+            abortError = new Error(`aborted: ${consecutiveNoStatus} consecutive ${vp} visits failed (last route ${rec.route})`);
+          }
         }
         done++;
         if (done % 10 === 0 || done === total) console.log(`[crawl] ${vp} ${done}/${total} visited (last ${rec.route})`);
       }
     });
     await Promise.all(workers);
+    if (abortError) throw abortError;
   }
 }
 
@@ -1306,6 +1323,7 @@ async function finalizeOutputs(routesAll, routesRun, opts, startedAt) {
       node: process.version,
       playwright: state.playwrightVersion,
       browser: state.browserVersion,
+      channel: state.browserChannel,
       userAgent: state.userAgent
     },
     totals,
@@ -1463,15 +1481,25 @@ async function main() {
 
   const require = createRequire(import.meta.url);
   try { state.playwrightVersion = require('playwright/package.json').version; } catch { state.playwrightVersion = 'unknown'; }
-  const browser = await chromium.launch({ headless: true, args: ['--disable-http2', '--disable-dev-shm-usage'] });
+  let browser;
+  try {
+    browser = await chromium.launch({ channel: 'chromium', headless: true, args: ['--disable-dev-shm-usage'] });
+    state.browserChannel = 'chromium-new-headless';
+  } catch (e) {
+    console.error(`[crawl] channel=chromium launch unavailable (${shortErr(e)}); falling back to bundled headless shell`);
+    browser = await chromium.launch({ headless: true, args: ['--disable-dev-shm-usage'] });
+    state.browserChannel = 'chromium-headless-shell';
+  }
   state.browserVersion = browser.version();
   const major = Number(String(state.browserVersion).split('.')[0]) || 131;
   state.userAgent = `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${major}.0.0.0 Safari/537.36`;
-  console.log(`[crawl] browser chromium ${state.browserVersion}; viewports=${opts.viewports.join(',')} concurrency=${opts.concurrency}`);
+  console.log(`[crawl] browser ${state.browserChannel} ${state.browserVersion}; viewports=${opts.viewports.join(',')} concurrency=${opts.concurrency}`);
   try {
     await crawlWithBrowser(routesRun, opts.viewports, opts, browser);
   } finally {
-    await browser.close().catch(() => {});
+    await withTimeout(browser.close(), 10000, 'browser-close-timeout').catch(() => {
+      try { const proc = browser.process(); if (proc) proc.kill('SIGKILL'); } catch {}
+    });
   }
   console.log(`[crawl] browser phase done: coverage visits ${state.coverage.length}, observed resources ${state.live.size}`);
 
