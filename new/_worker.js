@@ -4,7 +4,7 @@ const SZ=L('SHENZHEN','CN'),HK=L('HONG KONG','HK'),DX=L('DUBAI','AE'),AC=L('ACCR
 const STEPS=[[0,'Shipment picked up',SZ],[9,'Processed at origin facility',SZ],[20,'Export customs cleared',HK],[30,'Departed on flight',HK],[39,'Arrived at transit hub',DX],[52,'Departed transit hub',DX],[63,'Arrived in destination country',AC],[75,'Held for import customs',AC],[99,'Customs cleared',AC],[112,'Out for delivery',AC],[118,'Delivered',AC]];
 function shipment(id){
   // Reference fixture captured from the public DHL demo response used in parity checks.
-  if(id==='123456789')return{id,service:'Premier 24',productName:'Premier 24',totalpieces:1,origin:L('UNITED KINGDOM','GB'),destination:L('UNITED KINGDOM','GB'),details:{productName:'Premier 24',totalpieces:1,pieces:1,totalPieces:1},events:[],estimatedTimeOfDelivery:'2005-07-19T00:00:00'};
+  if(id==='123456789'){const uk=L('UNITED KINGDOM','GB');return{id,service:'Premier 24',productName:'Premier 24',totalpieces:1,origin:uk,destination:uk,details:{productName:'Premier 24',totalpieces:1,pieces:1,totalPieces:1},events:[{timestamp:'2005-07-19T00:00:00',location:uk,statusCode:'unknown',status:'',description:''}],estimatedTimeOfDelivery:'2005-07-19T00:00:00'};}
   let h=2166136261;for(const c of id)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;
   const now=Date.now(),day=864e5,start=Math.floor(now/day)*day-(h%144)*36e5;
   const iso=t=>new Date(t).toISOString().slice(0,19);
