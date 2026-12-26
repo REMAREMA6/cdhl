@@ -49,9 +49,11 @@ this project, run in GitHub Actions (`.github/workflows/crawl-assets.yml`) and c
 3. **Recursive reference resolution** — captured CSS is parsed for `@import` and `url()`;
    captured HTML for `src`, `srcset`, `data-src`, `data-srcset`, `poster`, `<link>` refs and
    inline `url(...)`; captured JS and JSON for same-site literal asset URLs (`.js`, `.css`,
-   `.json`, fonts, images, media, PDFs). Newly discovered same-site references are fetched
-   (Node `fetch` with retries and rate-limit back-off), stored, and CSS/JS/JSON results are
-   scanned again, recursively.
+   `.json`, fonts, images, media, PDFs). Newly discovered references are fetched through a
+   pool of same-origin pages in the same Chromium browser (`fetch()` with credentials, which
+   uses Chrome's HTTP/2 stack; plain Node requests from GitHub Actions runner IPs were observed
+   stalling against www.dhl.com). Cross-origin CORS failures fall back to a capped Node
+   `fetch`. Results are stored and CSS/JS/JSON bodies are scanned again, recursively.
 4. **Storage** — bodies are written to `assets/<host>/<path>`. Query strings are encoded into
    the filename with a short hash (`file.jpg` + `?im=...` → `file__q<hash10>.jpg`) so distinct
    query variants never overwrite each other; filename collisions get a `__u<hash10>` suffix;

@@ -222,6 +222,8 @@ const state = {
   userAgent: '',
   browserVersion: '',
   browserChannel: '',
+  baseOrigin: '',
+  candidateFetcher: '',
   playwrightVersion: '',
   tmpSeq: 0,
   routeStats: null,
@@ -1022,66 +1024,185 @@ async function scanDraft(d) {
   }
 }
 
-function fetchHeaders(sourceUrl) {
+function nodeFetchCandidate(url, sourceUrl) {
   const headers = {
     'user-agent': state.userAgent,
     accept: '*/*',
     'accept-language': 'en-GB,en;q=0.9'
   };
   if (sourceUrl) { try { headers.referer = new URL(sourceUrl).href; } catch {} }
-  return headers;
+  return fetch(url, { redirect: 'follow', headers, signal: AbortSignal.timeout(12000) });
 }
 
-async function fetchCandidate(c) {
+/**
+ * Candidate refinement fetches run through the same full-Chromium browser that loaded the
+ * pages. From GitHub Actions runner IPs, plain Node (undici) requests to www.dhl.com were
+ * observed to stall indefinitely (Akamai tarpit on non-browser TLS/HTTP fingerprints), while
+ * browser-origin fetch() uses Chrome's HTTP/2 stack and behaved normally. A small pool of
+ * same-origin anchor pages (robots.txt on the crawl base) runs fetch() with credentials and
+ * returns status/content-type/body (base64). Cross-origin CORS failures fall back to a short
+ * Node fetch.
+ */
+async function createBrowserFetcher(browser) {
+  const context = await browser.newContext({
+    viewport: VIEWPORTS.desktop.viewport,
+    deviceScaleFactor: 1,
+    userAgent: state.userAgent,
+    locale: 'en-GB',
+    timezoneId: 'Europe/Paris',
+    serviceWorkers: 'block',
+    ignoreHTTPSErrors: true
+  });
+  const anchor = new URL('/robots.txt', state.base).href;
+  const openPage = async () => {
+    const page = await context.newPage();
+    page.setDefaultTimeout(20000);
+    page.setDefaultNavigationTimeout(30000);
+    try { await page.goto(anchor, { waitUntil: 'domcontentloaded', timeout: 30000 }); } catch {}
+    return page;
+  };
+  const size = FETCH_CONCURRENCY;
+  const opened = await Promise.allSettled(Array.from({ length: size }, () => openPage()));
+  const pages = opened.filter(r => r.status === 'fulfilled').map(r => r.value);
+  if (!pages.length) { await context.close().catch(() => {}); throw new Error('could not open any browser fetch pages'); }
+  const replacePage = async slot => {
+    const idx = slot % pages.length;
+    try { const old = pages[idx]; if (old && !old.isClosed()) old.close().catch(() => {}); } catch {}
+    try { pages[idx] = await openPage(); } catch { pages[idx] = null; }
+  };
+  const fetchOne = async (slot, url) => {
+    let page = pages[slot % pages.length];
+    if (!page || page.isClosed()) {
+      try { page = await openPage(); pages[slot % pages.length] = page; }
+      catch (e) { return { ok: false, error: 'fetch-page-unavailable: ' + shortErr(e) }; }
+    }
+    let raw;
+    try {
+      raw = await withTimeout(page.evaluate(async ({ url, maxBytes, timeoutMs }) => {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+        try {
+          const r = await fetch(url, { cache: 'no-store', credentials: 'include', signal: ctrl.signal });
+          const ct = r.headers.get('content-type') || '';
+          const finalUrl = r.url || url;
+          if (!r.ok) {
+            try { if (r.body && r.body.cancel) await r.body.cancel(); } catch {}
+            return { ok: false, status: r.status, contentType: ct, finalUrl };
+          }
+          const cl = Number(r.headers.get('content-length'));
+          if (Number.isFinite(cl) && cl > maxBytes) {
+            try { if (r.body && r.body.cancel) await r.body.cancel(); } catch {}
+            return { ok: false, status: r.status, contentType: ct, finalUrl, tooLarge: true };
+          }
+          const buf = new Uint8Array(await r.arrayBuffer());
+          if (buf.length > maxBytes) return { ok: false, status: r.status, contentType: ct, finalUrl, tooLarge: true, size: buf.length };
+          let binary = '';
+          const CH = 0x8000;
+          for (let i = 0; i < buf.length; i += CH) binary += String.fromCharCode.apply(null, buf.subarray(i, i + CH));
+          return { ok: true, status: r.status, contentType: ct, finalUrl, b64: btoa(binary), size: buf.length };
+        } catch (e) {
+          return { ok: false, error: String(e && e.message ? e.message : e), aborted: ctrl.signal.aborted };
+        } finally { clearTimeout(timer); }
+      }, { url, maxBytes: MAX_STORE_BYTES, timeoutMs: 45000 }), 60000, 'browser-fetch-evaluate-timeout');
+    } catch (e) {
+      await replacePage(slot);
+      return { ok: false, error: shortErr(e), aborted: /timeout/i.test(shortErr(e)) };
+    }
+    if (raw && raw.ok && raw.b64 != null) {
+      let buf;
+      try { buf = Buffer.from(raw.b64, 'base64'); } catch (e) { return { ok: false, error: 'base64-decode: ' + shortErr(e) }; }
+      return { ok: true, status: raw.status, contentType: raw.contentType || '', finalUrl: raw.finalUrl || url, buf };
+    }
+    return raw || { ok: false, error: 'empty-evaluate-result' };
+  };
+  return {
+    size: pages.length,
+    fetch: fetchOne,
+    close: async () => { await withTimeout(context.close(), 6000, 'fetch-context-close-timeout').catch(() => {}); }
+  };
+}
+
+function cleanContentType(value) {
+  return String(value || '').split(';')[0].trim().toLowerCase();
+}
+
+async function fetchVia(c, fetcher, slot) {
+  const sameOrigin = (() => { try { return new URL(c.url).origin === state.baseOrigin; } catch { return false; } })();
+  if (fetcher) {
+    let r;
+    try { r = await fetcher.fetch(slot, c.url); } catch (e) { r = { ok: false, error: shortErr(e) }; }
+    if (r.ok) return { kind: 'response', status: r.status, ct: cleanContentType(r.contentType), buf: r.buf, finalUrl: r.finalUrl || c.url };
+    if (r.tooLarge) return { kind: 'too-large', status: r.status ?? null, ct: cleanContentType(r.contentType) };
+    if (r.status != null && Number(r.status) > 0) return { kind: 'response', status: r.status, ct: cleanContentType(r.contentType), buf: null, finalUrl: r.finalUrl || c.url };
+    // Cross-origin fetch() failure is most often CORS (opaque response cannot be read); try Node with a short cap.
+    if (!sameOrigin && r.error && !r.aborted) {
+      try {
+        const res = await nodeFetchCandidate(c.url, c.sourceUrl);
+        const ct = cleanContentType(res.headers.get('content-type'));
+        if (!res.ok) { try { await res.arrayBuffer().catch(() => {}); } catch {} return { kind: 'response', status: res.status, ct, buf: null, finalUrl: res.url }; }
+        const buf = Buffer.from(await res.arrayBuffer());
+        if (buf.length > MAX_STORE_BYTES) return { kind: 'too-large', status: res.status, ct };
+        return { kind: 'response', status: res.status, ct, buf, finalUrl: res.url };
+      } catch (e) {
+        return { kind: 'network', error: shortErr(e), timedOut: /timeout|abort/i.test(shortErr(e)) };
+      }
+    }
+    return { kind: 'network', error: r.error || 'browser-fetch-failed', timedOut: !!r.aborted };
+  }
+  try {
+    const res = await nodeFetchCandidate(c.url, c.sourceUrl);
+    const ct = cleanContentType(res.headers.get('content-type'));
+    if (!res.ok) { try { await res.arrayBuffer().catch(() => {}); } catch {} return { kind: 'response', status: res.status, ct, buf: null, finalUrl: res.url }; }
+    const buf = Buffer.from(await res.arrayBuffer());
+    if (buf.length > MAX_STORE_BYTES) return { kind: 'too-large', status: res.status, ct };
+    return { kind: 'response', status: res.status, ct, buf, finalUrl: res.url };
+  } catch (e) {
+    return { kind: 'network', error: shortErr(e), timedOut: /timeout|abort/i.test(shortErr(e)) };
+  }
+}
+
+async function fetchCandidate(c, fetcher, slot) {
   const d = ensureDraft(c.url);
   d.directFetched = true;
   d.discoveredVia.add(c.via);
   addViaSource(d, c.sourceUrl);
   if (!c.speculative) { d.definite = true; d.speculative = false; }
   if (d.hadSuccess) return;
-  let res = null;
-  let lastErr = null;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
-      res = await fetch(c.url, { redirect: 'follow', headers: fetchHeaders(c.sourceUrl), signal: AbortSignal.timeout(45000) });
-    } catch (e) {
-      lastErr = e;
-      if (attempt < 2) { await sleep(1500 * (attempt + 1)); continue; }
-      recordFailure(c.url, { error: shortErr(e), reason: classifyFailureReason(null, String(e)) }, c.via);
-      return;
+  let outcome = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    outcome = await fetchVia(c, fetcher, slot);
+    if (outcome.kind === 'response') {
+      if ((outcome.status === 429 || outcome.status >= 500) && attempt === 0) { await sleep(1200); continue; }
+      break;
     }
-    if ((res.status === 429 || res.status >= 500) && attempt < 2) {
-      await sleep((res.status === 429 ? 3000 : 1500) * (attempt + 1));
-      continue;
-    }
+    if (outcome.kind === 'too-large') break;
+    if (attempt === 0) { await sleep(outcome.timedOut ? 1500 : 500); continue; }
     break;
   }
-  if (!res) {
-    recordFailure(c.url, { error: shortErr(lastErr || 'no response'), reason: classifyFailureReason(null, String(lastErr || '')) }, c.via);
+  if (!outcome || outcome.kind === 'network') {
+    const err = outcome && outcome.error ? outcome.error : 'no response';
+    recordFailure(c.url, { error: err, reason: outcome && outcome.timedOut ? 'timeout' : classifyFailureReason(null, err) }, c.via);
     return;
   }
-  const status = res.status;
-  const ct = String(res.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
-  if (!res.ok) {
-    try { await res.arrayBuffer().catch(() => {}); } catch {}
+  if (outcome.kind === 'too-large') {
+    recordFailure(c.url, { status: outcome.status, contentType: outcome.ct, reason: 'body-too-large' }, c.via);
+    return;
+  }
+  const status = outcome.status;
+  const ct = outcome.ct;
+  if (status >= 400 || status < 200) {
     recordFailure(c.url, { status, contentType: ct, reason: classifyFailureReason(status) }, c.via);
     return;
   }
-  const cl = Number(res.headers.get('content-length'));
-  if (Number.isFinite(cl) && cl > MAX_STORE_BYTES) {
-    recordFailure(c.url, { status, contentType: ct, reason: 'body-too-large' }, c.via);
+  if (status >= 300) {
+    recordRedirect(c.url, status, outcome.finalUrl || null);
     return;
   }
-  let buf;
-  try { buf = Buffer.from(await res.arrayBuffer()); } catch (e) {
-    recordFailure(c.url, { status, contentType: ct, reason: 'body-read-error', error: shortErr(e) }, c.via);
+  if (!outcome.buf || outcome.buf.length === 0) {
+    recordFailure(c.url, { status, contentType: ct, reason: 'empty-body' }, c.via);
     return;
   }
-  if (buf.length > MAX_STORE_BYTES) {
-    recordFailure(c.url, { status, contentType: ct, reason: 'body-too-large' }, c.via);
-    return;
-  }
-  await recordSuccess(c.url, { status, contentType: ct, finalUrl: res.url }, buf, c.via);
+  await recordSuccess(c.url, { status, contentType: ct, finalUrl: outcome.finalUrl || c.url }, outcome.buf, c.via);
   const nd = state.live.get(c.url);
   if (nd) { try { await scanDraft(nd); } catch (e) { nd.errors.push({ status: null, error: shortErr(e), reason: 'scan-error', via: c.via, at: nowIso() }); } }
 }
@@ -1093,15 +1214,15 @@ async function scanStoredArtifacts() {
   }
 }
 
-async function processCandidates() {
+async function processCandidates(fetcher) {
   let i = 0;
   while (i < state.candidates.length) {
     const batch = state.candidates.slice(i, i + FETCH_CONCURRENCY);
     i += batch.length;
-    await Promise.all(batch.map(c => fetchCandidate(c).catch(e => {
+    await Promise.all(batch.map((c, idx) => fetchCandidate(c, fetcher, idx).catch(e => {
       recordFailure(c.url, { error: shortErr(e), reason: 'internal-error' }, c.via);
     })));
-    if (i % 60 < FETCH_CONCURRENCY || i >= state.candidates.length) {
+    if (i % 30 < FETCH_CONCURRENCY || i >= state.candidates.length) {
       console.log(`[crawl] candidates processed ${Math.min(i, state.candidates.length)}/${state.candidates.length}`);
     }
   }
@@ -1324,6 +1445,7 @@ async function finalizeOutputs(routesAll, routesRun, opts, startedAt) {
       playwright: state.playwrightVersion,
       browser: state.browserVersion,
       channel: state.browserChannel,
+      candidateFetcher: state.candidateFetcher,
       userAgent: state.userAgent
     },
     totals,
@@ -1448,6 +1570,7 @@ async function main() {
   state.outDir = path.resolve(opts.out);
   state.base = opts.base;
   state.baseHost = new URL(opts.base).host;
+  state.baseOrigin = new URL(opts.base).origin;
   await fsp.mkdir(state.outDir, { recursive: true });
 
   let routesAll;
@@ -1494,19 +1617,28 @@ async function main() {
   const major = Number(String(state.browserVersion).split('.')[0]) || 131;
   state.userAgent = `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${major}.0.0.0 Safari/537.36`;
   console.log(`[crawl] browser ${state.browserChannel} ${state.browserVersion}; viewports=${opts.viewports.join(',')} concurrency=${opts.concurrency}`);
+  let fetcher = null;
   try {
     await crawlWithBrowser(routesRun, opts.viewports, opts, browser);
+    console.log(`[crawl] browser phase done: coverage visits ${state.coverage.length}, observed resources ${state.live.size}`);
+    await scanStoredArtifacts();
+    console.log(`[crawl] static scan queued ${state.candidates.length} candidate references`);
+    try {
+      fetcher = await createBrowserFetcher(browser);
+      state.candidateFetcher = `browser-fetch(${fetcher.size})`;
+    } catch (e) {
+      console.error(`[crawl] browser fetch pool unavailable (${shortErr(e)}); using Node fetch for candidate refinement`);
+      state.candidateFetcher = 'node-fetch';
+    }
+    console.log(`[crawl] candidate fetcher: ${state.candidateFetcher}`);
+    await processCandidates(fetcher);
+    console.log(`[crawl] candidate phase done: ${state.candidates.length} candidates, live resources ${state.live.size}`);
   } finally {
+    if (fetcher) await fetcher.close();
     await withTimeout(browser.close(), 10000, 'browser-close-timeout').catch(() => {
       try { const proc = browser.process(); if (proc) proc.kill('SIGKILL'); } catch {}
     });
   }
-  console.log(`[crawl] browser phase done: coverage visits ${state.coverage.length}, observed resources ${state.live.size}`);
-
-  await scanStoredArtifacts();
-  console.log(`[crawl] static scan queued ${state.candidates.length} candidate references`);
-  await processCandidates();
-  console.log(`[crawl] candidate phase done: ${state.candidates.length} candidates, live resources ${state.live.size}`);
 
   await finalizeOutputs(routesAll, routesRun, opts, startedAt);
   console.log(`[crawl] finished in ${Math.round((Date.now() - startMs) / 1000)}s`);
