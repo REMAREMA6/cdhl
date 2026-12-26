@@ -18,7 +18,7 @@ concurrency:
 jobs:
   upload-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -156,6 +156,16 @@ jobs:
             git push
           else
             echo "No placeholder pages or missing referenced assets needed restoration."
+          fi
+      - name: Restore market-specific API configurations and booking translations
+        run: |
+          node tools/restore-market-api.mjs
+          git config user.name REMAREMA6
+          git config user.email 214837131+REMAREMA6@users.noreply.github.com
+          git add tools/restore-market-api.mjs site/assets/content/dhl site/assets/fragments/cj-v2/gaq/api/configuration site/assets/fragments/cj-v2/fs/api/configuration site/assets/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration reports/market-api-restoration.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Restore market-specific API fixtures [skip ci]"
+            git push || { git pull --rebase origin deploy && git push; }
           fi
       - name: Obtain short-lived Pages upload token
         env:

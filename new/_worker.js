@@ -20,7 +20,14 @@ for(const[k,v]of Object.entries(LABELS))UI['ui---labels---'+k]=v;
 const COUNTRIES={CN:'China',HK:'Hong Kong',AE:'United Arab Emirates',GH:'Ghana'};
 const COOKIE_CONSENT_SCRIPT = "<script id=\"cdhl-cookie-consent-script\">\n(function(){\n  var key = \"cdhl-cookie-consent-v1\";\n  try { if (localStorage.getItem(key)) return; } catch(e) {}\n  var locale = (location.pathname.match(/^\\/([a-z]{2}-[a-z]{2})\\//) || [])[1] || \"fr-en\";\n  var root = document.createElement(\"div\");\n  root.id = \"cdhl-cookie-consent\";\n  var style = document.createElement(\"style\");\n  style.textContent = \"#cdhl-cookie-consent{position:fixed;inset:0;z-index:2147483647;display:flex;align-items:flex-end;font-family:Arial,sans-serif;color:#fff}#cdhl-cookie-consent .cdhl-cookie-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.46)}#cdhl-cookie-consent .cdhl-cookie-panel{position:relative;box-sizing:border-box;width:100%;background:#2d2d2d;border:1px solid #777;padding:24px 30px;display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:28px}#cdhl-cookie-consent .cdhl-cookie-title{font-size:18px;font-weight:700;margin:0 0 12px}#cdhl-cookie-consent .cdhl-cookie-copy{font-size:13px;line-height:1.5;max-width:700px}#cdhl-cookie-consent a{color:#fff;text-decoration:underline;margin-right:8px}#cdhl-cookie-consent .cdhl-cookie-actions{display:flex;flex-direction:column;gap:10px;justify-content:center}#cdhl-cookie-consent button{border:0;background:#d40511;color:#fff;font-size:13px;font-weight:700;min-height:44px;padding:10px 12px;cursor:pointer}#cdhl-cookie-consent button:hover{background:#a9000a}#cdhl-cookie-consent .cdhl-cookie-settings{margin-top:12px;font-size:13px}#cdhl-cookie-consent .cdhl-cookie-settings label{display:block;margin:10px 0}#cdhl-cookie-consent .cdhl-cookie-settings input{margin-right:8px}@media(max-width:700px){#cdhl-cookie-consent .cdhl-cookie-panel{grid-template-columns:1fr;padding:18px;gap:16px}#cdhl-cookie-consent .cdhl-cookie-actions{display:grid;grid-template-columns:1fr}#cdhl-cookie-consent .cdhl-cookie-title{font-size:16px}}@media(min-width:1150px){#cdhl-cookie-consent .cdhl-cookie-panel{grid-template-columns:minmax(0,1fr) 420px}#cdhl-cookie-consent .cdhl-cookie-actions{flex-direction:row;align-items:center;gap:12px}#cdhl-cookie-consent .cdhl-cookie-actions button{flex:1;min-width:0}}\";\n  document.head.appendChild(style);\n  root.innerHTML = '<div class=\"cdhl-cookie-backdrop\"></div><section class=\"cdhl-cookie-panel\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"cdhl-cookie-title\"><div><h2 id=\"cdhl-cookie-title\" class=\"cdhl-cookie-title\">Consent for Data Processing</h2><div class=\"cdhl-cookie-copy\">This website uses cookies and similar technologies (hereinafter &quot;Technologies&quot;) that enable us to provide an optimized online experience and tailor content to your interests. By clicking &quot;Accept all&quot;, you consent that these Technologies may be stored and read on your device. This includes the creation of profiles to make our services as easy to use and as customer-specific as possible and to support our marketing activities. In addition, you consent to the sharing of data among CDHL Group companies and, where applicable, its transfer to countries without an equivalent level of data protection to the European Union. For more information and the option to withdraw or adjust your consent, please refer to &quot;Consent Settings&quot; at the bottom of the website.<br><a href=\"/' + locale + '/home/footer/privacy-notice.html\">Privacy notice</a><a href=\"/' + locale + '/home/footer/legal-notice.html\">Legal Notice</a></div></div><div class=\"cdhl-cookie-actions\"><button type=\"button\" data-choice=\"settings\">Consent Settings</button><button type=\"button\" data-choice=\"necessary\">Strictly Necessary Only</button><button type=\"button\" data-choice=\"all\">Accept All</button></div></section>';\n  document.body.appendChild(root);\n  function save(value){try{localStorage.setItem(key,value);}catch(e){}root.remove();}\n  root.querySelector('[data-choice=\"necessary\"]').addEventListener(\"click\",function(){save(\"necessary\");});\n  root.querySelector('[data-choice=\"all\"]').addEventListener(\"click\",function(){save(\"all\");});\n  root.querySelector('[data-choice=\"settings\"]').addEventListener(\"click\",function(){\n    root.querySelector(\".cdhl-cookie-copy\").innerHTML = 'Manage your consent preferences. Necessary technologies are always active. You can choose whether to allow functional, analytics and marketing technologies.<div class=\"cdhl-cookie-settings\"><label><input type=\"checkbox\" checked disabled>Necessary (always active)</label><label><input type=\"checkbox\" id=\"cdhl-cookie-functional\">Functional</label><label><input type=\"checkbox\" id=\"cdhl-cookie-analytics\">Analytics</label><label><input type=\"checkbox\" id=\"cdhl-cookie-marketing\">Marketing</label></div>';\n    var actions=root.querySelector(\".cdhl-cookie-actions\");\n    actions.innerHTML='<button type=\"button\" data-choice=\"necessary\">Strictly Necessary Only</button><button type=\"button\" data-choice=\"save\">Save Preferences</button>';\n    actions.querySelector('[data-choice=\"necessary\"]').addEventListener(\"click\",function(){save(\"necessary\");});\n    actions.querySelector('[data-choice=\"save\"]').addEventListener(\"click\",function(){save(JSON.stringify({functional:document.getElementById(\"cdhl-cookie-functional\").checked,analytics:document.getElementById(\"cdhl-cookie-analytics\").checked,marketing:document.getElementById(\"cdhl-cookie-marketing\").checked}));});\n  });\n})();\n</script>";
 const TRACKING_FIXTURE_SCRIPT = "<script id=\"cdhl-reference-tracking-details-script\">\n(function(){\n  function render(){\n    if(document.getElementById(\"cdhl-reference-tracking-details\"))return true;\n    var headings=Array.from(document.querySelectorAll(\"h1,h2,h3\"));\n    var faq=headings.find(function(el){return el.textContent.trim()===\"Frequently Asked Questions\";});\n    if(!faq)return false;\n    var panel=document.createElement(\"section\");\n    panel.id=\"cdhl-reference-tracking-details\";\n    panel.style.cssText=\"background:#fff;border-radius:12px;padding:24px;margin:16px 34px 32px;box-shadow:0 1px 4px rgba(0,0,0,.08);color:#111;font-family:inherit\";\n    panel.innerHTML='<div style=\"background:#f3f3f3;border-radius:8px 8px 0 0;padding:0 0 0 0;margin-bottom:28px\"><div style=\"display:inline-block;background:#fff;border-top:3px solid #d40511;border-radius:10px 10px 0 0;padding:13px 22px;font-weight:700\">▤ &nbsp;Shipment Details</div></div><div style=\"display:grid;grid-template-columns:30% 1fr;gap:0;font-size:14px\"><div style=\"padding:14px 10px;border-bottom:1px solid #ddd;color:#666\">Service</div><strong style=\"padding:14px 10px;border-bottom:1px solid #ddd\">Premier 24</strong><div style=\"padding:14px 10px;color:#666\">Total Pieces</div><strong style=\"padding:14px 10px\">1</strong></div>';\n    faq.insertAdjacentElement(\"beforebegin\",panel);\n    return true;\n  }\n  if(!render()){\n    var observer=new MutationObserver(function(){if(render())observer.disconnect();});\n    observer.observe(document.body,{childList:true,subtree:true});\n    setTimeout(function(){observer.disconnect();},15000);\n  }\n})();\n</script>";
-const json=o=>new Response(JSON.stringify(o),{headers:{'content-type':'application/json','cache-control':'no-store'}});
+const json=(o,status=200)=>new Response(JSON.stringify(o),{status,headers:{'content-type':'application/json','cache-control':'no-store'}});
+const assetJson=async(env,req,assetPath,market)=>{
+  const target=new URL(assetPath,req.url);
+  const response=await env.ASSETS.fetch(new Request(target,req));
+  const type=response.headers.get('content-type')||'';
+  if(!response.ok||!type.includes('application/json'))return json({error:'Market configuration unavailable',marketCountry:market},404);
+  return response;
+};
 export default{async fetch(req,env){
   const u=new URL(req.url),p=u.pathname;
   if(p==='/ru-ru/home'||p==='/ru-ru/home.html'){
@@ -49,17 +56,10 @@ export default{async fetch(req,env){
     u.pathname='/assets/fragments/cj-v2/gaq/api/postalLocation/countries.json';
     return env.ASSETS.fetch(new Request(u,req));
   }
-  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/ots/FR/xbu'){
-    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/ots/FR.json';
-    return env.ASSETS.fetch(new Request(u,req));
-  }
-  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/ots/FR'){
-    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/ots/FR.json';
-    return env.ASSETS.fetch(new Request(u,req));
-  }
-  if(p==='/fragments/cj-v2/gaq/api/configuration/v2/adt/FR'){
-    u.pathname='/assets/fragments/cj-v2/gaq/api/configuration/v2/adt/FR.json';
-    return env.ASSETS.fetch(new Request(u,req));
+  const gaqConfig=p.match(/^\/fragments\/cj-v2\/gaq\/api\/configuration\/v2\/(ots|adt)\/([A-Z]{2})(?:\/xbu)?$/i);
+  if(gaqConfig){
+    const kind=gaqConfig[1].toLowerCase(),cc=gaqConfig[2].toUpperCase();
+    return assetJson(env,req,'/assets/fragments/cj-v2/gaq/api/configuration/v2/'+kind+'/'+cc+'.json',cc);
   }
   if(p==='/fragments/cj-v2/gaq/api/quote' && req.method==='GET'){
     const get=(key,fallback='')=>u.searchParams.get(key)??fallback;
@@ -138,13 +138,15 @@ export default{async fetch(req,env){
     const item=resolvedCity?{city:resolvedCity,cityLocalized:resolvedCity,countryCode,countryName:names[countryCode]||countryCode,postalCode:String(postalCode||knownPostcode||'00000')}:null;
     return json({postalLocationList:item?[item]:[],frequentPostalLocationList:[]});
   }
-  if(p==='/fragments/cj-v2/fs/api/configuration/v2/fs/FR'){
-    u.pathname='/assets/fragments/cj-v2/fs/api/configuration/v2/fs/FR.json';
-    return env.ASSETS.fetch(new Request(u,req));
+  const fsConfig=p.match(/^\/fragments\/cj-v2\/fs\/api\/configuration\/v2\/fs\/([A-Z]{2})$/i);
+  if(fsConfig){
+    const cc=fsConfig[1].toUpperCase();
+    return assetJson(env,req,'/assets/fragments/cj-v2/fs/api/configuration/v2/fs/'+cc+'.json',cc);
   }
-  if(p==='/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR'){
-    u.pathname='/assets/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/FR.json';
-    return env.ASSETS.fetch(new Request(u,req));
+  const leadConfig=p.match(/^\/fragments\/cj-v2\/fs\/api\/cj\/admin\/businessLeadConfiguration\/([A-Z]{2})$/i);
+  if(leadConfig){
+    const cc=leadConfig[1].toUpperCase();
+    return assetJson(env,req,'/assets/fragments/cj-v2/fs/api/cj/admin/businessLeadConfiguration/'+cc+'.json',cc);
   }
   if(p.startsWith('/content/')||p.startsWith('/etc/')||p.startsWith('/etc.clientlibs/')){
     u.pathname='/assets'+(p.startsWith('/etc.clientlibs/')?'/etc/clientlibs/'+p.slice('/etc.clientlibs/'.length):p);
