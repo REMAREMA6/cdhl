@@ -9,6 +9,13 @@ const validFile = async (file, validate) => {
   catch { return false; }
 };
 
+const rebrandFile = async file => {
+  try {
+    const original = await fs.readFile(file, 'utf8');
+    const updated = original.replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, 'CDHL');
+    if (updated !== original) await fs.writeFile(file, updated);
+  } catch {}
+};
 const locales = [];
 for (const entry of await fs.readdir(site, { withFileTypes: true })) {
   if (entry.isDirectory() && /^[a-z]{2}-[a-z]{2}$/i.test(entry.name) &&
@@ -22,10 +29,11 @@ for (const locale of locales) {
   const cc = locale.slice(0, 2);
   const file = 'content/dhl/' + cc + '/' + locale + '/content-api/book-online-express.data.json';
   const valid = data => !!data?.labels && Object.keys(data.labels).length >= 500;
-  if (!await validFile(path.join(site, 'assets', file), valid)) {
+  const destination = path.join(site, 'assets', file);
+  if (!await validFile(destination, valid)) {
     jobs.push({ kind: 'dictionary', market: cc.toUpperCase(), locale,
       url: 'https://www.dhl.com/' + file, file, valid });
-  }
+  } else await rebrandFile(destination);
 }
 for (const cc of markets) {
   const configs = [
@@ -40,9 +48,10 @@ for (const cc of markets) {
   ];
   for (const [kind, endpoint, valid] of configs) {
     const file = endpoint + '.json';
-    if (!await validFile(path.join(site, 'assets', file), valid)) {
+    const destination = path.join(site, 'assets', file);
+    if (!await validFile(destination, valid)) {
       jobs.push({ kind, market: cc, url: 'https://www.dhl.com/' + endpoint, file, valid });
-    }
+    } else await rebrandFile(destination);
   }
 }
 
