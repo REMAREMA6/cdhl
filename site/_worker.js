@@ -182,6 +182,12 @@ export default{async fetch(req,env){
       const response=await env.ASSETS.fetch(new Request(alias,req));
       if(response.ok)return response;
     }
+    // DHL requests bundle.<hash>.js; the repo copy is saved as bundle_<hash>.js
+    if(p.startsWith('/fragments/cj-v2/fs/assets/js/bundle.')){
+      const alias=new URL('/assets'+p.replace('/bundle.','/bundle_'),req.url);
+      const response=await env.ASSETS.fetch(new Request(alias,req));
+      if(response.ok)return response;
+    }
     // DHL loads lazy CSS/JS chunks and some market SVGs only after the page
     // starts. If a captured asset is absent, fetch that exact original path.
     if(p.startsWith('/fragments/guest/')||p.startsWith('/fragments/cj-v2/book-online/assets/')){
