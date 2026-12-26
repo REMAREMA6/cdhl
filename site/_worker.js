@@ -152,6 +152,15 @@ export default{async fetch(req,env){
     u.pathname='/assets'+(p.startsWith('/etc.clientlibs/')?'/etc/clientlibs/'+p.slice('/etc.clientlibs/'.length):p);
     return env.ASSETS.fetch(new Request(u,req));
   }
+  if(p.startsWith('/assets/fragments/cj-v2/book-online/assets/')||p.startsWith('/assets/fragments/guest/')){
+    const local=await env.ASSETS.fetch(req);
+    if(local.ok)return local;
+    const origin=new URL(req.url);
+    origin.protocol='https:';
+    origin.hostname='www.dhl.com';
+    origin.pathname=p.replace(/^\\/assets/,'');
+    return fetch(new Request(origin,req));
+  }
   if(p.startsWith('/fragments/')){
     const localPath='/assets'+p;
     u.pathname=localPath;
