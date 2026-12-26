@@ -5,7 +5,7 @@ const root = process.cwd();
 const pagesRoot = path.join(root, "site/fr-en/home");
 const assetsRoot = path.join(root, "site/assets");
 const origin = "https://www.dhl.com";
-const concurrency = 6;
+const concurrency = 3;
 const maxAssets = 2500;
 const headers = { "user-agent": "Mozilla/5.0 (compatible; CDHLParityRestore/1.0)", "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" };
 
@@ -132,7 +132,7 @@ await runPool(restore, 6, async item => {
 
 // Restore the quote app's locale dictionaries; without these files its form renders i18n keys.
 let restoredQuoteLocales = 0, skippedQuoteLocales = 0;
-await runPool([...selectorLocales], 8, async locale => {
+await runPool([...selectorLocales], 4, async locale => {
   const country = locale.split("-")[0];
   const url = origin + "/content/dhl/" + country + "/" + locale + "/content-api/book-online-express.data.json";
   try {
@@ -140,7 +140,7 @@ await runPool([...selectorLocales], 8, async locale => {
     if (!response.ok) { skippedQuoteLocales++; return; }
     const data = await response.json();
     if (!data?.labels || Object.keys(data.labels).length < 100) { skippedQuoteLocales++; return; }
-    const target = path.join(root, "site/content/dhl", country, locale, "content-api/book-online-express.data.json");
+    const target = path.join(root, "site/assets/content/dhl", country, locale, "content-api/book-online-express.data.json");
     await fs.mkdir(path.dirname(target), { recursive: true });
     const content = JSON.stringify(data).replace(/(?<![A-Za-z0-9/.-])DHL(?![A-Za-z0-9/.-])/g, "CDHL");
     await fs.writeFile(target, content);
@@ -172,10 +172,10 @@ while (batch.length && restoredAssets + failedAssets < maxAssets) {
     try {
       await fs.mkdir(path.dirname(target), { recursive: true });
       let response;
-      for (let attempt = 0; attempt < 4; attempt++) {
+      for (let attempt = 0; attempt < 6; attempt++) {
         response = await fetch(item.url, { headers, redirect: "follow", signal: AbortSignal.timeout(45000) });
-        if (response.status === 429 && attempt < 3) {
-          await new Promise(resolve => setTimeout(resolve, 3000 * (attempt + 1)));
+        if (response.status === 429 && attempt < 5) {
+          await new Promise(resolve => setTimeout(resolve, 4000 * (attempt + 1)));
           continue;
         }
         break;
