@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/assets/fragments/:path*",
-      "destination": "/api/worker"
-    },
-    {
       "source": "/api/i18n/:path*",
       "destination": "/api/worker"
     },
