@@ -192,6 +192,17 @@ export default{async fetch(req,env){
     }
     return local;
   }
+  if(p.startsWith('/bLFIq/')){
+    const target=new URL('/assets'+p,req.url);
+    const as=await env.ASSETS.fetch(new Request(target,req));
+    if(as.ok){
+      const headers=new Headers(as.headers);
+      if(p.endsWith('/RIHwfCSpY'))headers.set('content-type','text/css; charset=utf-8');
+      else if(p.endsWith('/OASUzJxA'))headers.set('content-type','application/javascript; charset=utf-8');
+      else headers.set('content-type','font/woff2');
+      return new Response(as.body,{status:as.status,headers});
+    }
+  }
   if(p==='/assets/bLFIq/8oIB1/KSSiBv/dFKo/zwh3/LiNi/ZQQ/RIHwfCSpY'){
     const asset=await env.ASSETS.fetch(req);
     const headers=new Headers(asset.headers);
