@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/api/i18n/:path*", "destination": "/api/worker" },
+    { "source": "/fragments/:path*", "destination": "/api/worker" },
+    { "source": "/content/:path*", "destination": "/api/worker" },
+    { "source": "/etc/:path*", "destination": "/api/worker" },
+    { "source": "/etc.clientlibs/:path*", "destination": "/api/worker" },
+    { "source": "/utapi", "destination": "/api/worker" }
+  ]
+}
