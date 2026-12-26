@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "type": "quote",
+      "id": "quote-katja",
+      "imageUrl": "https://www.dhl.com/fragments/dxpms/ltr8-app/media/landing/Katja-Busch.jpg",
+      "imageAlt": "Katja Busch - Chief Commercial Officer, DHL",
+      "quote": "<p>The Logistics Trend Radar 8.0 helps organizations understand technology and workforce interdependencies and focus on the developments that will have the greatest impact on their business and people. The future of logistics will be formed by those that successfully combine technological innovation with human expertise.</p>",
+      "personName": "Katja Busch",
+      "personTitle": "Chief Commercial Officer (CCO) and<br> Head of DHL Customer Solutions",
+      "alt": false
+    },
+    {
+      "type": "download",
+      "id": "section-download",
+      "heading": "Download The Full Logistics Trend Radar 8.0",
+      "buttonLabel": "Download PDF",
+      "fileSize": "967.5 KB"
+    },
+    {
+      "type": "team",
+      "id": "section-the-team",
+      "heading": "The DHL Team",
+      "members": [
+        {
+          "name": "Klaus Dohrmann",
+          "role": "Vice President, Head of Innovation & Trend Research",
+          "subrole": "Project Director & Co-Author",
+          "imageUrl": "https://www.dhl.com/fragments/dxpms/ltr8-app/media/landing/Dr-Klaus-Dohrmann_2026.jpg"
+        },
+        {
+          "name": "Emily Pitcher",
+          "role": "Director PMO, Technology Sector Global",
+          "subrole": "Editor-in-Chief & Co-Author",
+          "imageUrl": "https://www.dhl.com/fragments/dxpms/ltr8-app/media/landing/Emily-Pitcher_2026.jpg"
+        },
+        {
+          "name": "Jordan Toy",
+          "role": "Innovation Manager",
+          "subrole": "Research Lead & Co-Author",
+          "imageUrl": "https://www.dhl.com/fragments/dxpms/ltr8-app/media/landing/Jordan-Toy_2026.jpg"
+        },
+        {
+          "name": "Susanne Lauer",
+          "role": "Marketing Director Innovation & Content",
+          "subrole": "Marketing Lead",
+          "imageUrl": "https://www.dhl.com/fragments/dxpms/ltr8-app/media/landing/Susanne-Lauer_2026.jpg"
+        }
+      ]
+    },
+    {
+      "type": "cta-twin",
+      "id": "section-cta-twin",
+      "cards": [
+        {
+          "key": "newsletter",
+          "heading": "Discover more insights",
+          "text": "<p>Get the latest updates on logistics trends, technologies and innovative ideas from the DHL Innovation Insights video newsletter delivered straight to your inbox.</p>",
+          "buttonLabel": "Yes, sign me up!"
+        },
+        {
+          "key": "session",
+          "heading": "Which trends will shape your business next?",
+          "text": "<p>Request a complimentary Logistics Trend Radar Mapping session with your regional DHL Innovation Center to identify the trends and opportunities relevant to your business needs.</p>",
+          "buttonLabel": "Request a Session"
+        }
+      ]
+    },
+    {
+      "type": "content-credits",
+      "id": "section-credits"
+    }
+  ]
+}

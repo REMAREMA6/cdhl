@@ -1,0 +1,3485 @@
+WEBVTT
+
+NOTE
+language:en-US
+
+NOTE Confidence: 0.9527077674865723
+
+00:00:11.800 --> 00:00:12.840
+Hello and welcome to.
+
+NOTE Confidence: 0.7937940359115601
+
+00:00:12.840 --> 00:00:14.920
+Another episode of Innovation Insights Life.
+
+NOTE Confidence: 0.9240023493766785
+
+00:00:14.920 --> 00:00:17.658
+I'm truly excited to be in Singapore this time to
+
+NOTE Confidence: 0.9240023493766785
+
+00:00:17.714 --> 00:00:20.453
+talk about an exciting topic as well, but just to
+
+NOTE Confidence: 0.9240023493766785
+
+00:00:20.509 --> 00:00:23.360
+recap what we already did in this series this year.
+
+NOTE Confidence: 0.9699224233627319
+
+00:00:23.560 --> 00:00:24.160
+We spoke.
+
+NOTE Confidence: 0.8279352784156799
+
+00:00:24.160 --> 00:00:27.865
+About data centre logistics, we looked into computer vision and
+
+NOTE Confidence: 0.8279352784156799
+
+00:00:27.924 --> 00:00:28.159
+IoT.
+
+NOTE Confidence: 0.8615658283233643
+
+00:00:28.160 --> 00:00:29.640
+As an underlying technology.
+
+NOTE Confidence: 0.7736362814903259
+
+00:00:29.880 --> 00:00:33.836
+For AI, we spoke specifically in the last episode about
+
+NOTE Confidence: 0.7736362814903259
+
+00:00:33.908 --> 00:00:38.369
+AI, the logistics strand Raider and also our innovation centre
+
+NOTE Confidence: 0.7736362814903259
+
+00:00:38.441 --> 00:00:40.240
+ecosystem at DHS as well.
+
+NOTE Confidence: 0.8394774794578552
+
+00:00:40.520 --> 00:00:44.520
+And today we're going to look into outdoor autonomous transportation.
+
+NOTE Confidence: 0.9309705495834351
+
+00:00:44.760 --> 00:00:45.360
+A topic.
+
+NOTE Confidence: 0.8776536583900452
+
+00:00:45.560 --> 00:00:48.889
+That is on the logistics trend radar we published a
+
+NOTE Confidence: 0.8776536583900452
+
+00:00:48.955 --> 00:00:49.999
+few months back.
+
+NOTE Confidence: 0.9435282945632935
+
+00:00:50.120 --> 00:00:51.280
+Only it.
+
+NOTE Confidence: 0.9159950017929077
+
+00:00:51.440 --> 00:00:55.094
+Comes within realization horizon within the next five years where
+
+NOTE Confidence: 0.9159950017929077
+
+00:00:55.150 --> 00:00:57.455
+we see, OK, we have to have a closer look
+
+NOTE Confidence: 0.9159950017929077
+
+00:00:57.511 --> 00:01:00.322
+into this because it might and will have an impact
+
+NOTE Confidence: 0.9159950017929077
+
+00:01:00.378 --> 00:01:01.839
+on the logistics industry.
+
+NOTE Confidence: 0.8770595788955688
+
+00:01:02.320 --> 00:01:06.491
+And we also see that we are moving now from
+
+NOTE Confidence: 0.8770595788955688
+
+00:01:06.588 --> 00:01:11.439
+the vehicle into and and technology research into.
+
+NOTE Confidence: 0.9356178045272827
+
+00:01:11.560 --> 00:01:12.800
+Real use cases.
+
+NOTE Confidence: 0.95814049243927
+
+00:01:12.960 --> 00:01:14.680
+But it doesn't only require.
+
+NOTE Confidence: 0.96744704246521
+
+00:01:14.680 --> 00:01:15.400
+The vehicle.
+
+NOTE Confidence: 0.9663965106010437
+
+00:01:15.400 --> 00:01:15.920
+The vehicle.
+
+NOTE Confidence: 0.9441542625427246
+
+00:01:15.920 --> 00:01:18.417
+Drives, we see that, but we also need to think
+
+NOTE Confidence: 0.9441542625427246
+
+00:01:18.471 --> 00:01:21.999
+about the infrastructure around that connectivity that is needed.
+
+NOTE Confidence: 0.9502096772193909
+
+00:01:22.200 --> 00:01:25.138
+We need to think about the real business and use
+
+NOTE Confidence: 0.9502096772193909
+
+00:01:25.199 --> 00:01:28.260
+cases and how we can transform use cases into real
+
+NOTE Confidence: 0.9502096772193909
+
+00:01:28.321 --> 00:01:29.240
+business cases.
+
+NOTE Confidence: 0.9062414765357971
+
+00:01:29.240 --> 00:01:31.280
+That do create value we need to think.
+
+NOTE Confidence: 0.8891238570213318
+
+00:01:31.280 --> 00:01:34.874
+About regulatory things, requirements that we have to fulfil when
+
+NOTE Confidence: 0.8891238570213318
+
+00:01:34.929 --> 00:01:36.920
+it comes to safety and other things.
+
+NOTE Confidence: 0.9433186650276184
+
+00:01:37.120 --> 00:01:38.857
+And this is what I want to shed some light
+
+NOTE Confidence: 0.9433186650276184
+
+00:01:38.898 --> 00:01:40.760
+on together with my interview partners today.
+
+NOTE Confidence: 0.9288964867591858
+
+00:01:41.000 --> 00:01:44.494
+These are three ladies and I'm happy to discuss with
+
+NOTE Confidence: 0.9288964867591858
+
+00:01:44.561 --> 00:01:47.854
+them today how we moved at DHL from an innovation
+
+NOTE Confidence: 0.9288964867591858
+
+00:01:47.921 --> 00:01:51.214
+challenge into a first POC and also going to look
+
+NOTE Confidence: 0.9288964867591858
+
+00:01:51.281 --> 00:01:54.439
+a little bit into the future and what we might.
+
+NOTE Confidence: 0.7298251986503601
+
+00:01:54.480 --> 00:01:55.640
+To be expect there.
+
+NOTE Confidence: 0.7745031714439392
+
+00:01:56.800 --> 00:01:59.945
+My very first interview guest is Irina Albanese, who is
+
+NOTE Confidence: 0.7745031714439392
+
+00:02:00.003 --> 00:02:02.519
+heading our DHL innovation centers globally.
+
+NOTE Confidence: 0.9056357741355896
+
+00:02:02.520 --> 00:02:03.440
+And I want to.
+
+NOTE Confidence: 0.9709913730621338
+
+00:02:03.440 --> 00:02:06.173
+Have a look with her together into how it all
+
+NOTE Confidence: 0.9709913730621338
+
+00:02:06.234 --> 00:02:06.720
+started.
+
+NOTE Confidence: 0.8666008114814758
+
+00:02:12.800 --> 00:02:15.320
+Irina, thanks for coming in being with me.
+
+NOTE Confidence: 0.9636167883872986
+
+00:02:15.639 --> 00:02:17.721
+And thank you for inviting me and great to be
+
+NOTE Confidence: 0.9636167883872986
+
+00:02:17.767 --> 00:02:18.599
+here in Singapore.
+
+NOTE Confidence: 0.9532405138015747
+
+00:02:18.880 --> 00:02:19.640
+Yeah, awesome.
+
+NOTE Confidence: 0.8206507563591003
+
+00:02:19.639 --> 00:02:22.771
+Also for me, obviously not my office, but having, yeah,
+
+NOTE Confidence: 0.8206507563591003
+
+00:02:22.828 --> 00:02:25.845
+travelling the world a little bit for this serious of
+
+NOTE Confidence: 0.8206507563591003
+
+00:02:25.902 --> 00:02:27.439
+innovation inside his life.
+
+NOTE Confidence: 0.8815666437149048
+
+00:02:27.760 --> 00:02:31.440
+Hey, great that you are coming in and it all.
+
+NOTE Confidence: 0.8552320599555969
+
+00:02:31.919 --> 00:02:34.674
+Yeah, the use case that we want to talk about
+
+NOTE Confidence: 0.8552320599555969
+
+00:02:34.735 --> 00:02:37.857
+today and go deeper into the next part with Jolene,
+
+NOTE Confidence: 0.8552320599555969
+
+00:02:37.918 --> 00:02:41.284
+our General manager of the HR supply chain actually did
+
+NOTE Confidence: 0.8552320599555969
+
+00:02:41.345 --> 00:02:44.589
+not start in Singapore, but far a few 1000 kilometres
+
+NOTE Confidence: 0.8552320599555969
+
+00:02:44.651 --> 00:02:46.120
+away in the Middle East.
+
+NOTE Confidence: 0.9138871431350708
+
+00:02:46.120 --> 00:02:48.280
+And maybe you can take us on their journey.
+
+NOTE Confidence: 0.880048394203186
+
+00:02:48.320 --> 00:02:49.920
+Tell us a little bit how that came.
+
+NOTE Confidence: 0.4162496030330658
+
+00:02:50.400 --> 00:02:50.840
+Indeed.
+
+NOTE Confidence: 0.9116367697715759
+
+00:02:51.120 --> 00:02:53.535
+So I would have to take you on the journey
+
+NOTE Confidence: 0.9116367697715759
+
+00:02:53.592 --> 00:02:55.720
+even before this particular use case.
+
+NOTE Confidence: 0.8172589540481567
+
+00:02:56.040 --> 00:02:59.845
+So we open our Innovation Center in Middle East in
+
+NOTE Confidence: 0.8172589540481567
+
+00:02:59.921 --> 00:03:01.520
+Dubai five years ago.
+
+NOTE Confidence: 0.8018136620521545
+
+00:03:02.200 --> 00:03:04.800
+That's our 4th Innovation Center in the network.
+
+NOTE Confidence: 0.6672541499137878
+
+00:03:05.200 --> 00:03:08.980
+And what do you realize that though Dubai, UAE is
+
+NOTE Confidence: 0.6672541499137878
+
+00:03:09.057 --> 00:03:13.145
+such a important logistical hub in the world and it's
+
+NOTE Confidence: 0.6672541499137878
+
+00:03:13.222 --> 00:03:17.774
+also a hub for innovation, for start-ups, there was nothing
+
+NOTE Confidence: 0.6672541499137878
+
+00:03:17.851 --> 00:03:20.320
+focused on logistical start-ups.
+
+NOTE Confidence: 0.7695328593254089
+
+00:03:20.800 --> 00:03:24.400
+There was no incubator that was focused on logistics.
+
+NOTE Confidence: 0.7737194299697876
+
+00:03:24.400 --> 00:03:27.617
+There was no startup competition, so we said we need
+
+NOTE Confidence: 0.7737194299697876
+
+00:03:27.678 --> 00:03:29.040
+to to do it ourselves.
+
+NOTE Confidence: 0.8188513517379761
+
+00:03:29.400 --> 00:03:33.160
+That's how Fast forward Challenge was born five years ago.
+
+NOTE Confidence: 0.9025619626045227
+
+00:03:33.520 --> 00:03:37.997
+And then our latest additional Fast forward Challenge indeed brought
+
+NOTE Confidence: 0.9025619626045227
+
+00:03:38.063 --> 00:03:40.960
+into our ecosystem that particular use case.
+
+NOTE Confidence: 0.8639982342720032
+
+00:03:41.160 --> 00:03:42.880
+What is a Fast forward challenge?
+
+NOTE Confidence: 0.8093225955963135
+
+00:03:43.760 --> 00:03:46.592
+So it is, you can call it a pitch competition,
+
+NOTE Confidence: 0.8093225955963135
+
+00:03:46.654 --> 00:03:48.439
+but it's much more than that.
+
+NOTE Confidence: 0.905096709728241
+
+00:03:48.560 --> 00:03:51.600
+We actually bring startups on the journey.
+
+NOTE Confidence: 0.9143653512001038
+
+00:03:52.200 --> 00:03:54.951
+We select the startups that we want to work with
+
+NOTE Confidence: 0.9143653512001038
+
+00:03:55.009 --> 00:03:57.646
+that are interesting for us to scale up in the
+
+NOTE Confidence: 0.9143653512001038
+
+00:03:57.703 --> 00:03:59.079
+future potentially with.
+
+NOTE Confidence: 0.7767788171768188
+
+00:03:59.800 --> 00:04:03.940
+We help them to perfect their pitches, to really talk
+
+NOTE Confidence: 0.7767788171768188
+
+00:04:04.018 --> 00:04:08.550
+to DHL experts before the competition to narrow down their
+
+NOTE Confidence: 0.7767788171768188
+
+00:04:08.628 --> 00:04:09.800
+their offering.
+
+NOTE Confidence: 0.7879791855812073
+
+00:04:10.160 --> 00:04:13.156
+Then there is an event right when we have a
+
+NOTE Confidence: 0.7879791855812073
+
+00:04:13.225 --> 00:04:17.615
+competition where with their 5 minutes, 7 minutes pitches, it's
+
+NOTE Confidence: 0.7879791855812073
+
+00:04:17.685 --> 00:04:20.890
+not only DHL who is in the audience, it's also
+
+NOTE Confidence: 0.7879791855812073
+
+00:04:20.959 --> 00:04:23.119
+the whole logistical ecosystem.
+
+NOTE Confidence: 0.7111320495605469
+
+00:04:23.480 --> 00:04:28.171
+So for example, logistics to buy South as one of
+
+NOTE Confidence: 0.7111320495605469
+
+00:04:28.269 --> 00:04:33.449
+the big logistics providers right in in UAE Abu Dhabi
+
+NOTE Confidence: 0.7111320495605469
+
+00:04:33.547 --> 00:04:35.600
+ports right we truly.
+
+NOTE Confidence: 0.552328884601593
+
+00:04:35.600 --> 00:04:36.320
+Bring the echo.
+
+NOTE Confidence: 0.8140527606010437
+
+00:04:36.920 --> 00:04:40.376
+We truly bring the ecosystem and there is a winner
+
+NOTE Confidence: 0.8140527606010437
+
+00:04:40.445 --> 00:04:42.519
+and the winner, it's not over.
+
+NOTE Confidence: 0.8325640559196472
+
+00:04:42.640 --> 00:04:44.240
+We're the end of the competition.
+
+NOTE Confidence: 0.9049074649810791
+
+00:04:44.240 --> 00:04:47.304
+The whole point of that of that competition is to
+
+NOTE Confidence: 0.9049074649810791
+
+00:04:47.366 --> 00:04:50.305
+find start-ups we want to work with, We want to
+
+NOTE Confidence: 0.9049074649810791
+
+00:04:50.368 --> 00:04:54.119
+test their technology, we want to integrate into operations.
+
+NOTE Confidence: 0.8616964817047119
+
+00:04:54.360 --> 00:04:57.021
+If I may ask, is it regardless of what type
+
+NOTE Confidence: 0.8616964817047119
+
+00:04:57.083 --> 00:05:00.302
+of technology and you just let's send filter out one
+
+NOTE Confidence: 0.8616964817047119
+
+00:05:00.364 --> 00:05:03.336
+or two players which are exciting or was there a
+
+NOTE Confidence: 0.8616964817047119
+
+00:05:03.398 --> 00:05:07.360
+particular or are there particular focuses for these challenges?
+
+NOTE Confidence: 0.8229336738586426
+
+00:05:07.360 --> 00:05:09.485
+So you say, OK, it needs to be come for
+
+NOTE Confidence: 0.8229336738586426
+
+00:05:09.540 --> 00:05:11.720
+that technology or for this use case or?
+
+NOTE Confidence: 0.8531750440597534
+
+00:05:12.640 --> 00:05:16.345
+We actually look for specific use cases because it's worst
+
+NOTE Confidence: 0.8531750440597534
+
+00:05:16.409 --> 00:05:17.239
+thing, right?
+
+NOTE Confidence: 0.8281952738761902
+
+00:05:17.240 --> 00:05:19.358
+You you just find the technology that is nice and
+
+NOTE Confidence: 0.8281952738761902
+
+00:05:19.402 --> 00:05:20.439
+there is no application.
+
+NOTE Confidence: 0.7862379550933838
+
+00:05:20.600 --> 00:05:23.572
+So when we start the Fast forward Challenge, we always
+
+NOTE Confidence: 0.7862379550933838
+
+00:05:23.627 --> 00:05:26.489
+have themes of what are the themes for the start-ups
+
+NOTE Confidence: 0.7862379550933838
+
+00:05:26.544 --> 00:05:27.039
+to apply?
+
+NOTE Confidence: 0.9059831500053406
+
+00:05:27.520 --> 00:05:30.040
+And that was autonomous driving back in the days.
+
+NOTE Confidence: 0.33998826146125793
+
+00:05:30.120 --> 00:05:31.000
+Indeed, right.
+
+NOTE Confidence: 0.8184480667114258
+
+00:05:31.000 --> 00:05:32.400
+That was one of the themes.
+
+NOTE Confidence: 0.8388859033584595
+
+00:05:32.960 --> 00:05:36.121
+We have few for that for that edition, but autonomous
+
+NOTE Confidence: 0.8388859033584595
+
+00:05:36.180 --> 00:05:39.640
+like intro, logistics, mobility was one one of the topics.
+
+NOTE Confidence: 0.9400977492332458
+
+00:05:39.640 --> 00:05:42.570
+And who was the winner and what made the winner
+
+NOTE Confidence: 0.9400977492332458
+
+00:05:42.632 --> 00:05:43.880
+different to others?
+
+NOTE Confidence: 0.9677462577819824
+
+00:05:43.880 --> 00:05:44.560
+So what?
+
+NOTE Confidence: 0.6914608478546143
+
+00:05:44.560 --> 00:05:45.720
+What is standing out?
+
+NOTE Confidence: 0.8744022846221924
+
+00:05:45.720 --> 00:05:48.840
+What makes them a successful partner for DHL?
+
+NOTE Confidence: 0.6205601692199707
+
+00:05:49.320 --> 00:05:52.200
+So the China actually came from China.
+
+NOTE Confidence: 0.8869783282279968
+
+00:05:52.200 --> 00:05:54.811
+It was not a Middle East company, but it was
+
+NOTE Confidence: 0.8869783282279968
+
+00:05:54.871 --> 00:05:58.433
+a Chinese company that was planning to enter actually Middle
+
+NOTE Confidence: 0.8869783282279968
+
+00:05:58.492 --> 00:06:01.520
+East, and they were gearing up to enter the market.
+
+NOTE Confidence: 0.7687705755233765
+
+00:06:01.800 --> 00:06:02.840
+Now the tension is high.
+
+NOTE Confidence: 0.8214701414108276
+
+00:06:03.040 --> 00:06:03.760
+You want to name it?
+
+NOTE Confidence: 0.9220696687698364
+
+00:06:04.480 --> 00:06:05.520
+The name of the company?
+
+NOTE Confidence: 0.5092133283615112
+
+00:06:05.520 --> 00:06:06.280
+Zealous.
+
+NOTE Confidence: 0.5340609550476074
+
+00:06:06.280 --> 00:06:07.680
+Zealous, I see.
+
+NOTE Confidence: 0.7492512464523315
+
+00:06:07.680 --> 00:06:08.000
+OK.
+
+NOTE Confidence: 0.9459497928619385
+
+00:06:08.360 --> 00:06:11.587
+And now there was a transition somehow, Do you and
+
+NOTE Confidence: 0.9459497928619385
+
+00:06:11.652 --> 00:06:15.718
+you mentioned already a journey, literally a journey from China
+
+NOTE Confidence: 0.9459497928619385
+
+00:06:15.783 --> 00:06:17.719
+apparently to the Middle East.
+
+NOTE Confidence: 0.8472199440002441
+
+00:06:17.720 --> 00:06:19.637
+And now we are in Singapore and want to talk
+
+NOTE Confidence: 0.8472199440002441
+
+00:06:19.681 --> 00:06:20.639
+about a real use case.
+
+NOTE Confidence: 0.947932243347168
+
+00:06:20.880 --> 00:06:23.720
+So how did this, how did this transition work?
+
+NOTE Confidence: 0.8481683731079102
+
+00:06:23.720 --> 00:06:24.440
+What happened?
+
+NOTE Confidence: 0.9364351630210876
+
+00:06:24.960 --> 00:06:29.333
+So we packed autonomous logistics as a topic for the
+
+NOTE Confidence: 0.9364351630210876
+
+00:06:29.417 --> 00:06:33.958
+competition because there was a lot of movement in the
+
+NOTE Confidence: 0.9364351630210876
+
+00:06:34.043 --> 00:06:38.080
+UAE to bring in legislation to make it possible.
+
+NOTE Confidence: 0.8916752338409424
+
+00:06:38.200 --> 00:06:40.760
+So first of all, technology is there, right?
+
+NOTE Confidence: 0.9029216766357422
+
+00:06:40.760 --> 00:06:44.460
+It's all about legislation right now and figuring out the
+
+NOTE Confidence: 0.9029216766357422
+
+00:06:44.524 --> 00:06:48.160
+rules, how those autonomous vehicles can be on the road.
+
+NOTE Confidence: 0.7339438796043396
+
+00:06:48.480 --> 00:06:51.512
+It's a bit more different from passenger who are going
+
+NOTE Confidence: 0.7339438796043396
+
+00:06:51.568 --> 00:06:54.039
+for for logistic vehicles, they are heavier.
+
+NOTE Confidence: 0.9369717836380005
+
+00:06:54.279 --> 00:06:57.178
+So therefore it makes sense that it's not the same
+
+NOTE Confidence: 0.9369717836380005
+
+00:06:57.236 --> 00:06:58.279
+one to one, right?
+
+NOTE Confidence: 0.8722162842750549
+
+00:06:58.960 --> 00:07:01.234
+Despite the fact that we had the winner 1 1/2
+
+NOTE Confidence: 0.8722162842750549
+
+00:07:01.285 --> 00:07:03.560
+years ago, the legislation was not yet there.
+
+NOTE Confidence: 0.5029672980308533
+
+00:07:03.840 --> 00:07:04.560
+In in the.
+
+NOTE Confidence: 0.6825637221336365
+
+00:07:04.560 --> 00:07:09.754
+Middle East in, specifically in, in UAE, but we operate
+
+NOTE Confidence: 0.6825637221336365
+
+00:07:09.848 --> 00:07:11.359
+as an ecosystem.
+
+NOTE Confidence: 0.7769798636436462
+
+00:07:11.360 --> 00:07:15.261
+It's not just one innovation centre, it's 4 innovation centres
+
+NOTE Confidence: 0.7769798636436462
+
+00:07:15.324 --> 00:07:18.974
+and the four innovation centres just the entry point into,
+
+NOTE Confidence: 0.7769798636436462
+
+00:07:19.037 --> 00:07:20.799
+into DHL into our ecosystem.
+
+NOTE Confidence: 0.9511558413505554
+
+00:07:21.360 --> 00:07:23.120
+So of course we talked about the winner.
+
+NOTE Confidence: 0.8630692958831787
+
+00:07:23.120 --> 00:07:26.640
+We introduce it to all innovation managers across the globe.
+
+NOTE Confidence: 0.9023271799087524
+
+00:07:27.160 --> 00:07:30.783
+And lucky for Zealous, there was a good use case
+
+NOTE Confidence: 0.9023271799087524
+
+00:07:30.858 --> 00:07:31.840
+in Singapore.
+
+NOTE Confidence: 0.748611569404602
+
+00:07:32.320 --> 00:07:35.306
+And a need apparently so Otherwise I guess we you
+
+NOTE Confidence: 0.748611569404602
+
+00:07:35.367 --> 00:07:38.719
+could pitch it anywhere and people would be interested.
+
+NOTE Confidence: 0.8169475197792053
+
+00:07:38.720 --> 00:07:41.281
+But if there is no problem, then maybe there's no
+
+NOTE Confidence: 0.8169475197792053
+
+00:07:41.333 --> 00:07:42.639
+solution needed for that.
+
+NOTE Confidence: 0.9087734818458557
+
+00:07:43.080 --> 00:07:46.266
+Before we dive deeper into this particular use case here
+
+NOTE Confidence: 0.9087734818458557
+
+00:07:46.323 --> 00:07:49.054
+in Singapore, I wanted to ask you as you're also
+
+NOTE Confidence: 0.9087734818458557
+
+00:07:49.111 --> 00:07:52.809
+overlooking, yeah, the four regions that you mentioned and what's
+
+NOTE Confidence: 0.9087734818458557
+
+00:07:52.866 --> 00:07:53.720
+going on there.
+
+NOTE Confidence: 0.8519195914268494
+
+00:07:54.080 --> 00:07:58.421
+Umm, do you foresee any particular set of use cases
+
+NOTE Confidence: 0.8519195914268494
+
+00:07:58.506 --> 00:08:04.040
+for autonomous transportation in DHL and in logistics in general?
+
+NOTE Confidence: 0.6075772047042847
+
+00:08:04.640 --> 00:08:05.640
+Absolutely, right.
+
+NOTE Confidence: 0.8532781004905701
+
+00:08:05.640 --> 00:08:08.440
+So as I said before, technology is there.
+
+NOTE Confidence: 0.943946897983551
+
+00:08:08.440 --> 00:08:11.465
+It's now figuring out the rules, how to apply this
+
+NOTE Confidence: 0.943946897983551
+
+00:08:11.526 --> 00:08:13.160
+technology and what we see.
+
+NOTE Confidence: 0.8913862109184265
+
+00:08:13.440 --> 00:08:16.408
+Of course, it's easier from legislation point of view and
+
+NOTE Confidence: 0.8913862109184265
+
+00:08:16.461 --> 00:08:19.482
+from operational point of view to start first and foremost
+
+NOTE Confidence: 0.8913862109184265
+
+00:08:19.534 --> 00:08:20.680
+within the four walls.
+
+NOTE Confidence: 0.8816649913787842
+
+00:08:20.680 --> 00:08:24.140
+So within the yard logistics, it's also the way for
+
+NOTE Confidence: 0.8816649913787842
+
+00:08:24.208 --> 00:08:27.465
+us to figure out how it works with our processes
+
+NOTE Confidence: 0.8816649913787842
+
+00:08:27.533 --> 00:08:30.722
+and for our people to learn how to operate with
+
+NOTE Confidence: 0.8816649913787842
+
+00:08:30.790 --> 00:08:32.079
+these technologies.
+
+NOTE Confidence: 0.7635220885276794
+
+00:08:32.640 --> 00:08:36.944
+Then the next step would be fixed routes again, probably
+
+NOTE Confidence: 0.7635220885276794
+
+00:08:37.020 --> 00:08:40.940
+intro logistics as a start again to keep within our
+
+NOTE Confidence: 0.7635220885276794
+
+00:08:41.017 --> 00:08:45.398
+process or with the dedicated customers that are ready to
+
+NOTE Confidence: 0.7635220885276794
+
+00:08:45.475 --> 00:08:47.320
+explore it and milk run.
+
+NOTE Confidence: 0.8540974259376526
+
+00:08:47.320 --> 00:08:51.376
+So for example, a scheduled production of of the goods
+
+NOTE Confidence: 0.8540974259376526
+
+00:08:51.452 --> 00:08:54.832
+that have to move to the warehouse or have to
+
+NOTE Confidence: 0.8540974259376526
+
+00:08:54.907 --> 00:08:58.664
+move to a service point and then be transported by
+
+NOTE Confidence: 0.8540974259376526
+
+00:08:58.739 --> 00:08:59.039
+DHL.
+
+NOTE Confidence: 0.8681198954582214
+
+00:08:59.679 --> 00:09:04.128
+And then the final step is public roads, not fixed
+
+NOTE Confidence: 0.8681198954582214
+
+00:09:04.217 --> 00:09:04.839
+routes.
+
+NOTE Confidence: 0.8681844472885132
+
+00:09:05.400 --> 00:09:08.951
+But we are not yet there from the legislation point
+
+NOTE Confidence: 0.8681844472885132
+
+00:09:09.020 --> 00:09:11.039
+of view for heavier vehicles.
+
+NOTE Confidence: 0.7733407616615295
+
+00:09:11.760 --> 00:09:14.932
+We're looking at and we're doing some pilots and and
+
+NOTE Confidence: 0.7733407616615295
+
+00:09:14.993 --> 00:09:15.359
+tests.
+
+NOTE Confidence: 0.7381157875061035
+
+00:09:15.679 --> 00:09:18.597
+But I believe that robot vans are kind of not
+
+NOTE Confidence: 0.7381157875061035
+
+00:09:18.662 --> 00:09:21.773
+a light, light vehicle, but kind of in the midst
+
+NOTE Confidence: 0.7381157875061035
+
+00:09:21.838 --> 00:09:24.431
+would be a near future and we see a rise
+
+NOTE Confidence: 0.7381157875061035
+
+00:09:24.496 --> 00:09:25.079
+of those.
+
+NOTE Confidence: 0.7931486368179321
+
+00:09:25.200 --> 00:09:27.440
+Yeah, I fully agree with you.
+
+NOTE Confidence: 0.8971158862113953
+
+00:09:27.440 --> 00:09:30.096
+I mean, moving beyond the own for walls will be
+
+NOTE Confidence: 0.8971158862113953
+
+00:09:30.152 --> 00:09:33.260
+the next, not critical, but definitely the next step to
+
+NOTE Confidence: 0.8971158862113953
+
+00:09:33.317 --> 00:09:33.599
+take.
+
+NOTE Confidence: 0.8257452845573425
+
+00:09:34.480 --> 00:09:36.520
+And we're going to touch base on this later on
+
+NOTE Confidence: 0.8257452845573425
+
+00:09:36.564 --> 00:09:38.959
+as well about the regulations, requirements and so on.
+
+NOTE Confidence: 0.892143726348877
+
+00:09:39.240 --> 00:09:43.765
+But would you also consider any specific region being there
+
+NOTE Confidence: 0.892143726348877
+
+00:09:43.842 --> 00:09:48.061
+at the forefront and maybe earlier than others in Yeah,
+
+NOTE Confidence: 0.892143726348877
+
+00:09:48.138 --> 00:09:51.359
+bringing these use cases to life at scale?
+
+NOTE Confidence: 0.8575880527496338
+
+00:09:52.320 --> 00:09:54.386
+So if you look at the region level, not at
+
+NOTE Confidence: 0.8575880527496338
+
+00:09:54.435 --> 00:09:56.600
+the country level, Asia is definitely ahead.
+
+NOTE Confidence: 0.8677613139152527
+
+00:09:56.680 --> 00:09:59.320
+China, China is very much ahead.
+
+NOTE Confidence: 0.7485746145248413
+
+00:09:59.600 --> 00:10:03.786
+Singapore is also moving, moving along and I believe Malaysia
+
+NOTE Confidence: 0.7485746145248413
+
+00:10:03.855 --> 00:10:05.640
+is looking at legislation.
+
+NOTE Confidence: 0.8633700013160706
+
+00:10:06.600 --> 00:10:10.007
+US is quite advanced on the passenger side and already
+
+NOTE Confidence: 0.8633700013160706
+
+00:10:10.070 --> 00:10:12.719
+testing right the logistical applications.
+
+NOTE Confidence: 0.7655308246612549
+
+00:10:12.720 --> 00:10:14.960
+But I would not put it past me the list.
+
+NOTE Confidence: 0.8962492346763611
+
+00:10:15.160 --> 00:10:18.361
+We saw a great speed up in legislation and it's
+
+NOTE Confidence: 0.8962492346763611
+
+00:10:18.429 --> 00:10:22.039
+already possible to get an approval for fixed routes.
+
+NOTE Confidence: 0.8372955918312073
+
+00:10:22.280 --> 00:10:25.245
+So I hope that within the next few, maybe not
+
+NOTE Confidence: 0.8372955918312073
+
+00:10:25.311 --> 00:10:29.199
+weeks, but months, we'll see more applications of the intro
+
+NOTE Confidence: 0.8372955918312073
+
+00:10:29.265 --> 00:10:32.560
+logistic logistic vehicles in Middle East as well.
+
+NOTE Confidence: 0.9476057291030884
+
+00:10:33.000 --> 00:10:33.760
+Yeah, cool.
+
+NOTE Confidence: 0.836033821105957
+
+00:10:33.920 --> 00:10:36.603
+And I can echo what you say, coming from Europe
+
+NOTE Confidence: 0.836033821105957
+
+00:10:36.660 --> 00:10:39.914
+also, there is a huge momentum specifically when it comes
+
+NOTE Confidence: 0.836033821105957
+
+00:10:39.971 --> 00:10:43.453
+to passenger transportation, robo taxis and so on, many, many
+
+NOTE Confidence: 0.836033821105957
+
+00:10:43.510 --> 00:10:45.679
+companies now coming in there as well.
+
+NOTE Confidence: 0.9223804473876953
+
+00:10:45.679 --> 00:10:50.447
+And we see regulatory frameworks already in place, which sometimes
+
+NOTE Confidence: 0.9223804473876953
+
+00:10:50.519 --> 00:10:54.275
+are also burden for real deployments, but there is a
+
+NOTE Confidence: 0.9223804473876953
+
+00:10:54.347 --> 00:10:57.886
+big, big will not to overcome, but to comply with
+
+NOTE Confidence: 0.9223804473876953
+
+00:10:57.958 --> 00:10:58.320
+them.
+
+NOTE Confidence: 0.8660651445388794
+
+00:10:58.320 --> 00:11:00.560
+And yeah, to get into real deployments.
+
+NOTE Confidence: 0.7834092378616333
+
+00:11:00.559 --> 00:11:03.426
+And this will have an spillover effect then for transportation
+
+NOTE Confidence: 0.7834092378616333
+
+00:11:03.472 --> 00:11:04.119
+and logistics.
+
+NOTE Confidence: 0.9304524064064026
+
+00:11:04.120 --> 00:11:05.774
+First, I want to thank you for being with me
+
+NOTE Confidence: 0.9304524064064026
+
+00:11:05.811 --> 00:11:05.999
+here.
+
+NOTE Confidence: 0.7978209257125854
+
+00:11:06.800 --> 00:11:10.192
+Before I then introduce the next lady to take your
+
+NOTE Confidence: 0.7978209257125854
+
+00:11:10.260 --> 00:11:10.600
+seat.
+
+NOTE Confidence: 0.806897759437561
+
+00:11:11.120 --> 00:11:14.067
+It will be Jolene Cole from DHL Supply Chains, the
+
+NOTE Confidence: 0.806897759437561
+
+00:11:14.126 --> 00:11:17.605
+General Manager in our operations here who has been dealing
+
+NOTE Confidence: 0.806897759437561
+
+00:11:17.664 --> 00:11:20.611
+with the Zealos vehicle and the rubber van that we
+
+NOTE Confidence: 0.806897759437561
+
+00:11:20.670 --> 00:11:24.031
+have been piloting and deploying here in Singapore in the
+
+NOTE Confidence: 0.806897759437561
+
+00:11:24.090 --> 00:11:25.800
+last recent weeks and months.
+
+NOTE Confidence: 0.5361616611480713
+
+00:11:30.880 --> 00:11:31.360
+Hi, Jolene.
+
+NOTE Confidence: 0.31122738122940063
+
+00:11:31.360 --> 00:11:31.440
+Hey.
+
+NOTE Confidence: 0.602128803730011
+
+00:11:31.440 --> 00:11:31.760
+Hi, Chris.
+
+NOTE Confidence: 0.32416248321533203
+
+00:11:32.120 --> 00:11:32.280
+Hi.
+
+NOTE Confidence: 0.8365383148193359
+
+00:11:32.400 --> 00:11:36.640
+Hey, thank you for being here with me, Jolene.
+
+NOTE Confidence: 0.9655452966690063
+
+00:11:37.120 --> 00:11:38.280
+Thank you for having me.
+
+NOTE Confidence: 0.9713422656059265
+
+00:11:38.400 --> 00:11:40.440
+Maybe you can quickly introduce yourself.
+
+NOTE Confidence: 0.9790447354316711
+
+00:11:40.440 --> 00:11:41.120
+What are you doing?
+
+NOTE Confidence: 0.8316777348518372
+
+00:11:41.800 --> 00:11:43.080
+My name is Jolene.
+
+NOTE Confidence: 0.9415273666381836
+
+00:11:43.280 --> 00:11:47.625
+So I'm currently the General Manager of Operations at the
+
+NOTE Confidence: 0.9415273666381836
+
+00:11:47.701 --> 00:11:49.759
+DHL Supply Chain Singapore.
+
+NOTE Confidence: 0.718410074710846
+
+00:11:50.080 --> 00:11:54.380
+So my day-to-day includes working with my team, supporting our
+
+NOTE Confidence: 0.718410074710846
+
+00:11:54.449 --> 00:11:58.680
+customer and their day-to-day needs and the day-to-day needs.
+
+NOTE Confidence: 0.6849388480186462
+
+00:11:58.680 --> 00:11:59.000
+I see.
+
+NOTE Confidence: 0.7426949143409729
+
+00:11:59.320 --> 00:12:01.833
+And yeah, you're based in this huge facility here of
+
+NOTE Confidence: 0.7426949143409729
+
+00:12:01.881 --> 00:12:03.959
+DHL Supply Chain we are recording at today.
+
+NOTE Confidence: 0.7382453083992004
+
+00:12:03.960 --> 00:12:05.520
+Yeah, so perfect.
+
+NOTE Confidence: 0.8701704740524292
+
+00:12:06.120 --> 00:12:08.458
+And I asked you to join this session to talk
+
+NOTE Confidence: 0.8701704740524292
+
+00:12:08.512 --> 00:12:10.160
+about this particular use case.
+
+NOTE Confidence: 0.8517037034034729
+
+00:12:10.160 --> 00:12:13.143
+We have been mentioning now quite a few times already
+
+NOTE Confidence: 0.8517037034034729
+
+00:12:13.199 --> 00:12:16.014
+in this episode about the deployment of a robo van
+
+NOTE Confidence: 0.8517037034034729
+
+00:12:16.071 --> 00:12:17.759
+at DHL Supply Chain Singapore.
+
+NOTE Confidence: 0.9669386744499207
+
+00:12:17.760 --> 00:12:20.203
+Can you explain a little bit what have you been
+
+NOTE Confidence: 0.9669386744499207
+
+00:12:20.256 --> 00:12:20.880
+doing there?
+
+NOTE Confidence: 0.8782772421836853
+
+00:12:20.880 --> 00:12:22.640
+What do you do today with this robo van?
+
+NOTE Confidence: 0.8435267210006714
+
+00:12:23.120 --> 00:12:26.899
+So right now at DHL Supply Chain Singapore, we are
+
+NOTE Confidence: 0.8435267210006714
+
+00:12:26.974 --> 00:12:32.114
+working internally as well as our partner vendor, Zealous Technology
+
+NOTE Confidence: 0.8435267210006714
+
+00:12:32.189 --> 00:12:35.439
+to roll out the autonomous vehicle project.
+
+NOTE Confidence: 0.9510709643363953
+
+00:12:36.000 --> 00:12:39.910
+So mainly the project fundamentally what we are trying to
+
+NOTE Confidence: 0.9510709643363953
+
+00:12:39.979 --> 00:12:44.164
+do is to automate the process of transporting our inventories
+
+NOTE Confidence: 0.9510709643363953
+
+00:12:44.233 --> 00:12:45.879
+from point A to point B.
+
+NOTE Confidence: 0.897830605506897
+
+00:12:46.440 --> 00:12:50.211
+So at phase one of the project itself, we piloted
+
+NOTE Confidence: 0.897830605506897
+
+00:12:50.288 --> 00:12:54.982
+within a controlled environment within where we are right now
+
+NOTE Confidence: 0.897830605506897
+
+00:12:55.059 --> 00:12:58.599
+from level 1 warehouse to a Level 3 warehouse.
+
+NOTE Confidence: 0.8828814029693604
+
+00:12:59.040 --> 00:13:04.322
+So during the phase of piloting, our team have went
+
+NOTE Confidence: 0.8828814029693604
+
+00:13:04.426 --> 00:13:08.879
+through many learnings, many great outcome.
+
+NOTE Confidence: 0.9218782186508179
+
+00:13:09.120 --> 00:13:12.496
+And subsequently we have moved on to Phase 2, which
+
+NOTE Confidence: 0.9218782186508179
+
+00:13:12.562 --> 00:13:15.939
+is to move from warehouse to the other warehouse on
+
+NOTE Confidence: 0.9218782186508179
+
+00:13:16.005 --> 00:13:16.800
+a public Rd.
+
+NOTE Confidence: 0.928859293460846
+
+00:13:16.800 --> 00:13:19.082
+So that will be within the free trade zone of
+
+NOTE Confidence: 0.928859293460846
+
+00:13:19.132 --> 00:13:19.640
+Singapore.
+
+NOTE Confidence: 0.9506752490997314
+
+00:13:19.880 --> 00:13:22.233
+OK, so it's within the free trade zone, but it's
+
+NOTE Confidence: 0.9506752490997314
+
+00:13:22.282 --> 00:13:22.919
+on public Rd.
+
+NOTE Confidence: 0.9552797079086304
+
+00:13:22.920 --> 00:13:23.240
+there.
+
+NOTE Confidence: 0.19961415231227875
+
+00:13:23.280 --> 00:13:23.480
+Yes.
+
+NOTE Confidence: 0.831412136554718
+
+00:13:23.480 --> 00:13:26.309
+And it, it left our own facility, so to say
+
+NOTE Confidence: 0.831412136554718
+
+00:13:26.375 --> 00:13:27.560
+yes, that's right.
+
+NOTE Confidence: 0.9586248397827148
+
+00:13:27.760 --> 00:13:28.520
+Nice, nice.
+
+NOTE Confidence: 0.8509770631790161
+
+00:13:28.520 --> 00:13:31.645
+So you're already a step ahead of many other of
+
+NOTE Confidence: 0.8509770631790161
+
+00:13:31.712 --> 00:13:34.039
+these robo van deployments, I feel.
+
+NOTE Confidence: 0.930939257144928
+
+00:13:34.240 --> 00:13:36.080
+Yes, I will put it that way.
+
+NOTE Confidence: 0.9114611148834229
+
+00:13:36.080 --> 00:13:39.891
+So we have already completed our pilot and I think
+
+NOTE Confidence: 0.9114611148834229
+
+00:13:39.967 --> 00:13:43.854
+the most proudest thing that we can achieve is that
+
+NOTE Confidence: 0.9114611148834229
+
+00:13:43.930 --> 00:13:45.759
+there is zero accidents.
+
+NOTE Confidence: 0.9142504930496216
+
+00:13:45.920 --> 00:13:49.015
+So we managed to not just complete the pilot but
+
+NOTE Confidence: 0.9142504930496216
+
+00:13:49.080 --> 00:13:51.079
+we also do it in a safe manner.
+
+NOTE Confidence: 0.7701026797294617
+
+00:13:51.400 --> 00:13:54.520
+In a safe, Yeah, safety is close to our heart
+
+NOTE Confidence: 0.7701026797294617
+
+00:13:54.589 --> 00:13:56.600
+and utmost importance for us.
+
+NOTE Confidence: 0.9028989672660828
+
+00:13:57.400 --> 00:14:00.091
+Can you take us on that journey, a little bit
+
+NOTE Confidence: 0.9028989672660828
+
+00:14:00.151 --> 00:14:03.201
+of this, of this pilot until the stage where you're
+
+NOTE Confidence: 0.9028989672660828
+
+00:14:03.261 --> 00:14:03.680
+at now?
+
+NOTE Confidence: 0.8886287808418274
+
+00:14:04.120 --> 00:14:06.360
+What have been the hurdles to overcome?
+
+NOTE Confidence: 0.9005621671676636
+
+00:14:06.360 --> 00:14:09.230
+Have there been any, what is the stuff that people
+
+NOTE Confidence: 0.9005621671676636
+
+00:14:09.288 --> 00:14:12.158
+have to look at when starting these kind of things
+
+NOTE Confidence: 0.9005621671676636
+
+00:14:12.216 --> 00:14:14.799
+and and working with this type of technology?
+
+NOTE Confidence: 0.8298482298851013
+
+00:14:15.679 --> 00:14:19.154
+I would say they are not hurdles, but they are
+
+NOTE Confidence: 0.8298482298851013
+
+00:14:19.229 --> 00:14:22.930
+key milestone that as a project team we will have
+
+NOTE Confidence: 0.8298482298851013
+
+00:14:23.006 --> 00:14:27.839
+to accomplish when rolling out these autonomous vehicle project.
+
+NOTE Confidence: 0.8745054006576538
+
+00:14:28.160 --> 00:14:31.556
+So the first one definitely will be to obtain the
+
+NOTE Confidence: 0.8745054006576538
+
+00:14:31.625 --> 00:14:35.854
+support of our local authorities who are governing either the
+
+NOTE Confidence: 0.8745054006576538
+
+00:14:35.923 --> 00:14:39.319
+free trade zone or the public roads in Singapore.
+
+NOTE Confidence: 0.9071661829948425
+
+00:14:39.440 --> 00:14:43.969
+So that's definitely a very crucial point where most of
+
+NOTE Confidence: 0.9071661829948425
+
+00:14:44.051 --> 00:14:48.828
+the focus will be about the accountability process as well
+
+NOTE Confidence: 0.9071661829948425
+
+00:14:48.910 --> 00:14:50.640
+as the safety aspect.
+
+NOTE Confidence: 0.9023153185844421
+
+00:14:51.200 --> 00:14:54.675
+On the other hand, we also focus a lot on
+
+NOTE Confidence: 0.9023153185844421
+
+00:14:54.760 --> 00:14:59.168
+people and training on how we can then integrate the
+
+NOTE Confidence: 0.9023153185844421
+
+00:14:59.252 --> 00:15:03.999
+deployment of technology with our day-to-day operations.
+
+NOTE Confidence: 0.7977556586265564
+
+00:15:04.320 --> 00:15:07.666
+So that there has been a lot of focus on
+
+NOTE Confidence: 0.7977556586265564
+
+00:15:07.749 --> 00:15:11.765
+how to re properly operate in a safe manner such
+
+NOTE Confidence: 0.7977556586265564
+
+00:15:11.848 --> 00:15:16.282
+that the value of the autonomous vehicle can be fully
+
+NOTE Confidence: 0.7977556586265564
+
+00:15:16.366 --> 00:15:22.639
+optimized while maintaining the safety day-to-day processing by our people.
+
+NOTE Confidence: 0.911663293838501
+
+00:15:22.800 --> 00:15:26.775
+And have there been many processes changed due to the
+
+NOTE Confidence: 0.911663293838501
+
+00:15:26.850 --> 00:15:30.000
+to the introduction of the new technology?
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:31.400 --> 00:15:35.109
+I would say that there are not many process changes
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:35.182 --> 00:15:39.110
+in this particular use case, but there are many safety
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:39.183 --> 00:15:43.911
+and security protocols that we have also brainstormed together as
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:43.983 --> 00:15:47.184
+a team to add on to our day-to-day such that
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:47.257 --> 00:15:51.912
+our team can seamlessly work with the autonomous vehicle project
+
+NOTE Confidence: 0.8920794129371643
+
+00:15:51.985 --> 00:15:52.640
+roll out.
+
+NOTE Confidence: 0.8966065645217896
+
+00:15:52.960 --> 00:15:56.303
+And that's an interesting point that we also cover for
+
+NOTE Confidence: 0.8966065645217896
+
+00:15:56.365 --> 00:16:00.204
+example in our newly published logistics trend trader where we
+
+NOTE Confidence: 0.8966065645217896
+
+00:16:00.266 --> 00:16:02.928
+say there is a huge trend which is about AI
+
+NOTE Confidence: 0.8966065645217896
+
+00:16:02.990 --> 00:16:06.519
+and autonomous driving definitely pays into that as well.
+
+NOTE Confidence: 0.8388519883155823
+
+00:16:06.720 --> 00:16:09.882
+But on the other side also about evolving workforce and
+
+NOTE Confidence: 0.8388519883155823
+
+00:16:09.940 --> 00:16:12.987
+where we see that our workplaces will change and that
+
+NOTE Confidence: 0.8388519883155823
+
+00:16:13.045 --> 00:16:15.632
+are we are we have to train workforce on kind
+
+NOTE Confidence: 0.8388519883155823
+
+00:16:15.690 --> 00:16:19.370
+of becoming familiar with that technology and that processes and
+
+NOTE Confidence: 0.8388519883155823
+
+00:16:19.427 --> 00:16:22.360
+just yeah, see jobs changing in the future as well.
+
+NOTE Confidence: 0.9456998109817505
+
+00:16:22.880 --> 00:16:23.160
+So.
+
+NOTE Confidence: 0.9244454503059387
+
+00:16:24.440 --> 00:16:25.240
+What would you say?
+
+NOTE Confidence: 0.8309336304664612
+
+00:16:25.400 --> 00:16:28.197
+When it comes to the value that you got out
+
+NOTE Confidence: 0.8309336304664612
+
+00:16:28.262 --> 00:16:31.320
+of it, so is there an RIA return on investment?
+
+NOTE Confidence: 0.9058088064193726
+
+00:16:31.320 --> 00:16:33.600
+Is there a business case behind this deployment now?
+
+NOTE Confidence: 0.8086431622505188
+
+00:16:34.240 --> 00:16:38.642
+I think definitely there is definitely a business case to
+
+NOTE Confidence: 0.8086431622505188
+
+00:16:38.719 --> 00:16:42.812
+be discussed past, but beyond the ROI itself, I think
+
+NOTE Confidence: 0.8086431622505188
+
+00:16:42.890 --> 00:16:46.519
+that is also the emphasis is on sustainability.
+
+NOTE Confidence: 0.8978709578514099
+
+00:16:46.840 --> 00:16:49.850
+So the fleets that we are using for the autonomous
+
+NOTE Confidence: 0.8978709578514099
+
+00:16:49.910 --> 00:16:52.560
+vehicle, they are mostly electrical charged.
+
+NOTE Confidence: 0.195196270942688
+
+00:16:52.760 --> 00:16:52.960
+Yeah.
+
+NOTE Confidence: 0.9048475027084351
+
+00:16:52.960 --> 00:16:57.400
+So as opposed to the more traditional transportation fleet, I
+
+NOTE Confidence: 0.9048475027084351
+
+00:16:57.473 --> 00:17:00.240
+think that gives us an additional Ave.
+
+NOTE Confidence: 0.8924245834350586
+
+00:17:00.440 --> 00:17:03.480
+to contribute to the overall sustainability agendas.
+
+NOTE Confidence: 0.8613889813423157
+
+00:17:03.640 --> 00:17:06.723
+So next to the let's say sheer numbers, you mentioned
+
+NOTE Confidence: 0.8613889813423157
+
+00:17:06.781 --> 00:17:10.039
+the sustainability aspect as a value coming out of that.
+
+NOTE Confidence: 0.4075184166431427
+
+00:17:10.280 --> 00:17:10.440
+Yeah.
+
+NOTE Confidence: 0.8690463900566101
+
+00:17:10.720 --> 00:17:13.558
+Coming also back to the business case and the just
+
+NOTE Confidence: 0.8690463900566101
+
+00:17:13.615 --> 00:17:15.999
+the business numbers, how does it operate?
+
+NOTE Confidence: 0.743898332118988
+
+00:17:16.560 --> 00:17:20.514
+So basically what we have studied is around 1 round
+
+NOTE Confidence: 0.743898332118988
+
+00:17:20.591 --> 00:17:22.840
+trip or is around 30 minutes.
+
+NOTE Confidence: 0.9720546007156372
+
+00:17:22.840 --> 00:17:26.173
+So that's of course based on the structure that we
+
+NOTE Confidence: 0.9720546007156372
+
+00:17:26.239 --> 00:17:27.839
+have done for the pilot.
+
+NOTE Confidence: 0.8665669560432434
+
+00:17:28.240 --> 00:17:33.099
+So based on the understanding of autonomous vehicle, if it's
+
+NOTE Confidence: 0.8665669560432434
+
+00:17:33.180 --> 00:17:37.392
+able to run by a 24/7 timeline, definitely much more
+
+NOTE Confidence: 0.8665669560432434
+
+00:17:37.473 --> 00:17:41.279
+trips are able to be completed in within a day.
+
+NOTE Confidence: 0.8177473545074463
+
+00:17:41.320 --> 00:17:44.719
+So I can imagine and you might also overcome driver
+
+NOTE Confidence: 0.8177473545074463
+
+00:17:44.786 --> 00:17:48.919
+shortage and availability of personal while by using this type
+
+NOTE Confidence: 0.8177473545074463
+
+00:17:48.986 --> 00:17:49.919
+of technology.
+
+NOTE Confidence: 0.8549692630767822
+
+00:17:50.560 --> 00:17:53.405
+Would there be any kind of advice if you have
+
+NOTE Confidence: 0.8549692630767822
+
+00:17:53.468 --> 00:17:56.439
+now to replicate this kind of set up elsewhere?
+
+NOTE Confidence: 0.924494743347168
+
+00:17:56.440 --> 00:17:59.718
+Would there be any advice from you to the deployment
+
+NOTE Confidence: 0.924494743347168
+
+00:17:59.781 --> 00:18:03.565
+to the operations managers that they should follow to become
+
+NOTE Confidence: 0.924494743347168
+
+00:18:03.628 --> 00:18:05.520
+equally successful as you are?
+
+NOTE Confidence: 0.8662850260734558
+
+00:18:06.240 --> 00:18:11.364
+I think beyond the autonomous vehicle project itself, I would
+
+NOTE Confidence: 0.8662850260734558
+
+00:18:11.448 --> 00:18:16.993
+say for all our technology or innovation projects, fundamentally I
+
+NOTE Confidence: 0.8662850260734558
+
+00:18:17.077 --> 00:18:21.950
+do hope that the considerations are fit for purpose mainly
+
+NOTE Confidence: 0.8662850260734558
+
+00:18:22.034 --> 00:18:26.487
+to identify what are the true pinpoints and to deploy
+
+NOTE Confidence: 0.8662850260734558
+
+00:18:26.571 --> 00:18:30.520
+a suitable use case to address those pinpoints.
+
+NOTE Confidence: 0.8840963840484619
+
+00:18:30.680 --> 00:18:35.054
+I think those will be a good balance between staying
+
+NOTE Confidence: 0.8840963840484619
+
+00:18:35.138 --> 00:18:39.344
+ahead of innovations that we have today as well as
+
+NOTE Confidence: 0.8840963840484619
+
+00:18:39.428 --> 00:18:42.119
+to maximize the use case itself.
+
+NOTE Confidence: 0.7315499186515808
+
+00:18:42.120 --> 00:18:45.000
+So you mentioned fit for purpose, it's an absolute requirement.
+
+NOTE Confidence: 0.734125018119812
+
+00:18:45.240 --> 00:18:49.040
+What about integration into existing processes, systems and so on?
+
+NOTE Confidence: 0.9045611023902893
+
+00:18:49.040 --> 00:18:50.400
+Would that also be important?
+
+NOTE Confidence: 0.828137993812561
+
+00:18:50.840 --> 00:18:51.840
+Yes, definitely.
+
+NOTE Confidence: 0.8475838303565979
+
+00:18:51.840 --> 00:18:53.800
+I think you have brought up a great point.
+
+NOTE Confidence: 0.8937541246414185
+
+00:18:54.000 --> 00:18:57.596
+So like what I've also mentioned, I think the whole
+
+NOTE Confidence: 0.8937541246414185
+
+00:18:57.667 --> 00:19:02.039
+teamwork and partnership within the innovation team as well as
+
+NOTE Confidence: 0.8937541246414185
+
+00:19:02.110 --> 00:19:07.046
+the operations team, the communication on how processors might change,
+
+NOTE Confidence: 0.8937541246414185
+
+00:19:07.117 --> 00:19:10.996
+processors might be altered, the things to take note or
+
+NOTE Confidence: 0.8937541246414185
+
+00:19:11.066 --> 00:19:15.086
+even the training on how to handle the autonomous vehicle
+
+NOTE Confidence: 0.8937541246414185
+
+00:19:15.156 --> 00:19:16.920
+during exceptional cases.
+
+NOTE Confidence: 0.7799693942070007
+
+00:19:17.200 --> 00:19:20.871
+I think those are very critical, not just assurance to
+
+NOTE Confidence: 0.7799693942070007
+
+00:19:20.939 --> 00:19:24.543
+the operators as well as assurance to our customer on
+
+NOTE Confidence: 0.7799693942070007
+
+00:19:24.611 --> 00:19:28.419
+a seamless deployment and also to make sure that there's
+
+NOTE Confidence: 0.7799693942070007
+
+00:19:28.487 --> 00:19:31.479
+a smooth day-to-day running post deployment.
+
+NOTE Confidence: 0.8227218985557556
+
+00:19:31.880 --> 00:19:34.129
+Thank you very much for joining me here, sharing these
+
+NOTE Confidence: 0.8227218985557556
+
+00:19:34.170 --> 00:19:35.919
+insights about the rubber band deployment.
+
+NOTE Confidence: 0.8304601907730103
+
+00:19:35.920 --> 00:19:38.958
+And yeah, looking forward to see more of these soon
+
+NOTE Confidence: 0.8304601907730103
+
+00:19:39.018 --> 00:19:42.474
+and coming back to Singapore and seeing you progressing on
+
+NOTE Confidence: 0.8304601907730103
+
+00:19:42.534 --> 00:19:44.559
+that topic together with the team.
+
+NOTE Confidence: 0.8489887118339539
+
+00:19:44.640 --> 00:19:48.394
+My compliments to everything that you guys achieved already here
+
+NOTE Confidence: 0.8489887118339539
+
+00:19:48.453 --> 00:19:49.039
+with this.
+
+NOTE Confidence: 0.8978711366653442
+
+00:19:49.440 --> 00:19:52.518
+I'm now inviting Fiona from Singtel here and to me
+
+NOTE Confidence: 0.8978711366653442
+
+00:19:52.579 --> 00:19:55.104
+on the hot seat of this podcast to talk a
+
+NOTE Confidence: 0.8978711366653442
+
+00:19:55.165 --> 00:19:58.675
+little bit about the infrastructure that is needed to run
+
+NOTE Confidence: 0.8978711366653442
+
+00:19:58.736 --> 00:20:02.800
+these autonomous rubber vans and vehicles and to enable autonomous
+
+NOTE Confidence: 0.8978711366653442
+
+00:20:02.861 --> 00:20:06.248
+transportation and to look a little bit into the future
+
+NOTE Confidence: 0.8978711366653442
+
+00:20:06.309 --> 00:20:08.279
+of what to expect in that topic.
+
+NOTE Confidence: 0.5428886413574219
+
+00:20:12.840 --> 00:20:12.920
+Hi.
+
+NOTE Confidence: 0.6752746105194092
+
+00:20:13.520 --> 00:20:13.680
+Hello.
+
+NOTE Confidence: 0.6708183288574219
+
+00:20:13.840 --> 00:20:14.680
+Fiona, hey.
+
+NOTE Confidence: 0.6681956052780151
+
+00:20:14.680 --> 00:20:14.960
+Hi.
+
+NOTE Confidence: 0.9401805400848389
+
+00:20:15.200 --> 00:20:15.960
+Thanks for having me.
+
+NOTE Confidence: 0.9147369861602783
+
+00:20:16.520 --> 00:20:17.440
+Thanks for coming in.
+
+NOTE Confidence: 0.8844740390777588
+
+00:20:18.280 --> 00:20:22.463
+SO with me now is Fiona from Singtel and before
+
+NOTE Confidence: 0.8844740390777588
+
+00:20:22.552 --> 00:20:24.599
+she introduced herself.
+
+NOTE Confidence: 0.808811366558075
+
+00:20:24.920 --> 00:20:25.280
+Yeah.
+
+NOTE Confidence: 0.8656601905822754
+
+00:20:25.280 --> 00:20:28.624
+I want to briefly touch on what we're going to
+
+NOTE Confidence: 0.8656601905822754
+
+00:20:28.697 --> 00:20:32.623
+talk about because we already covered a little bit the
+
+NOTE Confidence: 0.8656601905822754
+
+00:20:32.695 --> 00:20:36.839
+why we talk about autonomous vehicles and transportation.
+
+NOTE Confidence: 0.8329541683197021
+
+00:20:37.880 --> 00:20:39.320
+There needs to be the vehicle.
+
+NOTE Confidence: 0.9070239067077637
+
+00:20:39.320 --> 00:20:41.689
+We know that we can take this a little bit
+
+NOTE Confidence: 0.9070239067077637
+
+00:20:41.745 --> 00:20:44.678
+as a given already than about the business case that
+
+NOTE Confidence: 0.9070239067077637
+
+00:20:44.735 --> 00:20:45.920
+needs to be in place.
+
+NOTE Confidence: 0.9287322759628296
+
+00:20:45.920 --> 00:20:48.405
+So not only use case, but also the business case
+
+NOTE Confidence: 0.9287322759628296
+
+00:20:48.457 --> 00:20:51.305
+and how to integrate this into processes and bring this
+
+NOTE Confidence: 0.9287322759628296
+
+00:20:51.357 --> 00:20:52.600
+to life with our people.
+
+NOTE Confidence: 0.9123037457466125
+
+00:20:53.280 --> 00:20:55.657
+But now I want to come to the point, what
+
+NOTE Confidence: 0.9123037457466125
+
+00:20:55.715 --> 00:20:56.759
+else is necessary?
+
+NOTE Confidence: 0.9018807411193848
+
+00:20:56.760 --> 00:20:58.760
+So what are the players in the ecosystem?
+
+NOTE Confidence: 0.857917845249176
+
+00:20:58.760 --> 00:21:02.221
+What are the technologies required to bring autonomous driving into
+
+NOTE Confidence: 0.857917845249176
+
+00:21:02.273 --> 00:21:03.720
+life at scale in the future?
+
+NOTE Confidence: 0.9705365896224976
+
+00:21:03.720 --> 00:21:05.920
+And that's why we invited Fiona here.
+
+NOTE Confidence: 0.9622178077697754
+
+00:21:05.920 --> 00:21:07.994
+And maybe you can give it a quick start and
+
+NOTE Confidence: 0.9622178077697754
+
+00:21:08.043 --> 00:21:08.959
+introduce yourself.
+
+NOTE Confidence: 0.6384000778198242
+
+00:21:09.000 --> 00:21:12.912
+I'm Fiona and I do product management Intel specifically for
+
+NOTE Confidence: 0.6384000778198242
+
+00:21:12.977 --> 00:21:13.760
+enterprises.
+
+NOTE Confidence: 0.6103926301002502
+
+00:21:14.000 --> 00:21:14.120
+Yeah.
+
+NOTE Confidence: 0.7495954036712646
+
+00:21:14.119 --> 00:21:17.400
+So I provide enterprise solutions in the form of in
+
+NOTE Confidence: 0.7495954036712646
+
+00:21:17.465 --> 00:21:20.359
+the SCD S things as well as in enterprise 5G.
+
+NOTE Confidence: 0.9185014963150024
+
+00:21:21.200 --> 00:21:25.920
+And also with that, solutions for the autonomous driving industry.
+
+NOTE Confidence: 0.9725120663642883
+
+00:21:26.160 --> 00:21:26.680
+Of course.
+
+NOTE Confidence: 0.888429582118988
+
+00:21:26.760 --> 00:21:29.644
+OK, are you dealing with this since a long time
+
+NOTE Confidence: 0.888429582118988
+
+00:21:29.705 --> 00:21:32.160
+or is it also for your rather new topic?
+
+NOTE Confidence: 0.797927737236023
+
+00:21:33.600 --> 00:21:36.664
+Mobile connectivity in Xintao is quite a key business for
+
+NOTE Confidence: 0.797927737236023
+
+00:21:36.718 --> 00:21:36.880
+us.
+
+NOTE Confidence: 0.91349858045578
+
+00:21:37.440 --> 00:21:41.038
+We have been running mobile networks for many, many, many
+
+NOTE Confidence: 0.91349858045578
+
+00:21:41.101 --> 00:21:41.479
+years.
+
+NOTE Confidence: 0.900771975517273
+
+00:21:42.480 --> 00:21:44.988
+And the Flash 5G is actually something that is really
+
+NOTE Confidence: 0.900771975517273
+
+00:21:45.035 --> 00:21:47.449
+new because that's where we find that there's a lot
+
+NOTE Confidence: 0.900771975517273
+
+00:21:47.496 --> 00:21:50.999
+of differentiated capabilities that we can offer specifically for industry
+
+NOTE Confidence: 0.900771975517273
+
+00:21:51.046 --> 00:21:51.520
+solutions.
+
+NOTE Confidence: 0.790355920791626
+
+00:21:51.800 --> 00:21:54.577
+But now we're looking at how do we actually enable
+
+NOTE Confidence: 0.790355920791626
+
+00:21:54.633 --> 00:21:55.800
+things in this space.
+
+NOTE Confidence: 0.7934463024139404
+
+00:21:56.000 --> 00:21:58.485
+It's no longer A1 to 1A, one person to 1
+
+NOTE Confidence: 0.7934463024139404
+
+00:21:58.547 --> 00:21:59.479
+device anymore.
+
+NOTE Confidence: 0.7219961881637573
+
+00:21:59.680 --> 00:22:01.873
+It's about one person to a feed of device going
+
+NOTE Confidence: 0.7219961881637573
+
+00:22:01.919 --> 00:22:04.019
+out outside there and the way they look at it
+
+NOTE Confidence: 0.7219961881637573
+
+00:22:04.066 --> 00:22:04.999
+is really different.
+
+NOTE Confidence: 0.7797553539276123
+
+00:22:05.240 --> 00:22:07.853
+Yeah, So many great keywords from me that are close
+
+NOTE Confidence: 0.7797553539276123
+
+00:22:07.904 --> 00:22:10.876
+to my heart, Internet of Things, one to many, connectivity
+
+NOTE Confidence: 0.7797553539276123
+
+00:22:10.927 --> 00:22:11.439
+and so on.
+
+NOTE Confidence: 0.7778909802436829
+
+00:22:11.440 --> 00:22:13.000
+OK, we're going to cover a lot of these.
+
+NOTE Confidence: 0.9795837998390198
+
+00:22:13.000 --> 00:22:13.360
+I guess.
+
+NOTE Confidence: 0.9791892766952515
+
+00:22:13.680 --> 00:22:14.320
+What do you think?
+
+NOTE Confidence: 0.9502356052398682
+
+00:22:14.320 --> 00:22:15.880
+What are the ecosystem?
+
+NOTE Confidence: 0.89742511510849
+
+00:22:16.640 --> 00:22:20.179
+What are the players in the ecosystem for autonomous driving
+
+NOTE Confidence: 0.89742511510849
+
+00:22:20.238 --> 00:22:21.359
+and transportation?
+
+NOTE Confidence: 0.8684152364730835
+
+00:22:22.560 --> 00:22:26.270
+I think autonomous driving actually consists of many components and
+
+NOTE Confidence: 0.8684152364730835
+
+00:22:26.326 --> 00:22:29.316
+there are really many partners as well as solutions in
+
+NOTE Confidence: 0.8684152364730835
+
+00:22:29.372 --> 00:22:30.479
+this ecosystem here.
+
+NOTE Confidence: 0.8479081392288208
+
+00:22:31.000 --> 00:22:33.824
+Many people in the past, I thought it's just a
+
+NOTE Confidence: 0.8479081392288208
+
+00:22:33.885 --> 00:22:36.280
+vehicle itself, but obviously it's not.
+
+NOTE Confidence: 0.8888629674911499
+
+00:22:36.720 --> 00:22:41.200
+What comes as part of the vehicles are sensors, dashboards.
+
+NOTE Confidence: 0.7955940961837769
+
+00:22:41.520 --> 00:22:43.000
+It needs to go into operations.
+
+NOTE Confidence: 0.8549500703811646
+
+00:22:43.000 --> 00:22:48.233
+So you have monitoring analytics, you have things like how
+
+NOTE Confidence: 0.8549500703811646
+
+00:22:48.323 --> 00:22:50.760
+do you do fleet management?
+
+NOTE Confidence: 0.9011263251304626
+
+00:22:51.000 --> 00:22:54.205
+They also have to deal with the likes of regulatory
+
+NOTE Confidence: 0.9011263251304626
+
+00:22:54.268 --> 00:22:54.960
+government.
+
+NOTE Confidence: 0.7783724069595337
+
+00:22:55.040 --> 00:22:57.593
+Yes, yes, we will make sure that the vehicles are
+
+NOTE Confidence: 0.7783724069595337
+
+00:22:57.646 --> 00:23:00.981
+operating in the safe manner and service provider like ourselves
+
+NOTE Confidence: 0.7783724069595337
+
+00:23:01.033 --> 00:23:04.004
+are the ones provide the connectivity that goes into this
+
+NOTE Confidence: 0.7783724069595337
+
+00:23:04.056 --> 00:23:06.871
+vehicle that feed all of these data and analytics into
+
+NOTE Confidence: 0.7783724069595337
+
+00:23:06.923 --> 00:23:10.050
+the dashboards and the management systems that are needed to
+
+NOTE Confidence: 0.7783724069595337
+
+00:23:10.103 --> 00:23:12.239
+ensure that these fleet of vehicles move.
+
+NOTE Confidence: 0.7356549501419067
+
+00:23:12.560 --> 00:23:13.280
+Exactly, Yeah.
+
+NOTE Confidence: 0.9101792573928833
+
+00:23:13.280 --> 00:23:14.440
+Autonomously and safely.
+
+NOTE Confidence: 0.7967945337295532
+
+00:23:14.560 --> 00:23:18.258
+How much of data actually do you think is kind
+
+NOTE Confidence: 0.7967945337295532
+
+00:23:18.339 --> 00:23:22.439
+of yeah, transported, so to say, via your networks?
+
+NOTE Confidence: 0.7529075145721436
+
+00:23:22.520 --> 00:23:24.160
+Across different vehicles, we do know.
+
+NOTE Confidence: 0.7926628589630127
+
+00:23:24.400 --> 00:23:27.257
+We do also know that different vehicles do require very
+
+NOTE Confidence: 0.7926628589630127
+
+00:23:27.309 --> 00:23:28.400
+different throughput.
+
+NOTE Confidence: 0.8487291932106018
+
+00:23:28.720 --> 00:23:32.941
+Yeah, some vehicles have multiple cameras depending on how many
+
+NOTE Confidence: 0.8487291932106018
+
+00:23:33.008 --> 00:23:34.080
+do they install.
+
+NOTE Confidence: 0.8733207583427429
+
+00:23:34.320 --> 00:23:37.897
+Some actually requires very high definition video feeds to be
+
+NOTE Confidence: 0.8733207583427429
+
+00:23:37.955 --> 00:23:40.360
+sent back to their monitoring dashboards.
+
+NOTE Confidence: 0.8070995807647705
+
+00:23:40.520 --> 00:23:42.720
+So I would say it really varies, right.
+
+NOTE Confidence: 0.7122734785079956
+
+00:23:43.240 --> 00:23:46.060
+We have seen cases where it's 10 megapix per second
+
+NOTE Confidence: 0.7122734785079956
+
+00:23:46.116 --> 00:23:47.719
+every one time and sometimes.
+
+NOTE Confidence: 0.8144491910934448
+
+00:23:47.720 --> 00:23:50.646
+It's really low and our networks ready to cope with
+
+NOTE Confidence: 0.8144491910934448
+
+00:23:50.704 --> 00:23:51.680
+that requirement.
+
+NOTE Confidence: 0.8690199255943298
+
+00:23:52.200 --> 00:23:55.358
+That's where Enterprise 5G comes in, where we offer network
+
+NOTE Confidence: 0.8690199255943298
+
+00:23:55.412 --> 00:23:58.624
+slicing and we offer solutions that actually help to provide
+
+NOTE Confidence: 0.8690199255943298
+
+00:23:58.677 --> 00:24:01.889
+consistent throughput as well as latency in order to support
+
+NOTE Confidence: 0.8690199255943298
+
+00:24:01.943 --> 00:24:02.800
+these functions.
+
+NOTE Confidence: 0.9076411724090576
+
+00:24:03.400 --> 00:24:06.720
+But enterprise networks, I can imagine are crucial to have.
+
+NOTE Confidence: 0.8293139338493347
+
+00:24:06.720 --> 00:24:10.407
+If we have operations within our own yards, point to
+
+NOTE Confidence: 0.8293139338493347
+
+00:24:10.478 --> 00:24:12.959
+point, hub to hub operations maybe.
+
+NOTE Confidence: 0.9194115996360779
+
+00:24:12.960 --> 00:24:16.192
+But what if we also cover a kind of in
+
+NOTE Confidence: 0.9194115996360779
+
+00:24:16.277 --> 00:24:19.680
+between a track that is on public roads?
+
+NOTE Confidence: 0.8274936079978943
+
+00:24:20.040 --> 00:24:22.492
+If you have your vehicles moving on the road, you
+
+NOTE Confidence: 0.8274936079978943
+
+00:24:22.542 --> 00:24:25.145
+need to see the conditions, what are the video feeds
+
+NOTE Confidence: 0.8274936079978943
+
+00:24:25.195 --> 00:24:27.947
+that the vehicle is actually recording so that you know
+
+NOTE Confidence: 0.8274936079978943
+
+00:24:27.997 --> 00:24:30.000
+where the vehicle is at, how's it doing?
+
+NOTE Confidence: 0.9108010530471802
+
+00:24:30.000 --> 00:24:32.880
+Is it operating safely, reliably or even efficiently?
+
+NOTE Confidence: 0.9707731604576111
+
+00:24:32.880 --> 00:24:33.160
+Right.
+
+NOTE Confidence: 0.8058031797409058
+
+00:24:33.400 --> 00:24:38.032
+That's where the connectivity becomes important for the vehicle to
+
+NOTE Confidence: 0.8058031797409058
+
+00:24:38.102 --> 00:24:42.524
+send this information back into a centralised dashboard for for
+
+NOTE Confidence: 0.8058031797409058
+
+00:24:42.594 --> 00:24:46.104
+team or people who people to operate it that often
+
+NOTE Confidence: 0.8058031797409058
+
+00:24:46.174 --> 00:24:48.280
+map multiple ways of doing it.
+
+NOTE Confidence: 0.8844335675239563
+
+00:24:48.800 --> 00:24:51.401
+It can be through a public network, which is Internet
+
+NOTE Confidence: 0.8844335675239563
+
+00:24:51.450 --> 00:24:52.039
+for example.
+
+NOTE Confidence: 0.7828346490859985
+
+00:24:52.200 --> 00:24:53.680
+It could also be through a private network.
+
+NOTE Confidence: 0.9334830045700073
+
+00:24:54.520 --> 00:24:57.520
+And would you then also consult, for example, the OEM?
+
+NOTE Confidence: 0.961190938949585
+
+00:24:57.520 --> 00:24:59.926
+So how do you actually set this up so that
+
+NOTE Confidence: 0.961190938949585
+
+00:24:59.983 --> 00:25:01.759
+it's done in a reliable manner?
+
+NOTE Confidence: 0.7711095809936523
+
+00:25:01.760 --> 00:25:04.856
+Because I assume that this is part of the critical
+
+NOTE Confidence: 0.7711095809936523
+
+00:25:04.918 --> 00:25:08.881
+infrastructure that also gets checked by regulators whether a, a
+
+NOTE Confidence: 0.7711095809936523
+
+00:25:08.943 --> 00:25:12.472
+use case can actually become a deployment, uh, where it's
+
+NOTE Confidence: 0.7711095809936523
+
+00:25:12.534 --> 00:25:16.188
+also checked whether connectivity is a way available at any
+
+NOTE Confidence: 0.7711095809936523
+
+00:25:16.250 --> 00:25:16.560
+time.
+
+NOTE Confidence: 0.6792988181114197
+
+00:25:17.400 --> 00:25:18.680
+Yeah, alongside the road.
+
+NOTE Confidence: 0.6387397050857544
+
+00:25:18.680 --> 00:25:18.920
+Yeah.
+
+NOTE Confidence: 0.8823030591011047
+
+00:25:18.920 --> 00:25:22.369
+It's interesting because in the in, I remember myself a
+
+NOTE Confidence: 0.8823030591011047
+
+00:25:22.432 --> 00:25:25.317
+few about maybe a year back when I was looking
+
+NOTE Confidence: 0.8823030591011047
+
+00:25:25.379 --> 00:25:28.829
+at specifications into what are the minimum bit rate or
+
+NOTE Confidence: 0.8823030591011047
+
+00:25:28.891 --> 00:25:32.780
+rather what is the latency required for autonomous vehicles to
+
+NOTE Confidence: 0.8823030591011047
+
+00:25:32.842 --> 00:25:34.160
+operate in Singapore.
+
+NOTE Confidence: 0.8757946491241455
+
+00:25:34.400 --> 00:25:36.840
+I realized I couldn't find this information anywhere.
+
+NOTE Confidence: 0.7944050431251526
+
+00:25:37.359 --> 00:25:40.041
+And when I was looking and talking to vendors, they
+
+NOTE Confidence: 0.7944050431251526
+
+00:25:40.094 --> 00:25:42.881
+aren't also able to give me a absolute number because
+
+NOTE Confidence: 0.7944050431251526
+
+00:25:42.934 --> 00:25:44.879
+it varies across different countries.
+
+NOTE Confidence: 0.7574244737625122
+
+00:25:45.000 --> 00:25:46.800
+Yeah, and different conditions.
+
+NOTE Confidence: 0.8513320684432983
+
+00:25:46.800 --> 00:25:49.774
+And that's where it then becomes important because that's where
+
+NOTE Confidence: 0.8513320684432983
+
+00:25:49.822 --> 00:25:52.560
+regulators come in and say before you have your autonomous
+
+NOTE Confidence: 0.8513320684432983
+
+00:25:52.608 --> 00:25:55.393
+vehicle operate the road, please make sure you actually run
+
+NOTE Confidence: 0.8513320684432983
+
+00:25:55.441 --> 00:25:56.480
+through a proper test.
+
+NOTE Confidence: 0.8099636435508728
+
+00:25:56.680 --> 00:26:01.000
+And then you get a proper cert, proper certification process.
+
+NOTE Confidence: 0.7016587257385254
+
+00:26:01.400 --> 00:26:03.480
+And only then they are allowed to move the road.
+
+NOTE Confidence: 0.8637920618057251
+
+00:26:03.480 --> 00:26:06.233
+And that's when we start to monitor what does it
+
+NOTE Confidence: 0.8637920618057251
+
+00:26:06.290 --> 00:26:09.559
+take for these vehicles to operate in the optimal manner.
+
+NOTE Confidence: 0.8660359978675842
+
+00:26:10.160 --> 00:26:13.103
+Great insights into the status of that kind of technology
+
+NOTE Confidence: 0.8660359978675842
+
+00:26:13.154 --> 00:26:15.581
+ecosystem and that a year ago we were not there
+
+NOTE Confidence: 0.8660359978675842
+
+00:26:15.633 --> 00:26:15.840
+yet.
+
+NOTE Confidence: 0.8684648275375366
+
+00:26:16.160 --> 00:26:18.884
+Do you see this being ready now and available that
+
+NOTE Confidence: 0.8684648275375366
+
+00:26:18.938 --> 00:26:21.662
+you say, I don't know whether only in Singapore or
+
+NOTE Confidence: 0.8684648275375366
+
+00:26:21.717 --> 00:26:24.713
+also in other countries in in Asia that these standards
+
+NOTE Confidence: 0.8684648275375366
+
+00:26:24.768 --> 00:26:25.639
+are set already?
+
+NOTE Confidence: 0.6700721383094788
+
+00:26:26.040 --> 00:26:29.263
+Mobile networks actually depending on performance, very much depend on
+
+NOTE Confidence: 0.6700721383094788
+
+00:26:29.309 --> 00:26:30.000
+how busy it is.
+
+NOTE Confidence: 0.8640804886817932
+
+00:26:30.280 --> 00:26:33.587
+But it's also important for service provider like us to
+
+NOTE Confidence: 0.8640804886817932
+
+00:26:33.647 --> 00:26:37.134
+always continually optimise how it will be able to support
+
+NOTE Confidence: 0.8640804886817932
+
+00:26:37.194 --> 00:26:39.600
+such deployments out there in Singapore.
+
+NOTE Confidence: 0.8038405179977417
+
+00:26:39.600 --> 00:26:43.392
+We are progressively increasing the fleet of autonomous vehicles out
+
+NOTE Confidence: 0.8038405179977417
+
+00:26:43.448 --> 00:26:46.237
+there on the roads over time and that's where this
+
+NOTE Confidence: 0.8038405179977417
+
+00:26:46.293 --> 00:26:49.640
+continuous optimization needs to come from service provider.
+
+NOTE Confidence: 0.31350797414779663
+
+00:26:49.640 --> 00:26:50.080
+Like us?
+
+NOTE Confidence: 0.8961845636367798
+
+00:26:50.080 --> 00:26:53.960
+Is there any particular use case that you would say
+
+NOTE Confidence: 0.8961845636367798
+
+00:26:54.036 --> 00:26:57.080
+will come into life earlier than others?
+
+NOTE Confidence: 0.7973291277885437
+
+00:26:57.200 --> 00:27:00.087
+We actually also support a lot of industrial use cases,
+
+NOTE Confidence: 0.7973291277885437
+
+00:27:00.140 --> 00:27:02.817
+especially in the logistics as well as the pots and
+
+NOTE Confidence: 0.7973291277885437
+
+00:27:02.870 --> 00:27:03.920
+the aviation sector.
+
+NOTE Confidence: 0.7186597585678101
+
+00:27:04.359 --> 00:27:08.048
+So these are actually using our enterprise 5G solutions in
+
+NOTE Confidence: 0.7186597585678101
+
+00:27:08.112 --> 00:27:11.101
+their AG VS and in fact they're also looking at
+
+NOTE Confidence: 0.7186597585678101
+
+00:27:11.164 --> 00:27:13.199
+AM Rs use cases in time to come.
+
+NOTE Confidence: 0.8430374264717102
+
+00:27:13.320 --> 00:27:17.214
+Yeah, you're mentioning quite good also environments for us as
+
+NOTE Confidence: 0.8430374264717102
+
+00:27:17.277 --> 00:27:20.605
+DHL as a logistics provider to make use of autonomous
+
+NOTE Confidence: 0.8430374264717102
+
+00:27:20.668 --> 00:27:24.123
+vehicles, tarmac of an airport for example, if we think
+
+NOTE Confidence: 0.8430374264717102
+
+00:27:24.186 --> 00:27:28.080
+about chanting in our facilities for example of containers and
+
+NOTE Confidence: 0.8430374264717102
+
+00:27:28.143 --> 00:27:28.520
+so on.
+
+NOTE Confidence: 0.8708773255348206
+
+00:27:28.720 --> 00:27:31.000
+This is within our own fences, so to say.
+
+NOTE Confidence: 0.8643800020217896
+
+00:27:31.359 --> 00:27:34.257
+Is there any other player in the ecosystem that you
+
+NOTE Confidence: 0.8643800020217896
+
+00:27:34.314 --> 00:27:35.279
+that is relevant?
+
+NOTE Confidence: 0.8906621336936951
+
+00:27:35.320 --> 00:27:38.919
+I think probably the other component that we also start
+
+NOTE Confidence: 0.8906621336936951
+
+00:27:38.985 --> 00:27:43.436
+looking at, we are actually putting, putting such capabilities ahead
+
+NOTE Confidence: 0.8906621336936951
+
+00:27:43.501 --> 00:27:47.036
+of where the demands are really coming in, actually in
+
+NOTE Confidence: 0.8906621336936951
+
+00:27:47.101 --> 00:27:51.159
+the areas of security, yeah, as well as service orchestration.
+
+NOTE Confidence: 0.9270068407058716
+
+00:27:51.520 --> 00:27:52.440
+Service Orchestration.
+
+NOTE Confidence: 0.21996764838695526
+
+00:27:52.440 --> 00:27:52.560
+Yeah.
+
+NOTE Confidence: 0.7318549156188965
+
+00:27:52.560 --> 00:27:56.820
+So in terms of security, we think that autonomous vehicles
+
+NOTE Confidence: 0.7318549156188965
+
+00:27:56.893 --> 00:28:01.154
+should be banished and secured similar like any IoT device
+
+NOTE Confidence: 0.7318549156188965
+
+00:28:01.227 --> 00:28:04.679
+or any devices that's connected to the network.
+
+NOTE Confidence: 0.7837847471237183
+
+00:28:04.680 --> 00:28:05.800
+Yeah, right.
+
+NOTE Confidence: 0.8399184346199036
+
+00:28:06.800 --> 00:28:10.453
+That's where we have solutions relating to cyber security to
+
+NOTE Confidence: 0.8399184346199036
+
+00:28:10.513 --> 00:28:14.227
+protect these devices, making sure that they are as protected
+
+NOTE Confidence: 0.8399184346199036
+
+00:28:14.288 --> 00:28:18.550
+as any devices that's connecting to enterprise environments, trying to
+
+NOTE Confidence: 0.8399184346199036
+
+00:28:18.611 --> 00:28:20.560
+access the enterprise workloads.
+
+NOTE Confidence: 0.9125024080276489
+
+00:28:21.359 --> 00:28:23.315
+And the other part that I mentioned is about service
+
+NOTE Confidence: 0.9125024080276489
+
+00:28:23.353 --> 00:28:23.880
+orchestration.
+
+NOTE Confidence: 0.8742111325263977
+
+00:28:24.080 --> 00:28:27.321
+For example, you could have vehicles running around, but imagine
+
+NOTE Confidence: 0.8742111325263977
+
+00:28:27.372 --> 00:28:30.209
+if you have fits of vehicles running around connected to
+
+NOTE Confidence: 0.8742111325263977
+
+00:28:30.259 --> 00:28:33.450
+the connected to your operating environment, you need to proper
+
+NOTE Confidence: 0.8742111325263977
+
+00:28:33.501 --> 00:28:34.160
+control that.
+
+NOTE Confidence: 0.9141600131988525
+
+00:28:34.440 --> 00:28:36.330
+But in order to do that, you need to have
+
+NOTE Confidence: 0.9141600131988525
+
+00:28:36.376 --> 00:28:37.159
+analytics, right.
+
+NOTE Confidence: 0.8248083591461182
+
+00:28:37.160 --> 00:28:39.098
+And this in an analytics might not just come from
+
+NOTE Confidence: 0.8248083591461182
+
+00:28:39.138 --> 00:28:41.670
+the vehicle itself, might not just come from the infrastructure,
+
+NOTE Confidence: 0.8248083591461182
+
+00:28:41.709 --> 00:28:43.608
+the setup itself, some of it could come from the
+
+NOTE Confidence: 0.8248083591461182
+
+00:28:43.648 --> 00:28:44.400
+mobile environment.
+
+NOTE Confidence: 0.8314687013626099
+
+00:28:44.680 --> 00:28:48.249
+Take for example in Singtel, we also have capabilities that
+
+NOTE Confidence: 0.8314687013626099
+
+00:28:48.309 --> 00:28:51.758
+help us to provide precise location of where vehicles are
+
+NOTE Confidence: 0.8314687013626099
+
+00:28:51.818 --> 00:28:52.000
+at.
+
+NOTE Confidence: 0.7696280479431152
+
+00:28:52.760 --> 00:28:55.284
+In fact, there are also APIs that provides data coming
+
+NOTE Confidence: 0.7696280479431152
+
+00:28:55.331 --> 00:28:56.639
+from the mobile environment.
+
+NOTE Confidence: 0.8267725706100464
+
+00:28:56.920 --> 00:28:59.828
+Looking into the future, do you feel like how do
+
+NOTE Confidence: 0.8267725706100464
+
+00:28:59.889 --> 00:29:03.040
+you see sync Tel being prepared for scaling already?
+
+NOTE Confidence: 0.8272061944007874
+
+00:29:04.280 --> 00:29:07.521
+We're actually doing quite a bit of work around autonomous
+
+NOTE Confidence: 0.8272061944007874
+
+00:29:07.577 --> 00:29:08.360
+set of things.
+
+NOTE Confidence: 0.658072829246521
+
+00:29:08.360 --> 00:29:08.640
+Yeah.
+
+NOTE Confidence: 0.8534263372421265
+
+00:29:08.640 --> 00:29:12.384
+One part of it is how do we actually autonomously
+
+NOTE Confidence: 0.8534263372421265
+
+00:29:12.460 --> 00:29:14.600
+optimize our mobile network.
+
+NOTE Confidence: 0.9537569880485535
+
+00:29:14.600 --> 00:29:17.680
+That's from the infrastructure perspective and capacity management.
+
+NOTE Confidence: 0.8918217420578003
+
+00:29:17.960 --> 00:29:20.300
+We also have a track where we looked at how
+
+NOTE Confidence: 0.8918217420578003
+
+00:29:20.354 --> 00:29:23.075
+do we actually ingest all the data coming from the
+
+NOTE Confidence: 0.8918217420578003
+
+00:29:23.129 --> 00:29:26.123
+services that we provide for customers, layer it on top
+
+NOTE Confidence: 0.8918217420578003
+
+00:29:26.177 --> 00:29:28.789
+AI as well as digital twin capability so that we
+
+NOTE Confidence: 0.8918217420578003
+
+00:29:28.844 --> 00:29:30.639
+can do simulation and prediction.
+
+NOTE Confidence: 0.9467071294784546
+
+00:29:30.640 --> 00:29:33.360
+One last question, is there any missing piece?
+
+NOTE Confidence: 0.9368492364883423
+
+00:29:33.360 --> 00:29:36.390
+Is there anything where you say this is what the
+
+NOTE Confidence: 0.9368492364883423
+
+00:29:36.453 --> 00:29:39.610
+ecosystem where the partners need to look at to be
+
+NOTE Confidence: 0.9368492364883423
+
+00:29:39.674 --> 00:29:41.000
+really able to scale?
+
+NOTE Confidence: 0.9781419038772583
+
+00:29:41.080 --> 00:29:42.160
+Do you see anything there?
+
+NOTE Confidence: 0.8530237078666687
+
+00:29:42.880 --> 00:29:43.080
+Yes.
+
+NOTE Confidence: 0.8710532784461975
+
+00:29:43.120 --> 00:29:46.108
+I think obviously there are some parts that I mentioned
+
+NOTE Confidence: 0.8710532784461975
+
+00:29:46.162 --> 00:29:46.760
+earlier on.
+
+NOTE Confidence: 0.8267223834991455
+
+00:29:47.360 --> 00:29:53.012
+It's really about consistent performance, consistent latency, the consistent QoS,
+
+NOTE Confidence: 0.8267223834991455
+
+00:29:53.082 --> 00:29:56.781
+right, in order for them to look that operating fleet
+
+NOTE Confidence: 0.8267223834991455
+
+00:29:56.851 --> 00:30:01.038
+of vehicles out there through a dashboard with analytics and
+
+NOTE Confidence: 0.8267223834991455
+
+00:30:01.108 --> 00:30:03.759
+that's where we come in as they scale.
+
+NOTE Confidence: 0.881321370601654
+
+00:30:04.000 --> 00:30:07.600
+It's not about just making one vehicle operate intelligently.
+
+NOTE Confidence: 0.9338585138320923
+
+00:30:07.800 --> 00:30:11.200
+It's about how to make that operating environment intelligent.
+
+NOTE Confidence: 0.7723302245140076
+
+00:30:11.520 --> 00:30:14.934
+And that's where just providing A connectivity just by a
+
+NOTE Confidence: 0.7723302245140076
+
+00:30:14.995 --> 00:30:16.519
+vehicle, it's not enough.
+
+NOTE Confidence: 0.8187217712402344
+
+00:30:17.200 --> 00:30:20.475
+It's about how all of these things comes together that
+
+NOTE Confidence: 0.8187217712402344
+
+00:30:20.535 --> 00:30:23.265
+layers on our top things like the data set of
+
+NOTE Confidence: 0.8187217712402344
+
+00:30:23.326 --> 00:30:26.480
+things, the orchestration, as well as cybersecurity.
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:26.720 --> 00:30:29.600
+And in fact, looking at how do they pull all
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:29.665 --> 00:30:33.199
+of these together in order for them to drive integrate
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:33.265 --> 00:30:37.323
+into their workflows to drive other automation that could help
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:37.389 --> 00:30:40.007
+to to make this entire set up a lot more
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:40.072 --> 00:30:43.999
+efficient and reliable and in fact safer too, because that's
+
+NOTE Confidence: 0.8680298328399658
+
+00:30:44.065 --> 00:30:44.719
+important.
+
+NOTE Confidence: 0.9278784990310669
+
+00:30:45.760 --> 00:30:46.280
+Absolutely.
+
+NOTE Confidence: 0.9735997915267944
+
+00:30:46.280 --> 00:30:47.000
+Thank you very much.
+
+NOTE Confidence: 0.9313603043556213
+
+00:30:47.000 --> 00:30:49.251
+And yeah, we all have to work on this to
+
+NOTE Confidence: 0.9313603043556213
+
+00:30:49.307 --> 00:30:51.840
+make it happen, to be able to scale together.
+
+NOTE Confidence: 0.9569326639175415
+
+00:30:52.040 --> 00:30:52.880
+Thank you very much.
+
+NOTE Confidence: 0.9541149139404297
+
+00:30:52.920 --> 00:30:53.720
+Thank you for having me.
+
+NOTE Confidence: 0.9236466884613037
+
+00:30:53.960 --> 00:30:54.240
+Yeah.
+
+NOTE Confidence: 0.7752167582511902
+
+00:30:54.240 --> 00:30:57.721
+Thanks for coming in, sharing this perspective, enriching our session
+
+NOTE Confidence: 0.7752167582511902
+
+00:30:57.771 --> 00:30:59.839
+and episode on autonomous transportation.
+
+NOTE Confidence: 0.8611385822296143
+
+00:31:00.280 --> 00:31:03.365
+And yeah, let's see how the future will look like
+
+NOTE Confidence: 0.8611385822296143
+
+00:31:03.428 --> 00:31:06.702
+in only one year, whether we are looking into entire
+
+NOTE Confidence: 0.8611385822296143
+
+00:31:06.765 --> 00:31:09.536
+new setup or still working on a few of these
+
+NOTE Confidence: 0.8611385822296143
+
+00:31:09.599 --> 00:31:10.039
+topics.
+
+NOTE Confidence: 0.969163179397583
+
+00:31:10.040 --> 00:31:11.000
+Thank you very much for coming.
+
+NOTE Confidence: 0.5009616017341614
+
+00:31:11.480 --> 00:31:11.920
+Thanks.
+
+NOTE Confidence: 0.8965792059898376
+
+00:31:17.440 --> 00:31:19.226
+Here we are at the end of this episode of
+
+NOTE Confidence: 0.8965792059898376
+
+00:31:19.270 --> 00:31:20.360
+Innovation Insights Life.
+
+NOTE Confidence: 0.9605644941329956
+
+00:31:21.400 --> 00:31:21.760
+Time to.
+
+NOTE Confidence: 0.9312016367912292
+
+00:31:21.760 --> 00:31:22.280
+Wrap it up.
+
+NOTE Confidence: 0.7417449355125427
+
+00:31:22.480 --> 00:31:24.480
+The road to driverless logistics is paved.
+
+NOTE Confidence: 0.9442316889762878
+
+00:31:24.480 --> 00:31:26.000
+To some extent already.
+
+NOTE Confidence: 0.9574996829032898
+
+00:31:26.240 --> 00:31:28.400
+We see that it's not about the vehicle only.
+
+NOTE Confidence: 0.8719111084938049
+
+00:31:28.400 --> 00:31:31.582
+We looked into one particular with my guests today and
+
+NOTE Confidence: 0.8719111084938049
+
+00:31:31.641 --> 00:31:35.000
+one particular use case, but it's about the entire setup.
+
+NOTE Confidence: 0.9118149280548096
+
+00:31:35.080 --> 00:31:37.821
+It's about the use case that we need to turn
+
+NOTE Confidence: 0.9118149280548096
+
+00:31:37.883 --> 00:31:40.936
+into business cases to make it to be really ready
+
+NOTE Confidence: 0.9118149280548096
+
+00:31:40.998 --> 00:31:42.119
+to scale and it's.
+
+NOTE Confidence: 0.9603189826011658
+
+00:31:42.120 --> 00:31:42.880
+Also about the.
+
+NOTE Confidence: 0.8663116693496704
+
+00:31:42.880 --> 00:31:44.760
+Ecosystem of many, many players.
+
+NOTE Confidence: 0.9444048404693604
+
+00:31:45.280 --> 00:31:50.667
+It's about communication, it's about infrastructure, it's about the finance
+
+NOTE Confidence: 0.9444048404693604
+
+00:31:50.738 --> 00:31:51.959
+industry as well.
+
+NOTE Confidence: 0.8428782820701599
+
+00:31:52.160 --> 00:31:55.241
+And for sure, the users who needs to orchestrate in
+
+NOTE Confidence: 0.8428782820701599
+
+00:31:55.302 --> 00:31:57.840
+the future a fleet of autonomous vehicles.
+
+NOTE Confidence: 0.9072545766830444
+
+00:31:58.880 --> 00:32:00.920
+Thank you very much for dialing in today.
+
+NOTE Confidence: 0.8840821385383606
+
+00:32:01.400 --> 00:32:04.977
+Wish you a festive season and yeah, a good start
+
+NOTE Confidence: 0.8840821385383606
+
+00:32:05.051 --> 00:32:08.479
+into peak season for our logistics colleagues.
+
+NOTE Confidence: 0.8440350890159607
+
+00:32:08.760 --> 00:32:10.080
+And yeah, looking forward.
+
+NOTE Confidence: 0.835584282875061
+
+00:32:10.240 --> 00:32:13.800
+To see you back on Innovation Insights live in 2027.
+

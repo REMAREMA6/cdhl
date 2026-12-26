@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-26T08:59:11.637Z",
+  "outDir": "crawl",
+  "passed": true,
+  "checks": [
+    {
+      "name": "manifest-schema-fields",
+      "ok": true,
+      "detail": "10639 entries checked"
+    },
+    {
+      "name": "stored-files-sha256-verified",
+      "ok": true,
+      "detail": "7530 verified files (7530 content, 0 LFS pointer)"
+    },
+    {
+      "name": "totals-reconciled",
+      "ok": true,
+      "detail": "observed 10639 = verified 7530 + failed 3090 + redirect 19; bytes stored 705516817"
+    },
+    {
+      "name": "unresolved-recorded",
+      "ok": true,
+      "detail": "3090 failed resources recorded (2465 required, 625 optional/third-party)"
+    },
+    {
+      "name": "dependency-closure",
+      "ok": true,
+      "detail": "21326 edges, 21326 resolved, 2463 unresolved required targets, 0 missing"
+    },
+    {
+      "name": "coverage-recorded",
+      "ok": true,
+      "detail": "331 routes / 152 locales / 662 page visits recorded (expected 662)"
+    }
+  ],
+  "computedTotals": {
+    "resourcesKnown": 10639,
+    "uniqueResourcesDiscovered": 10639,
+    "verified": 7530,
+    "failed": 3090,
+    "redirect": 19,
+    "unresolvedRequired": 2465,
+    "unresolvedOptionalOrThirdParty": 625,
+    "bytesStored": 705516817,
+    "thisRun": {
+      "observed": 10639,
+      "verified": 7530,
+      "failed": 3090,
+      "redirect": 19,
+      "new": 7530,
+      "changed": 0,
+      "unchanged": 0,
+      "bytesVerified": 705516817
+    }
+  },
+  "storedFiles": {
+    "verified": 7530,
+    "modes": {
+      "content": 7530,
+      "lfs-pointer": 0,
+      "missing": 0,
+      "invalid": 0
+    }
+  },
+  "reproducibility": null
+}

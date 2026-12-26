@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T08:59:09.336Z",
+  "startedAt": "2026-12-26T08:19:47.179Z",
+  "finishedAt": "2026-12-26T08:59:09.336Z",
+  "durationSeconds": 2362,
+  "base": "https://www.dhl.com",
+  "filtered": false,
+  "filter": null,
+  "limit": null,
+  "workflow": {
+    "repository": "REMAREMA6/cdhl",
+    "ref": "deploy",
+    "sha": "6fff4cf05c0110a2ca048d5c0d8a403e46da598c",
+    "runId": "51920842540",
+    "runUrl": "https://github.com/REMAREMA6/cdhl/actions/runs/51920842540"
+  },
+  "crawler": {
+    "script": "crawl/scripts/crawl-assets.mjs",
+    "node": "v22.24.0",
+    "playwright": "1.66.1",
+    "browser": "161.0.8219.4",
+    "channel": "chromium-new-headless",
+    "candidateFetcher": "browser-fetch(6)",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36"
+  },
+  "routeStats": {
+    "htmlFiles": 1409,
+    "matchedFiles": 380,
+    "skippedDotPath": 105,
+    "skippedAssetTree": 713,
+    "skippedExtArtifact": 32,
+    "skippedNotHtml": 0,
+    "skippedPlaceholder": 177,
+    "skipped404": 2
+  },
+  "coverage": {
+    "routesInScope": 331,
+    "routesCrawled": 331,
+    "localesInScope": 152,
+    "localesCrawled": 152,
+    "visits": 662,
+    "expectedVisits": 662,
+    "failedVisits": 0,
+    "byViewport": {
+      "desktop": {
+        "visits": 331,
+        "failedVisits": 0
+      },
+      "mobile": {
+        "visits": 331,
+        "failedVisits": 0
+      }
+    }
+  },
+  "resources": {
+    "resourcesKnown": 10639,
+    "uniqueResourcesDiscovered": 10639,
+    "verified": 7530,
+    "failed": 3090,
+    "redirect": 19,
+    "unresolvedRequired": 2465,
+    "unresolvedOptionalOrThirdParty": 625,
+    "bytesStored": 705516817,
+    "thisRun": {
+      "observed": 10639,
+      "verified": 7530,
+      "failed": 3090,
+      "redirect": 19,
+      "new": 7530,
+      "changed": 0,
+      "unchanged": 0,
+      "bytesVerified": 705516817,
+      "bytesNew": 705516817
+    },
+    "carriedFromPrevious": 0,
+    "reconciliation": {
+      "observed": 10639,
+      "verifiedPlusFailedPlusRedirects": 10639,
+      "reconciled": true,
+      "allKnownReconciled": true
+    }
+  },
+  "dependencyGraph": {
+    "sourcesScanned": 1120,
+    "edges": 21326,
+    "resolvedEdges": 21326,
+    "unresolvedRequiredTargets": 2463,
+    "unresolvedRequiredSamples": [
+      "https://www.dhl.com/us-en/content-api/cia-utapi-content/tt-mfe-config.data.json",
+      "https://www.dhl.com/fr-en/home/favicon.ico",
+      "https://www.dhl.com/fragments/guest/Delivery_W_Bd.ba00fc0b0a1fa038c875.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_BdIt.0137d1622881f1445b07.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_CdBlk.b492465faca6a525b459.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_CdLt.4b95259124c18972f587.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_It.5640766ab71d6c4fdc3e.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_Lt.f778aab3809e832ecda5.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_W_LtIt.e0f5206d1c9da791897f.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_Arabic.3a4002af34778bcfd2b9.woff2",
+      "https://www.dhl.com/fragments/guest/Delivery_Viet.e30d2b3ab96972b6461a.woff2",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/ship_desktop/simple_plus_exp_dgf/simple_exp_dgf/_jcr_content/root/container/container_copy_copy_1037731989/image.coreimg.jpeg/1667475368375/deliverer-goes-to-vehicle-0001.jpeg",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/south-east-asia-core-homepage-banner.web.3840.1200.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/south-east-asia-core-homepage-banner.web.1365.428.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/south-east-asia-core-homepage-banner.web.2730.854.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/south-east-asia-core-homepage-banner.web.1024.321.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/south-east-asia-core-homepage-banner.web.2048.642.png",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/sub_page_teaser/image_left_2_greycolumns/xbu_standard_spt_dhl_home_pallets_containers_and_cargo/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.jpeg/1758026541735/workers-at-the-container-port-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/help_and_related_tea/2columns_1row/xbu_master_hrt_dhl_home_products_and_value_added_services_no_csi/_jcr_content/root/container_copy/teaser.coreimg.jpeg/1773836228607/male-dhl-employee-driving-electric-dhl-van.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/help_and_related_tea/2columns_1row/xbu_master_hrt_dhl_home_products_and_value_added_services_no_csi/_jcr_content/root/container_copy/teaser_copy.coreimg.jpeg/1791359112272/dhl-global-connectedness-tracker-2026.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/ship_desktop/simple_plus_exp_dgf/simple_exp_dp/_jcr_content/root/container/container_copy_copy_1037731989/image.coreimg.jpeg/1667475470483/deliverer-goes-to-vehicle-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/en/core/sub_page_teaser/image_left_2_greycolumns/xbu_master_spt_home_customer_service/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.jpeg/1666345541608/call-center-agent-001.jpeg",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.3840.1200.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1365.428.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2730.854.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1024.321.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2048.642.png",
+      "https://www.dhl.com/content/experience-fragments/dhl/pt-eur/csi/fwt/image_left_20_with_button/xbu_master_fwt_homepage_tariffs/_jcr_content/root/container_copy/container_1293166577/container_166412722/image.coreimg.jpeg/1747651677149/glo-core-person-holding-paperwork.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/pt-eur/core/sub_page_teaser/image_right_2_greycolumns/xbu_master_spt_dhl_home_document_and_package_shipping/_jcr_content/root/container_copy_copy/container_copy/image.coreimg.jpeg/1673266334065/woman-signs-for-package-0002.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/pt-eur/core/sub_page_teaser/image_left_2_greycolumns/xbu_standard_spt_dhl_home_pallets_containers_and_cargo/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.jpeg/1758026541735/workers-at-the-container-port-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/pt-eur/core/help_and_related_tea/2columns_1row/xbu_master_hrt_dhl_home_products_and_value_added_services_no_csi/_jcr_content/root/container_copy/teaser.coreimg.jpeg/1761036655025/male-dhl-employee-driving-electric-dhl-van.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/pt-eur/core/help_and_related_tea/2columns_1row/xbu_master_hrt_dhl_home_products_and_value_added_services_no_csi/_jcr_content/root/container_copy/teaser_copy.coreimg.jpeg/1777298881786/dhl-global-connectedness-tracker-2026.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1699957317942/workers-in-warehouse-0001.jpeg",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.3840.1200.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1365.428.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2730.854.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.1024.321.png",
+      "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/central-south-america-core-homepage-banner.web.2048.642.png",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/csi/fwt/image_left_20_with_button/xbu_master_fwt_homepage_tariffs/_jcr_content/root/container_copy/container_1293166577/container_166412722/image.coreimg.jpeg/1747651790801/glo-core-person-holding-paperwork.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/sub_page_teaser/image_right_2_greycolumns/xbu_master_spt_dhl_home_document_and_package_shipping/_jcr_content/root/container_copy_copy/container_copy/image.coreimg.jpeg/1673963195933/woman-signs-for-package-0002.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/sub_page_teaser/image_left_2_greycolumns/xbu_standard_spt_dhl_home_pallets_containers_and_cargo/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.jpeg/1758026541735/workers-at-the-container-port-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/sub_page_teaser/image_right_3_columns/xbu_standard_spt_dhl_home_enterprise_logistics_services/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1748874165165/employees-working-in-warehouse-0005.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/help_and_related_tea/3_columns/xbu_master_hrt_dhl_home_products_and_value_added_services/_jcr_content/root/container/teaser.coreimg.jpeg/1759412504366/male-dhl-employee-driving-electric-dhl-van.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/help_and_related_tea/3_columns/xbu_master_hrt_dhl_home_products_and_value_added_services/_jcr_content/root/container/teaser_copy_1573314453.coreimg.jpeg/1727779431100/welcome-to-the-future.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/es-rio/core/help_and_related_tea/3_columns/xbu_master_hrt_dhl_home_products_and_value_added_services/_jcr_content/root/container/teaser_copy.coreimg.jpeg/1777298881786/dhl-global-connectedness-tracker-2026.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/de-at/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1686559336167/workers-in-warehouse-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/de-at/csi/fwt/image_left_20_with_button/xbu_master_fwt_homepage_tariffs/_jcr_content/root/container_copy/container_1293166577/container_166412722/image.coreimg.jpeg/1747322186705/glo-core-person-holding-paperwork.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/de-at/core/sub_page_teaser/image_right_2_greycolumns/xbu_master_spt_dhl_home_document_and_package_shipping/_jcr_content/root/container_copy_copy/container_copy/image.coreimg.jpeg/1686565198016/woman-signs-for-package-0002.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/de-at/core/full_width_teaser/image_left_with_teasers/xbu_eu_fwt_dhl_home_retailer_or_volume_shipping/_jcr_content/root/container_copy/container_2120915718/container/image.coreimg.jpeg/1686565172020/woman-packs-packages-0001.jpeg",
+      "https://www.dhl.com/content/experience-fragments/dhl/de-at/core/sub_page_teaser/image_right_2_greycolumns/xbu_eu_spt_dhl_home_pallets_containers_and_cargo/_jcr_content/root/container_copy_copy/container_copy/image.coreimg.jpeg/1758026541735/workers-at-the-container-port-0001.jpeg"
+    ],
+    "unresolvedOptionalTargets": 624,
+    "missingTargets": 0,
+    "missingTargetSamples": []
+  },
+  "candidateStats": {
+    "queued": 4673,
+    "overflow": 0
+  },
+  "unresolvedTop": [
+    {
+      "url": "https://delivery.dhl.com/akam/13/pixel_5e824ad7?a=dD03MTUzYjEzMTk3MDk3OWJmNGRkZjUyOGUxNTJmZmUzN2EyMmUwNTNlJmpzPW9mZg==",
+      "status": 200,
+      "reason": "empty-body"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_444444_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_555555_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_777620_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_777777_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_cc0000_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/css/libs/images/ui-icons_ffffff_256x240.png",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://delivery.dhl.com/prg/v2024/resources/lottie/loading.lottie",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://dhl.com/",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-sustainability-eco-van-women-header-new-image.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20core/2fimages/2f%20aspect-ratio/2f%204_3/2fglo-sme-hub-banner4.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20auto-mobility-hp-2022-ocean-freight.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-energy-hp-solar-feild.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-engineering-manufacturing-smart-stage.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-leather-jackets.jpg",
+      "status": 404,
+      "reason": "http-404-not-found"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20csi-technology-focus-topics.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2016_9/2fglo-csi-hallway-people-png.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20battery-logistics-solutions.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2f%20csi-energy-power-our-world-together-banner-image.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-cranes-sunset.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20csi/2fimages/2f%20aspect-ratio/2f%2021_4/2fglo-csi-dhl-plane-loading.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/2f%20content/2f%20dam/2f%20dhl/2fglobal/2f%20dhl-express/2fimages/2f%20aspect-ratio/2f%2016_9/2f%20exp-frontdoor-planes-stage-003.jpg",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1024.321.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.1365.428.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    },
+    {
+      "url": "https://www.dhl.com/content/dam/dhl/global/core/images/marketing-stage-2730x1120/africa-core-homepage-banner.web.2048.642.png",
+      "status": 429,
+      "reason": "http-429-rate-limited"
+    }
+  ],
+  "unresolvedStatusCounts": {
+    "http-403": 2,
+    "http-404": 259,
+    "http-206": 1,
+    "http-200": 2,
+    "http-429": 2820,
+    "http-500": 1,
+    "http-428": 1,
+    "network-error": 4
+  }
+}

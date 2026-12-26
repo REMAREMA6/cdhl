@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Image">
+<path id="Vector" d="M28.3201 21.1202L49.7051 17.2802L35.6405 10.2402L14.0801 14.4002L28.3201 21.1202Z" fill="#FFE373"/>
+<g id="Mask group">
+<mask id="mask0_32632_51746" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="14" y="10" width="36" height="12">
+<path id="Vector_2" d="M28.3201 21.1202L49.7051 17.2802L35.6405 10.2402L14.0801 14.4002L28.3201 21.1202Z" fill="#FFE373"/>
+</mask>
+<g mask="url(#mask0_32632_51746)">
+<path id="Vector_3" opacity="0.5" d="M22.1771 18.6596L43.8394 14.0798L41.5354 12.8926L19.8027 17.4724L22.1771 18.6596Z" fill="#B3823E"/>
+</g>
+</g>
+<path id="Vector_4" d="M28.3217 21.1204V54.3131L14.0801 47.2619V14.4004L28.3217 21.1204Z" fill="#E6A422"/>
+<path id="Vector_5" opacity="0.5" d="M22.822 18.5221V27.5205L20.4476 26.3333L20.3516 17.3574L22.822 18.5221Z" fill="#734D28"/>
+<path id="Vector_6" d="M28.3203 21.1193V54.31L49.707 50.5802V17.2793L28.3203 21.1193Z" fill="#FFCC00"/>
+</g>
+</svg>

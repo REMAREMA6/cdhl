@@ -1,0 +1,222 @@
+{
+  "apiUrl": "https://api.dhl.com/gbs/virtual-assistants/webchat/v2",
+  "apiAccessToken": "87ca2113-c214-42b2-a4c0-39a41b95b300",
+  "personality": "dgf-cs",
+  "widgetIconOffsetY": 80,
+  "personalityDetail": {
+    "botIcon": "dgfCS",
+    "botIconHasTransparentBackground": true,
+    "locales": {
+      "en": {
+        "name": "Aida",
+        "greeting": "Helps you know more about DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Hi, I'm Aida. Chat with me to know more about DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Quick Guide",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "zh-TW": {
+        "name": "Aida",
+        "greeting": "幫助您進一步了解DGF。",
+        "bubbleTitle": "Aida",
+        "bubbleText": "您好，我是Aida。與我交談，以了解更多關於DGF。",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "快速指南",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "zh-CN": {
+        "name": "Aida",
+        "greeting": "幫助您進一步了解DGF。",
+        "bubbleTitle": "Aida",
+        "bubbleText": "您好，我是Aida。與我交談，以了解更多關於DGF。",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "快速指南",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "pt-BR": {
+        "name": "Aida",
+        "greeting": "Ajuda você a saber mais sobre a DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Oi, eu sou Aida. Converse comigo para saber mais sobre o DHL Global Forwarding.",
+        "historyCleared": "Histórico limpo",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guia rápido",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "de": {
+        "name": "Aida",
+        "greeting": "Hilft Ihnen, mehr über DHL Global Forwarding zu erfahren.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Hallo, ich bin Aida. Chatten Sie mit mir, um mehr über DHL Global Forwarding zu erfahren.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Kurzanleitung",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "es-419": {
+        "name": "Aida",
+        "greeting": "Le ayuda a saber más sobre DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Hola, soy Aida. Chatee conmigo para saber más sobre DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guía Rápida",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "es": {
+        "name": "Aida",
+        "greeting": "Le ayuda a saber más sobre DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Hola, soy Aida. Chatee conmigo para saber más sobre DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guía Rápida",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "fr": {
+        "name": "Aida",
+        "greeting": "Vous aide à en savoir plus sur DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Salut, je suis Aida. Discutez avec moi pour en savoir plus sur DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guide rapide",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "it": {
+        "name": "Aida",
+        "greeting": "Ti aiuta a saperne di più su DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Ciao, sono Aida. Chatta con me per saperne di più su DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guida veloce",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "ja": {
+        "name": "Aida",
+        "greeting": "DHLグローバルフォワーディングについて詳しく知るのに役立ちます。",
+        "bubbleTitle": "Aida",
+        "bubbleText": "こんにちは、アイーダです。DHL Global Forwardingについてのご質問はチャットで聞いてください。",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "クイックガイド",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "pl": {
+        "name": "Aida",
+        "greeting": "Pomaga dowiedzieć się więcej o DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Cześć, jestem Aida. Porozmawiaj ze mną, aby dowiedzieć się więcej o DHL Global Forwarding.",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Szybka porada",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      },
+      "pt": {
+        "name": "Aida",
+        "greeting": "Ajuda você a saber mais sobre a DHL Global Forwarding.",
+        "bubbleTitle": "Aida",
+        "bubbleText": "Olá, sou Aida. Converse comigo para saber mais sobre a DHL Global Forwarding.",
+        "historyCleared": "Histórico limpo",
+        "termsAndConditionsUrl": "https://app.mydhli.com/home/privacy-notice",
+        "menu": [
+          {
+            "type": "link",
+            "title": "Guia rápido",
+            "payload": "https://storage.googleapis.com/dgff-cs-uat-ap/bots/dgff-cs/assets/AIDA_Quick_Guide.pdf"
+          }
+        ]
+      }
+    }
+  },
+  "locales": {
+      "en": {
+        "termsAndConditions": "Privacy Notice"
+      },
+      "zh-TW": {
+        "termsAndConditions": "隱私聲明"
+      },
+      "zh-CN": {
+        "termsAndConditions": "隐私声明"
+      },
+      "de": {
+        "termsAndConditions": "Datenschutzhinweis"
+      },
+      "es-419": {
+        "termsAndConditions": "Aviso de privacidad"
+      },
+      "es": {
+        "termsAndConditions": "Aviso de privacidad"
+      },
+      "fr": {
+        "termsAndConditions": "Avis de confidentialité"
+      },
+      "it": {
+        "termsAndConditions": "Informativa sulla privacy"
+      },
+      "ja": {
+        "termsAndConditions": "個人情報の取扱い"
+      },
+      "pl": {
+        "termsAndConditions": "Oświadczenie o prywatności"
+      },
+      "pt-BR": {
+        "historyCleared": "Histórico limpo",
+        "termsAndConditions": "Aviso de Privacidade"
+      },
+      "pt": {
+        "historyCleared": "Histórico limpo",
+        "termsAndConditions": "Aviso de Privacidade"
+      }
+    }
+}

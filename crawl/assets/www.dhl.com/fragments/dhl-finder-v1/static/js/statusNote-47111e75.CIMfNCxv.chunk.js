@@ -1,0 +1,1 @@
+function e(e){e.forEach(e=>{this.host.hasAttribute(e.deprecated)||this.host[e.deprecated]})}function t(e){e.forEach(e=>{((this===null||this===void 0?void 0:this.host)?.hasAttribute(e.propName)||this.host[e.propName])&&e.unsupportedValues.includes(e.value)})}export{t as n,e as t};

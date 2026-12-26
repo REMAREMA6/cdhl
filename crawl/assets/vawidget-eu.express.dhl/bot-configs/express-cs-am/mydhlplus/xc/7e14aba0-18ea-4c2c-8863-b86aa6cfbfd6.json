@@ -1,0 +1,106 @@
+{
+  "apiUrl": "https://api.dhl.com/gbs/virtual-assistants/webchat/v2",
+  "pollingUrl": "https://api.dhl.com/gbs/virtual-assistants/webchat/v2",
+  "customParameters": {
+    "useVapWSProxy": false,
+    "useVapCustomLongPolling": true
+  },
+  "apiAccessToken": "00b2018c-1a78-415c-8999-0852d503b1f3",
+  "showWidgetOnlyAtPathnames": [
+    "/xc/en/home.html",
+    "/xc/en/tracking.html",
+    "/xc/en/help-and-support.html",
+    "/xc/en/schedule-pickup.html",
+    "/xc/en/shipment.html",
+    "/xc/en/help-and-support/customs-clearance-advice/customs-process.html",
+    "/xc/en/customs-services.html",
+    "/xc/en/help-and-support/shipping-advice/what-can-i-ship/dangerous-goods.html",
+    "/xc/en/ship/delivery-services.html",
+    "/xc/en/help-and-support/customs-clearance-advice/duties-and-taxes.html",
+    "/xc/en/help-and-support/customs-clearance-advice/importing-food-to-us.html",
+    "/xc/en/help-and-support/shipping-advice/what-can-i-ship/lithium-batteries.html",
+    "/xc/en/locator.html",
+    "/xc/en/forms/open-account.html",
+    "/xc/en/help-and-support/shipping-advice/packing-with-care.html",
+    "/xc/en/help-and-support/shipping-advice/what-can-i-ship/prohibited-items.html",
+    "/xc/en/ship/surcharges.html",
+    "/xc/en/help-and-support/shipping-advice/what-can-i-ship.html",
+    "/xc/en/help-and-support/shipping-advice/what-documents-do-i-need.html",
+    "/xc/en/help-and-support/faqs/courier-pickup.html",
+    "/xc/en/ship/customs-services.html",
+    "/xc/en/help-and-support/customs-clearance-advice/customs-terms-of-trade.html",
+    "/xc/en/legal/digital-customs-invoice-terms.html",
+    "/xc/en/forms.html",
+    "/xc/en/help-and-support/shipping-advice/journey-of-package.html",
+    "/xc/en/ship/optional-services.html",
+    "/xc/en/help-and-support/faqs/payment-billing.html",
+    "/xc/en/search.html",
+    "/xc/en/legal/terms-and-conditions.html",
+    "/xc/en/help-and-support/faqs/tracking-monitoring.html",
+    "/xc/en/payment-options.html",
+    "/xc/en/invoice-enquiries.html"
+  ],
+  "availableLanguageCodes": ["en", "es", "fr"],
+  "enableDarkMode": false,
+  "design": "mydhlplus",
+  "lightTheme": {
+    "text": "#323232",
+    "background": "#FFFFFF",
+    "white": "white",
+    "black": "#323232",
+    "primary": "#2BB82B",
+    "secondary": "#FFCC00",
+    "topBarGradient": false,
+    "decorateLinks": false,
+    "smallIconWidth": "40px",
+    "topBar": "#007ACC",
+    "highContrastQuickReplies": false,
+    "topBarTextAlignment": "left",
+    "multilineQuickRepliesOnMobile": false
+  },
+  "widgetIconOffsetX": -2,
+  "widgetIconOffsetY": 15,
+  "useWidgetOffsetOnMobile": true,
+  "widgetIconOffsetXmob": -2,
+  "widgetIconOffsetYmob": 125,
+  "widgetAnchor": "right",
+  "startWithChatScreen": true,
+  "reportWidgetEvents": [
+    "online",
+    "minimized",
+    "maximized",
+    "sessionExpired",
+    "userTyping"
+  ],
+  "requestFeedbackOnHumanTakeoverEnded": false,
+  "personalityDetail": {
+    "botIcon": "default1",
+    "botIconHasTransparentBackground": false,
+    "locales": {
+      "en": {
+        "name": "Chat With Us",
+        "greeting": "Helps with package tracking, quoting and more.",
+        "bubbleTitle": "DHL Express",
+        "bubbleText": "Hi, I'm your Digital Assistant. Talk to me to track packages and more."
+      },
+      "es": {
+        "name": "DHL Express",
+        "greeting": "Ayuda con el seguimiento de paquetes, cotizaciones y más.",
+        "bubbleTitle": "DHL Express",
+        "bubbleText": "Hola, soy tu asistente digital. Hábleme para rastrear paquetes y más."
+      },
+      "fr": {
+        "name": "DHL Express",
+        "greeting": "Aide au suivi des colis, aux cotations et encore plus.",
+        "bubbleTitle": "DHL Express",
+        "bubbleText": "Bonjour, je suis votre assistant digital. Parler avec moi pour suivre les colis et plus."
+      }
+    }
+  },
+  "locales": {
+    "en": {
+      "formSubmitButton": "Start Chat",
+      "formIntroText": "Let us know about you to start chatting. Our agents are available from <b>9am to 5pm</b> today."
+    }
+  }
+}

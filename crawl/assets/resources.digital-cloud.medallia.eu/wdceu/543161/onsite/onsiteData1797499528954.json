@@ -1,0 +1,758 @@
+{
+  "provisions" : {
+    "21dcr1_mpc3281_alignWCAGLogoMarkup" : true,
+    "24dcr2_MPC7960_enableOnsitePostMessageVerification" : true,
+    "20dcr4_MPC2905_wcagReviewFixes" : null,
+    "25dcr4_MPC9440_enableNewFeedbackSubmitEvents" : null,
+    "customEventsBroadcast" : true,
+    "sharePropertyBetweenSubdomains" : null,
+    "21dcr2_MPC2743_enable_newLiveForm" : true,
+    "23dcr1_MPC6711_enableWCAGPrependSurvey" : null,
+    "customCssUpload" : null,
+    "20dcr4_MPC2893_enable_ScreenCaptureAsComponent" : true,
+    "dynamicModalSizeInCustomHtml" : true,
+    "21DCR5_MPC4030_EnableFixForSpaTimeOnPage" : true,
+    "25dcr1_MPC8593_disableExtraFeedbackSubmitEvent" : true,
+    "26dcr2_mpc9995_enableValidationsSummary" : null,
+    "23dcr2_MPC6869_disableNewPageEvents" : true,
+    "21dcr3_MPC3281_enable_CHTMLHandleFocusIndependently" : null,
+    "25dcr2_MPC8565_enableDynamicFeedbackButtonSize" : null,
+    "doNotSurveyOnUBTNetworkFail" : null,
+    "23dcr4_MPC7186_enableInvitationSpinnerFix" : null,
+    "mobileInvitationLayout" : true,
+    "21dcr2_MPC3571_enable_ClearEmbeddedFormOnUpdatePageView" : true,
+    "21dcr3_mpc3662_delaySurveyUntilCSSLoad" : true,
+    "mobileWebDynamicFormSizeInFormBuilder" : null,
+    "25dcr2_MPC9116_disableUserPercentileAtCreateSession" : null,
+    "25dcr4_mpc9290_WCAGScaleFix" : null,
+    "skipInvitationOptimization" : null,
+    "reusableResourcesLibrary" : true,
+    "formTemplatesWCAG" : true,
+    "formSpacing" : true,
+    "24dcr1_MPC7724_enableFormv2andInviteCSSDelay" : null,
+    "20dcr4_MPC2952_enable_exemptFormsFromQuarantine" : true,
+    "21dcr1_MPC3199_AdditionalButtonStyles" : true,
+    "24dcr4_MPC8375_enableFeedbackPayloadOptimization" : null,
+    "23dcr2_MPC6711_enableWCAGerrorMessagesPreQuestions" : null,
+    "21dcr6_MPC4296_enable_UBTIdentifierHash" : null,
+    "enableZeroRating" : null,
+    "responsiveRatingComponent" : true,
+    "23dcr3_MPC6996_enableOnsiteDomainApproval" : null,
+    "25dcr2_MPC9116_enableInviteWCAGReflow" : true,
+    "25dcr4_mpc9290_WCAGNavFix" : null,
+    "adobeAnalyticsObjectName" : null,
+    "26dcr2_MPC9581_enableSdkUuidSupport" : null,
+    "mobileWebDynamicFormSize" : true,
+    "23dcr5_MPC7505_enableDescriptiveRequiredText" : true,
+    "decibelInsight" : true,
+    "21dcr1_MPC3370_EnableGreaterSmallerThanSupport" : null,
+    "26dcr1_MPC9581_enableZoomFallback" : null,
+    "24dcr4_MPC8160_enableMultipleSubmitFix" : true,
+    "24dcr1_MPC_7567_enableDigitalFeedbackAnalytics" : true,
+    "26dcr2_mpc10136_enableAutoAdvanceWeb" : null,
+    "24dcr1_MPC7514_enableSPAOverflowFix" : true,
+    "26dcr2_mpc10177_enablePartialViewMobileWeb" : null,
+    "adobeConcatLinkTrackVars" : null,
+    "26dcr2_mpc9583_disableFixForParallelTabSolution" : null,
+    "26dcr2_mpc10176_enableAutoSubmitWeb" : null,
+    "adobeIncludeLinkTrackVars" : null,
+    "20dcr32_NM11146_PreventIFrameScrollFlickering" : true,
+    "cooladataCreateSessionEvent" : null,
+    "21DCR1_MPC3199_enable_RatingLabelAlign" : true,
+    "24dcr2_MPC7960_enableViewportLogicFix" : true,
+    "23dcr2_MPC6869_enableCXJSessionEvents" : null,
+    "25dc1_MPC8353_enableDynamicAnalyticsEvents" : null,
+    "26dcr2_mpc9913_enableCustomDomainSupport" : null
+  },
+  "sbtServerDomain" : "https://ubt.digital-cloud.medallia.eu",
+  "sbtEnvPrefix" : "wdceu_",
+  "endUserIdentifier" : { },
+  "formNodes" : [ {
+    "formId" : "41563",
+    "formUuid" : "d5703c36-2267-43f8-8edd-b90c07c418fa",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/41563/formDataV2_1797499528009_###LANGUAGE_CODE###.json",
+    "formWidth" : "450",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/41563/formData1797499528009_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/41563/formDataV2_1797499528009_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/41563/invitationData1797499527941_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en-in", "en-gb", "en-us", "es-mx", "it", "de", "de-de", "it-it", "es", "en" ],
+    "triggerAvailableLanguages" : [ "en", "es", "es-mx", "it", "de", "de-de", "it-it", "en-in", "en-gb", "en-us" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.64.9",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "centerRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.64.9/react-invite-app-web.html",
+      "inviteHeight" : "400",
+      "inviteWidth" : "700",
+      "skipInvitation" : "true",
+      "invitationPosition" : "top",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/41563/invitationData1797499527941_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "5.0"
+      },
+      "kampyleTimeOnPage" : {
+        "time" : "5"
+      },
+      "devicetypes" : [ "desktop", "mobile", "tablet" ],
+      "submitted" : {
+        "days" : "60"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      }
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/us-en/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/in-en/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/gb-en/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/it-en/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/it-it/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/mx-en/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/mx-es/home/ship/customs-clearance-and-customs-declaration-faq.html;https://www.dhl.com/us-en/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/in-en/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/gb-en/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/it-en/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/it-it/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/mx-en/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/mx-es/home/ship/guide-to-international-customs-and-clearance.html;https://www.dhl.com/global-en/microsites-2-0/core/us-tariffs.html;https://www.dhl.com/global-en/microsites-2-0/core/us-tariffs/product-identifiers.html;https://www.dhl.com/global-en/microsites-2-0/core/us-tariffs/eu-deforestation-regulation.html;https://www.dhl.com/global-en/microsites-2-0/core/us-tariffs/eu-handling-fee.html;https://www.dhl.com/us-en/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/in-en/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/gb-en/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/it-en/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/it-it/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/mx-en/home/global-forwarding/products-and-solutions/customs-services.html;https://www.dhl.com/us-en/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/in-en/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/gb-en/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/it-en/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/it-it/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/mx-en/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/mx-es/home/global-forwarding/freight-forwarding-education-center/customs-clearance-the-ocean-freight-must-knows.html;https://www.dhl.com/gb-en/home/global-forwarding/help-center/customs-declaration-service.html;https://www.dhl.com/us-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html;https://www.dhl.com/in-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html;https://www.dhl.com/gb-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html;https://www.dhl.com/it-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html;https://www.dhl.com/mx-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html;https://www.dhl.com/us-en/home/express/shipping-and-tracking/customs/customs-clearance.html;https://www.dhl.com/gb-en/home/express/shipping-and-tracking/customs/customs-clearance.html;https://www.dhl.com/it-en/home/express/shipping-and-tracking/customs/customs-clearance.html;https://www.dhl.com/it-it/home/express/shipping-and-tracking/customs/customs-clearance.html;https://www.dhl.com/us-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-clearance-documents.html;https://www.dhl.com/gb-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-clearance-documents.html;https://www.dhl.com/it-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-clearance-documents.html;https://www.dhl.com/it-it/home/express/shipping-and-tracking/customs/customs-clearance/customs-clearance-documents.html;https://www.dhl.com/us-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-duties-and-taxes.html;https://www.dhl.com/gb-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-duties-and-taxes.html;https://www.dhl.com/it-en/home/express/shipping-and-tracking/customs/customs-clearance/customs-duties-and-taxes.html;https://www.dhl.com/it-it/home/express/shipping-and-tracking/customs/customs-clearance/customs-duties-and-taxes.html;https://www.dhl.com/us-en/home/express/help-and-support/frequently-asked-questions/customs-questions.html;https://www.dhl.com/gb-en/home/express/help-and-support/frequently-asked-questions/customs-questions.html;https://www.dhl.com/it-en/home/express/help-and-support/frequently-asked-questions/customs-questions.html;https://www.dhl.com/it-it/home/express/help-and-support/frequently-asked-questions/customs-questions.html;https://www.dhl.com/us-en/home/express/shipping-and-tracking/customs/customs-clearance/mygts.html;https://www.dhl.com/gb-en/home/express/shipping-and-tracking/customs/customs-clearance/mygts.html;https://www.dhl.com/it-en/home/express/shipping-and-tracking/customs/customs-clearance/mygts.html;https://www.dhl.com/it-it/home/express/shipping-and-tracking/customs/customs-clearance/mygts.html"
+      }
+    }
+  }, {
+    "formId" : "41333",
+    "formUuid" : "c970e439-3783-4f7f-abda-65c4fa44ef85",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/41333/formDataV2_1797267215397_###LANGUAGE_CODE###.json",
+    "formWidth" : "450",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/41333/formData1797267215397_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/41333/formDataV2_1797267215397_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/41333/invitationData1795514542275_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.64.8",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "centerRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.64.8/react-invite-app-web.html",
+      "inviteHeight" : "400",
+      "inviteWidth" : "700",
+      "skipInvitation" : "true",
+      "invitationPosition" : "top",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/41333/invitationData1795514542275_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "10.0"
+      },
+      "kampyleTimeOnPage" : {
+        "time" : "15"
+      },
+      "devicetypes" : [ "desktop", "mobile", "tablet" ]
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "/us-en/home/customer-service.html;/gb-en/home/customer-service.html;/de-en/home/customer-service.html;/us-en/home/home.html;/gb-en/home/home.html;/de-en/home/home.html"
+      }
+    }
+  }, {
+    "formId" : "35773",
+    "formUuid" : "52b77957-0a6e-4faf-d4da-296141537fc9",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/35773/formDataV2_1797266220165_###LANGUAGE_CODE###.json",
+    "formWidth" : "350",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/35773/formData1797266220165_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/35773/formDataV2_1797266220165_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/35773/invitationData1781682750527_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "bottomRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "300",
+      "inviteWidth" : "600",
+      "skipInvitation" : "true",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/35773/invitationData1781682750527_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "2.0"
+      },
+      "devicetypes" : [ "mobile", "tablet" ],
+      "kampyleTimeOnPage" : {
+        "time" : "5"
+      }
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/mx-en/home/tracking.html;https://www.dhl.com/us-en/home/tracking.html;https://www.dhl.com/it-en/home/tracking.html;https://www.dhl.com/gb-en/home/tracking.html;https://www.dhl.com/jp-en/home/tracking.html;https://www.dhl.com/cn-en/home/tracking.html"
+      }
+    }
+  }, {
+    "formId" : "28689",
+    "formUuid" : "134c9d55-7027-3689-f8f4-ee6f949d82fa",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/28689/formDataV2_1797266238266_###LANGUAGE_CODE###.json",
+    "formWidth" : "450",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/28689/formData1797266238266_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/28689/formDataV2_1797266238266_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/28689/invitationData1781681434597_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "bottomRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "400",
+      "inviteWidth" : "700",
+      "skipInvitation" : "true",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/28689/invitationData1781681434597_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "kampyleTimeInSession" : {
+        "time" : "5"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "2.0"
+      },
+      "devicetypes" : [ "desktop" ]
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/mx-en/home/tracking.html;https://www.dhl.com/us-en/home/tracking.html;https://www.dhl.com/it-en/home/tracking.html;https://www.dhl.com/gb-en/home/tracking.html;https://www.dhl.com/jp-en/home/tracking.html;https://www.dhl.com/cn-en/home/tracking.html"
+      }
+    }
+  }, {
+    "formId" : "27179",
+    "formUuid" : "19bdf483-e0f7-f9c9-b78b-e5eec544354a",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27179/formDataV2_1797266325752_###LANGUAGE_CODE###.json",
+    "formWidth" : "350",
+    "formHeight" : "350",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/27179/formData1797266325752_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/27179/formDataV2_1797266325752_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/27179/invitationData1781681409254_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "centerRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "300",
+      "inviteWidth" : "600",
+      "skipInvitation" : "false",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27179/invitationData1781681409254_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "100.0"
+      },
+      "devicetypes" : [ "mobile", "tablet" ]
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/mx-en/home/dhl-for-business.html;https://www.dhl.com/de-en/home/dhl-for-business.html;https://www.dhl.com/us-en/home/request-a-business-account.html;https://www.dhl.com/mx-en/home/request-a-business-account.html;https://www.dhl.com/it-en/home/request-a-business-account.html;https://www.dhl.com/gb-en/home/dhl-for-business.html;https://www.dhl.com/cn-en/home/dhl-for-business.html;https://www.dhl.com/jp-en/home/dhl-for-business.html;https://www.dhl.com/es-en/home/dhl-for-business.html;https://www.dhl.com/fr-en/home/dhl-for-business.html"
+      }
+    }
+  }, {
+    "formId" : "27178",
+    "formUuid" : "1d4b7fd5-43fe-37c0-220b-0690e4524b52",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27178/formDataV2_1797266308162_###LANGUAGE_CODE###.json",
+    "formWidth" : "450",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/27178/formData1797266308162_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/27178/formDataV2_1797266308162_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/27178/invitationData1781683077806_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "bottomRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "400",
+      "inviteWidth" : "700",
+      "skipInvitation" : "true",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27178/invitationData1781683077806_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "100.0"
+      },
+      "devicetypes" : [ "desktop" ]
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/mx-en/home/dhl-for-business.html;https://www.dhl.com/de-en/home/dhl-for-business.html;https://www.dhl.com/us-en/home/request-a-business-account.html;https://www.dhl.com/mx-en/home/request-a-business-account.html;https://www.dhl.com/it-en/home/request-a-business-account.html;https://www.dhl.com/gb-en/home/dhl-for-business.html;https://www.dhl.com/cn-en/home/dhl-for-business.html;https://www.dhl.com/jp-en/home/dhl-for-business.html;https://www.dhl.com/es-en/home/dhl-for-business.html;https://www.dhl.com/fr-en/home/dhl-for-business.html"
+      }
+    }
+  }, {
+    "formId" : "27175",
+    "formUuid" : "b81fd685-6c41-b0f7-791f-fc8b415eea58",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27175/formDataV2_1797266255973_###LANGUAGE_CODE###.json",
+    "formWidth" : "350",
+    "formHeight" : "350",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/27175/formData1797266255973_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/27175/formDataV2_1797266255973_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/27175/invitationData1781681857083_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "centerRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "300",
+      "inviteWidth" : "600",
+      "skipInvitation" : "false",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27175/invitationData1781681857083_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "100.0"
+      },
+      "devicetypes" : [ "mobile", "tablet" ],
+      "kampyleTimeOnPage" : {
+        "time" : "5"
+      }
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/de-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/de-en/home/book-online.html;https://www.dhl.com/de-en/home/get-a-quote.html;https://www.dhl.com/ro-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/ro-en/home/book-online.html;https://www.dhl.com/ro-en/home/get-a-quote.html;https://www.dhl.com/ch-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/ch-en/home/book-online.html;https://www.dhl.com/ch-en/home/get-a-quote.html;https://www.dhl.com/us-en/home/get-a-quote.html;https://www.dhl.com/us-en/home/book-online.html;https://www.dhl.com/mx-en/home/get-a-quote.html;https://www.dhl.com/mx-en/home/book-online.html;https://www.dhl.com/cn-en/home/get-a-quote.html;https://www.dhl.com/cn-en/home/book-online.html;https://www.dhl.com/jp-en/home/get-a-quote.html;https://www.dhl.com/jp-en/home/book-online.html;https://www.dhl.com/es-en/home/get-a-quote.html;https://www.dhl.com/es-en/home/book-online.html;https://www.dhl.com/hr-en/home/get-a-quote.html;https://www.dhl.com/hr-en/home/book-online.html;https://www.dhl.com/no-en/home/get-a-quote.html;https://www.dhl.com/no-en/home/book-online.html;https://www.dhl.com/pl-en/home/get-a-quote.html;https://www.dhl.com/pl-en/home/book-online.html"
+      }
+    }
+  }, {
+    "formId" : "27174",
+    "formUuid" : "0cf938e5-adc3-2cac-2c77-17c9f079aa51",
+    "isCustomHtmlEnabled" : "false",
+    "urlVersion" : "V2",
+    "formHtmlUrl" : "https://resources.digital-cloud.medallia.eu/md-form/website/1.26.5/index.html",
+    "formDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27174/formDataV2_1797266274649_###LANGUAGE_CODE###.json",
+    "formWidth" : "450",
+    "formHeight" : "450",
+    "isFixedSize" : "false",
+    "isFullWidthEmbedded" : "null",
+    "designSettings" : {
+      "formBackgroundColor" : "",
+      "thankYouPageBackgroundColor" : ""
+    },
+    "formLocalizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : "false",
+      "customParam" : "null"
+    },
+    "formJsonRelativePath" : "wdceu/543161/forms/27174/formData1797266274649_###LANGUAGE_CODE###.json",
+    "formJsonV2RelativePath" : "wdceu/543161/forms/27174/formDataV2_1797266274649_###LANGUAGE_CODE###.json",
+    "inviteJsonRelativePath" : "wdceu/543161/forms/27174/invitationData1781681620156_###LANGUAGE_CODE###.json",
+    "availableLanguages" : [ "en" ],
+    "triggerAvailableLanguages" : [ "en" ],
+    "versionedResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4",
+    "functionFileUrl" : "",
+    "customParams" : [ 7847, 7914, 7873, 8239, 8240, 8295, 8972, 9991, 10329, 10330, 12257, 12263 ],
+    "formType" : "invitation",
+    "formDisplay" : {
+      "displayType" : "lightbox",
+      "displayDirection" : "bottomRight",
+      "isSelfHosted" : "",
+      "selfHostedUrl" : ""
+    },
+    "inviteData" : {
+      "inviteUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/2.63.4/react-invite-app-web.html",
+      "inviteHeight" : "400",
+      "inviteWidth" : "700",
+      "skipInvitation" : "true",
+      "invitationPosition" : "bottom",
+      "inviteDataUrl" : "https://resources.digital-cloud.medallia.eu/wdceu/543161/forms/27174/invitationData1781681620156_###LANGUAGE_CODE###.json"
+    },
+    "onSiteData" : {
+      "submitted" : {
+        "days" : "60"
+      },
+      "kampyleInvitePerSession" : {
+        "inviteOncePerSession" : "false"
+      },
+      "declined" : {
+        "days" : "30"
+      },
+      "kampyleInvitePercentageUsers" : {
+        "prec" : "100.0"
+      },
+      "devicetypes" : [ "desktop" ],
+      "kampyleTimeOnPage" : {
+        "time" : "5"
+      }
+    },
+    "urlRules" : {
+      "exclusionUrl" : {
+        "rule" : ""
+      },
+      "inclusionUrl" : {
+        "rule" : "https://www.dhl.com/de-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/de-en/home/book-online.html;https://www.dhl.com/de-en/home/get-a-quote.html;https://www.dhl.com/ro-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/ro-en/home/book-online.html;https://www.dhl.com/ro-en/home/get-a-quote.html;https://www.dhl.com/ch-en/home/get-a-quote/one-time-shipment-quote.html;https://www.dhl.com/ch-en/home/book-online.html;https://www.dhl.com/ch-en/home/get-a-quote.html;https://www.dhl.com/us-en/home/get-a-quote.html;https://www.dhl.com/us-en/home/book-online.html;https://www.dhl.com/mx-en/home/get-a-quote.html;https://www.dhl.com/mx-en/home/book-online.html;https://www.dhl.com/cn-en/home/get-a-quote.html;https://www.dhl.com/cn-en/home/book-online.html;https://www.dhl.com/jp-en/home/get-a-quote.html;https://www.dhl.com/jp-en/home/book-online.html;https://www.dhl.com/es-en/home/get-a-quote.html;https://www.dhl.com/es-en/home/book-online.html;https://www.dhl.com/hr-en/home/get-a-quote.html;https://www.dhl.com/hr-en/home/book-online.html;https://www.dhl.com/no-en/home/get-a-quote.html;https://www.dhl.com/no-en/home/book-online.html;https://www.dhl.com/pl-en/home/get-a-quote.html;https://www.dhl.com/pl-en/home/book-online.html"
+      }
+    }
+  } ],
+  "domainsConfiguration" : {
+    "allDomainsAllowed" : true
+  },
+  "integrations" : {
+    "recordedSessions" : [ {
+      "isEnabled" : [ {
+        "source" : "function",
+        "param" : "decibelInsight",
+        "paramValue" : null,
+        "predefinedArguments" : "getSessionId"
+      } ],
+      "parameters" : [ {
+        "source" : "function",
+        "param" : "decibelInsight",
+        "putIn" : "sessionId",
+        "predefinedArguments" : "getSessionId"
+      } ],
+      "integrationName" : "decibelInsight"
+    } ]
+  },
+  "usersnapEnvId" : "1fc1a340-3a87-4f05-963b-09a09c3ca825",
+  "usersnapOnpremWidgetLoaderPath" : "usersnap-widget/4.10.0/loader.js",
+  "propertyMessages" : {
+    "localizationSettings" : {
+      "defaultLanguage" : "en",
+      "useCustomParam" : false,
+      "customParam" : null
+    },
+    "messagesData" : {
+      "noJsonMessage" : {
+        "en" : {
+          "type" : "noJsonMessage",
+          "title" : "Oops",
+          "body" : "We can't collect your feedback at the moment",
+          "close" : "Close error modal"
+        }
+      }
+    }
+  },
+  "globalResourcesUrl" : "https://resources.digital-cloud.medallia.eu/liveApp/resources",
+  "submitUrlPrefix" : "https://feedback.digital-cloud.medallia.eu/",
+  "submitUrlSuffix" : "feedback/api/feedback/submit",
+  "analyticsSubmitEventsUrl" : "https://analytics-fe.digital-cloud.medallia.eu/api/web/events",
+  "mecIntegrationId" : "csi-medallia-eu-csi",
+  "submitUrlWithBackendUUID" : "https://feedback.digital-cloud.medallia.eu/feedback/api/v2/feedback/submit",
+  "textAreaLimit" : null,
+  "digitalUnitId" : "digital_543161",
+  "customParams" : [ {
+    "id" : 7847,
+    "unique_name" : "voc_id",
+    "type" : "Text",
+    "source" : "URL",
+    "source_name" : "voc_id",
+    "is_identifier" : false
+  }, {
+    "id" : 7914,
+    "unique_name" : "Current URL",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "document.location.href",
+    "is_identifier" : false
+  }, {
+    "id" : 7873,
+    "unique_name" : "Language Code",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "document.documentElement.lang",
+    "is_identifier" : false
+  }, {
+    "id" : 8239,
+    "unique_name" : "DHL.com Page | Page Name",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "_satellite.getVar(\"Page | Page Name\")",
+    "is_identifier" : false
+  }, {
+    "id" : 8240,
+    "unique_name" : "DHL.com PAGE NAME",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "_satellite.getVar(\"PAGE NAME\")",
+    "is_identifier" : false
+  }, {
+    "id" : 8295,
+    "unique_name" : "Datalayer: Page Name Legacy",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "window.dataLayer.page.pageInfo.pageNameLegacy",
+    "is_identifier" : false
+  }, {
+    "id" : 9207,
+    "unique_name" : "A/B Test Experience",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "_satellite.getVar(\"A/B Test Experience\")",
+    "is_identifier" : false
+  }, {
+    "id" : 8972,
+    "unique_name" : "GaQ: Quote Lane Rendered",
+    "type" : "Boolean",
+    "source" : "Var",
+    "source_name" : "window.digitalLayer.gaq.spotShipment.interactions.quoteLaneRendered",
+    "is_identifier" : false
+  }, {
+    "id" : 9991,
+    "unique_name" : "FS Step",
+    "type" : "Text",
+    "source" : "URL",
+    "source_name" : "fs-step",
+    "is_identifier" : false
+  }, {
+    "id" : 10329,
+    "unique_name" : "T&T: Most recent shipment status",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "window.dataLayer.TT.request.results[0].sets[0].response.status.statusCode",
+    "is_identifier" : false
+  }, {
+    "id" : 10330,
+    "unique_name" : "T&T: Most recent service provider (BU)",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "_satellite.getVar(\"Config|T&T(UTAPI)ServiceProvider\")",
+    "is_identifier" : false
+  }, {
+    "id" : 12257,
+    "unique_name" : "MDD-Trigger Campaign",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "window.mdd_trigger.campaign",
+    "is_identifier" : false
+  }, {
+    "id" : 12263,
+    "unique_name" : "Adobe ECID",
+    "type" : "Text",
+    "source" : "Var",
+    "source_name" : "window.s.marketingCloudVisitorID",
+    "is_identifier" : false
+  } ],
+  "digitalAnalyticsDynamicEventsList" : [ "nebula_page_view", "nebula_form_show", "nebula_invitation_show", "nebula_form_submitted", "nebula_form_submitted_auto", "nebula_invite_accepted", "nebula_after_http_post_request_on_error", "nebula_after_http_post_request_on_error_status_code", "nebula_after_http_post_request_on_timeout", "nebula_submitFeedbackFailed", "nebula_popup_blocked", "MDigital_Invalid_Origin", "nebula_feedbackUuidIsNull" ],
+  "modificationDate" : 1797499528954
+}

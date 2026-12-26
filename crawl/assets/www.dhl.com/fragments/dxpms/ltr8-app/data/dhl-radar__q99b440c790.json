@@ -1,0 +1,1269 @@
+{
+  "filterGroups": [
+    {
+      "groupKey": "focus_area",
+      "title": "Focus Areas",
+      "options": [
+        {
+          "filterName": "automation_and_efficiency",
+          "label": "Automation & Efficiency"
+        },
+        {
+          "filterName": "customer_experience",
+          "label": "Customer Experience"
+        },
+        {
+          "filterName": "health_safety_and_future_of_work",
+          "label": "Health, Safety & Future of Work"
+        },
+        {
+          "filterName": "physical_and_digital_security",
+          "label": "Physical & Digital Security"
+        },
+        {
+          "filterName": "environmental_sustainability",
+          "label": "Sustainability"
+        },
+        {
+          "filterName": "visibility_and_resiliance",
+          "label": "Visibility & Resilience"
+        }
+      ]
+    },
+    {
+      "groupKey": "trend_cluster",
+      "title": "Trend Clusters",
+      "options": [
+        {
+          "filterName": "artificial_intelligence",
+          "label": "Artificial Intelligence"
+        },
+        {
+          "filterName": "bionic_enhancements",
+          "label": "Bionic Enhancements"
+        },
+        {
+          "filterName": "digital_backbone",
+          "label": "Digital Backbone"
+        },
+        {
+          "filterName": "internet_of_things",
+          "label": "Internet of Things"
+        },
+        {
+          "filterName": "packaging_and_containers",
+          "label": "Packaging & Containers"
+        },
+        {
+          "filterName": "robotics",
+          "label": "Robotics"
+        }
+      ]
+    },
+    {
+      "groupKey": "sector",
+      "title": "Sectors",
+      "options": [
+        {
+          "filterName": "auto_mobility",
+          "label": "Auto-Mobility"
+        },
+        {
+          "filterName": "energy",
+          "label": "Energy"
+        },
+        {
+          "filterName": "engineering_and_manufacturing",
+          "label": "Aerospace & Industrial Technologies"
+        },
+        {
+          "filterName": "e_retail_and_fashion",
+          "label": "E-Retail & Fashion"
+        },
+        {
+          "filterName": "life_sciences_and_healthcare",
+          "label": "Life Sciences & Healthcare"
+        },
+        {
+          "filterName": "technology",
+          "label": "Technology"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "slug": "agentic-ai",
+      "jsonFile": "trends/agentic-ai.json",
+      "name": "Agentic AI",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 445.36,
+        "left": 1131.34
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "health_safety_and_future_of_work",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "digital_backbone"
+        ],
+        "sectors": [
+          "e_retail_and_fashion",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Agentic AI",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Agentic AI describes a class of systems built from autonomous, AI-enabled components that can independently perceive inputs, make decisions, plan and execute tasks, and act toward defined goals."
+      },
+      "dotSide": "left",
+      "impactScore": 9.2
+    },
+    {
+      "slug": "ai-analytics",
+      "jsonFile": "trends/ai-analytics.json",
+      "name": "AI Analytics",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 727.15,
+        "left": 1059.56
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "environmental_sustainability",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "digital_backbone",
+          "internet_of_things"
+        ],
+        "sectors": [
+          "auto_mobility",
+          "e_retail_and_fashion",
+          "energy",
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "AI Analytics",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of AI Analytics marks the shift from human-guided data exploration to machine-led discovery."
+      },
+      "dotSide": "left",
+      "impactScore": 4.0
+    },
+    {
+      "slug": "ai-commerce",
+      "jsonFile": "trends/ai-commerce.json",
+      "name": "AI Commerce",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 969.92,
+        "left": 616.67
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience"
+        ],
+        "trendClusters": [
+          "artificial_intelligence"
+        ],
+        "sectors": [
+          "e_retail_and_fashion"
+        ]
+      },
+      "popup": {
+        "trendName": "AI Commerce",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of AI Commerce integrates artificial intelligence (AI) across the entire commerce value chain to create human-in-the-loop shopping experiences that are efficient, predictive, and hyper-personalized."
+      },
+      "dotSide": "left",
+      "impactScore": 1.2
+    },
+    {
+      "slug": "ai-ethics",
+      "jsonFile": "trends/ai-ethics.json",
+      "name": "AI Ethics",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 671.89,
+        "left": 794.36
+      },
+      "filters": {
+        "focusAreas": [
+          "health_safety_and_future_of_work",
+          "physical_and_digital_security"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "digital_backbone"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "AI Ethics",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of AI Ethics represents the embedding of responsible design, deployment, and governance principles into artificial intelligence (AI) systems, ensuring alignment with evolving legal requirements and ethical norms. "
+      },
+      "dotSide": "left",
+      "impactScore": 4.3
+    },
+    {
+      "slug": "audio-ai",
+      "jsonFile": "trends/audio-ai.json",
+      "name": "Audio AI",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1303.54,
+        "left": 1176.99
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "health_safety_and_future_of_work",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "artificial_intelligence"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Audio AI",
+        "impact": "Low",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Audio AI is the branch of artificial intelligence (AI) focused on analyzing, synthesizing, and interpreting audio signals, whether produced by humans (e.g., voice recognition), machines (e.g., manufacturing equipment), or the surrounding environment."
+      },
+      "dotSide": "left",
+      "impactScore": -3.9
+    },
+    {
+      "slug": "augmented-workplaces",
+      "jsonFile": "trends/augmented-workplaces.json",
+      "name": "Augmented\r\nWorkplaces",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 783.33,
+        "left": 664.68
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "health_safety_and_future_of_work"
+        ],
+        "trendClusters": [
+          "bionic_enhancements"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Augmented Workplaces",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Augmented Workplaces represents work ecosystems where employees and advanced technologies interact synergistically."
+      },
+      "dotSide": "left",
+      "impactScore": 3.1
+    },
+    {
+      "slug": "bio-based-materials",
+      "jsonFile": "trends/bio-based-materials.json",
+      "name": "Bio-Based Materials",
+      "trendType": "technology",
+      "labelAlign": "left",
+      "position": {
+        "top": 1492.44,
+        "left": 1408.16
+      },
+      "filters": {
+        "focusAreas": [
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "packaging_and_containers"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Bio-Based Materials",
+        "impact": "Low",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Bio-Based Materials encompasses materials wholly or partly derived from biomass, including materials produced through bio-based synthesis processes."
+      },
+      "dotSide": "right",
+      "impactScore": -6.9
+    },
+    {
+      "slug": "circularity",
+      "jsonFile": "trends/circularity.json",
+      "name": "Circularity",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 400.21,
+        "left": 664.12
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "auto_mobility",
+          "e_retail_and_fashion",
+          "energy",
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Circularity",
+        "impact": "High",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Circularity seeks to prevent waste and pollution by designing products, materials, and the respective supply chains to retain value across their lifecycles."
+      },
+      "dotSide": "right",
+      "impactScore": 8.4
+    },
+    {
+      "slug": "compute-economy",
+      "jsonFile": "trends/compute-economy.json",
+      "name": "Compute Economy",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 1284.65,
+        "left": 576.08
+      },
+      "filters": {
+        "focusAreas": [
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "internet_of_things"
+        ],
+        "sectors": [
+          "energy",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Compute Economy",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Compute Economy reflects a shift towards an economic paradigm shaped by the rapid growth of artificial intelligence, in which computing power has become a critical input factor across industries."
+      },
+      "dotSide": "left",
+      "impactScore": -3.7
+    },
+    {
+      "slug": "computer-vision",
+      "jsonFile": "trends/computer-vision.json",
+      "name": "Computer\nVision",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 881.58,
+        "left": 1126.2
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "health_safety_and_future_of_work",
+          "physical_and_digital_security",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "robotics"
+        ],
+        "sectors": [
+          "auto_mobility"
+        ]
+      },
+      "popup": {
+        "trendName": "Computer Vision",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Computer Vision uses cameras and artificial intelligence (AI) algorithms to interpret images and video, enabling machines to identify objects, track movement, assess conditions, and generate predictions from visual data."
+      },
+      "dotSide": "left",
+      "impactScore": 2.1
+    },
+    {
+      "slug": "cybersecurity-2-0",
+      "jsonFile": "trends/cybersecurity-2-0.json",
+      "name": "Cybersecurity 2.0",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 587.9,
+        "left": 928.96
+      },
+      "filters": {
+        "focusAreas": [
+          "physical_and_digital_security",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "digital_backbone"
+        ],
+        "sectors": [
+          "e_retail_and_fashion",
+          "engineering_and_manufacturing",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Cybersecurity 2.0",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Cybersecurity 2.0 represents the next evolution of cyber resilience in logistics and supply chains, integrating digital and physical security to protect critical infrastructure assets across end-to-end logistics ecosystems."
+      },
+      "dotSide": "left",
+      "impactScore": 5.3
+    },
+    {
+      "slug": "decarbonization",
+      "jsonFile": "trends/decarbonization.json",
+      "name": "Decarbonization",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 721.35,
+        "left": 859.65
+      },
+      "filters": {
+        "focusAreas": [
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "auto_mobility",
+          "e_retail_and_fashion",
+          "energy",
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Decarbonization",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Decarbonization is the transformation of the global economy to achieve net-zero greenhouse gas (GHG) emissions."
+      },
+      "dotSide": "right",
+      "impactScore": 4.8
+    },
+    {
+      "slug": "digital-twins",
+      "jsonFile": "trends/digital-twins.json",
+      "name": "Digital Twins",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1040.38,
+        "left": 1547.93
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "digital_backbone",
+          "internet_of_things"
+        ],
+        "sectors": [
+          "auto_mobility",
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Digital Twins",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Digital Twins encompasses virtual models that accurately mirror the real-time conditions and behaviors of physical objects or processes."
+      },
+      "dotSide": "left",
+      "impactScore": -0.5
+    },
+    {
+      "slug": "employee-belonging",
+      "jsonFile": "trends/employee-belonging.json",
+      "name": "Employee\r\nBelonging",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 1155.87,
+        "left": 693.64
+      },
+      "filters": {
+        "focusAreas": [
+          "health_safety_and_future_of_work"
+        ],
+        "trendClusters": [],
+        "sectors": [
+          "life_sciences_and_healthcare"
+        ]
+      },
+      "popup": {
+        "trendName": "Employee Belonging",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Employee Belonging describes the emotional experience of being part of a team or organization."
+      },
+      "dotSide": "right",
+      "impactScore": -2.1
+    },
+    {
+      "slug": "esg-advocacy",
+      "jsonFile": "trends/esg-advocacy.json",
+      "name": "ESG Advocacy",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 771.58,
+        "left": 423.74
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "energy",
+          "life_sciences_and_healthcare"
+        ]
+      },
+      "popup": {
+        "trendName": "ESG Advocacy",
+        "impact": "Considerable",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Environmental, Social and Governance (ESG) Advocacy reflects growing stakeholder expectations that businesses take responsibility for their environmental impact, social obligations, and standards of corporate accountability and transparency."
+      },
+      "dotSide": "right",
+      "impactScore": 3.1
+    },
+    {
+      "slug": "exoskeletons",
+      "jsonFile": "trends/exoskeletons.json",
+      "name": "Exoskeletons",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1606.49,
+        "left": 1188.79
+      },
+      "filters": {
+        "focusAreas": [
+          "health_safety_and_future_of_work"
+        ],
+        "trendClusters": [
+          "bionic_enhancements"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Exoskeletons",
+        "impact": "Low",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Exoskeletons involves wearable devices designed to support or enhance human physical capabilities."
+      },
+      "dotSide": "left",
+      "impactScore": -8.7
+    },
+    {
+      "slug": "extended-reality",
+      "jsonFile": "trends/extended-reality.json",
+      "name": "Extended Reality",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1384.54,
+        "left": 1408.0
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "health_safety_and_future_of_work"
+        ],
+        "trendClusters": [
+          "bionic_enhancements"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Extended Reality",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Extended Reality (XR) encompasses three categories of immersive technology: augmented reality (AR), virtual reality (VR), and mixed reality (MR) – each delivering a distinct mode of interaction between the digital and the physical worlds."
+      },
+      "dotSide": "left",
+      "impactScore": -5.4
+    },
+    {
+      "slug": "gen-ai",
+      "jsonFile": "trends/gen-ai.json",
+      "name": "Generative AI",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1061.1,
+        "left": 1183.17
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "health_safety_and_future_of_work"
+        ],
+        "trendClusters": [
+          "artificial_intelligence",
+          "digital_backbone"
+        ],
+        "sectors": [
+          "energy"
+        ]
+      },
+      "popup": {
+        "trendName": "Generative AI",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Generative Artificial Intelligence (Gen AI) describes AI techniques that autonomously produce new content based on patterns learned from existing data."
+      },
+      "dotSide": "right",
+      "impactScore": -0.7
+    },
+    {
+      "slug": "green-urban-transformation",
+      "jsonFile": "trends/green-urban-transformation.json",
+      "name": "Green Urban\r\nTransformation",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 1084.53,
+        "left": 465.92
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "digital_backbone",
+          "internet_of_things"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Green Urban Transformation",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Green Urban Transformation describes the shift of urban spaces and cities toward digitally enabled, lower-emission, climate-resilient environments that support behavioral change and improve urban livability."
+      },
+      "dotSide": "right",
+      "impactScore": -0.9
+    },
+    {
+      "slug": "heavy-vehicle-electrification",
+      "jsonFile": "trends/heavy-vehicle-electrification.json",
+      "name": "Heavy Vehicle\nElectrification",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 390.4,
+        "left": 1357.42
+      },
+      "filters": {
+        "focusAreas": [
+          "environmental_sustainability"
+        ],
+        "trendClusters": [],
+        "sectors": [
+          "auto_mobility",
+          "engineering_and_manufacturing"
+        ]
+      },
+      "popup": {
+        "trendName": "Heavy Vehicle Electrification",
+        "impact": "High",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Heavy Vehicle Electrification comprises the adoption of battery‑electric, fuel‑cell electric, and hybrid propulsion systems particularly in heavy‑duty trucks, but also aircraft, trains, and waterborne vessels to decarbonize freight operations."
+      },
+      "dotSide": "left",
+      "impactScore": 8.6
+    },
+    {
+      "slug": "humanoids",
+      "jsonFile": "trends/humanoids.json",
+      "name": "Humanoids",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 718.3,
+        "left": 1739.75
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "physical_and_digital_security"
+        ],
+        "trendClusters": [
+          "robotics"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Humanoids",
+        "impact": "Considerable",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Humanoids refers to the development of mobile robots with human-like morphology, designed for general-purpose use in human-centric environments."
+      },
+      "dotSide": "right",
+      "impactScore": 5.9
+    },
+    {
+      "slug": "indoor-mobile-robots",
+      "jsonFile": "trends/indoor-mobile-robots.json",
+      "name": "Indoor\nMobile Robots",
+      "trendType": "technology",
+      "labelAlign": "left",
+      "position": {
+        "top": 846.22,
+        "left": 1057.9
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "health_safety_and_future_of_work",
+          "physical_and_digital_security"
+        ],
+        "trendClusters": [
+          "robotics"
+        ],
+        "sectors": [
+          "auto_mobility",
+          "e_retail_and_fashion",
+          "engineering_and_manufacturing"
+        ]
+      },
+      "popup": {
+        "trendName": "Indoor Mobile Robots",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Indoor Mobile Robots encompasses movable robots that transport and sort materials, goods, and inventory primarily inside facilities."
+      },
+      "dotSide": "right",
+      "impactScore": 2.1
+    },
+    {
+      "slug": "light-vehicle-electrification",
+      "jsonFile": "trends/light-vehicle-electrification.json",
+      "name": "Light Vehicle\r\nElectrification",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 980.82,
+        "left": 1118.88
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "environmental_sustainability"
+        ],
+        "trendClusters": [],
+        "sectors": [
+          "auto_mobility"
+        ]
+      },
+      "popup": {
+        "trendName": "Light Vehicle Electrification",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Light Vehicle Electrification describes the transition of manned and autonomous light-duty logistics vehicles from conventional powertrains to power-assisted or fully electric propulsion systems."
+      },
+      "dotSide": "left",
+      "impactScore": 0.8
+    },
+    {
+      "slug": "mass-personalization",
+      "jsonFile": "trends/mass-personalization.json",
+      "name": "Mass\r\nPersonalization",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 1127.77,
+        "left": 786.9
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience"
+        ],
+        "trendClusters": [
+          "artificial_intelligence"
+        ],
+        "sectors": [
+          "e_retail_and_fashion",
+          "life_sciences_and_healthcare"
+        ]
+      },
+      "popup": {
+        "trendName": "Mass Personalization",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Mass Personalization describes the delivery of highly personalized commercial experiences to individual customers at scale."
+      },
+      "dotSide": "left",
+      "impactScore": -1.8
+    },
+    {
+      "slug": "next-generation-connectivity",
+      "jsonFile": "trends/next-generation-connectivity.json",
+      "name": "Next-Generation\nConnectivity",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1094.73,
+        "left": 1313.86
+      },
+      "filters": {
+        "focusAreas": [
+          "physical_and_digital_security",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "digital_backbone",
+          "internet_of_things"
+        ],
+        "sectors": [
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Next-Gen Connectivity",
+        "impact": "Moderate",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Next-Generation Connectivity is the development and implementation of evolutionary communication and connectivity technologies and their supporting infrastructure."
+      },
+      "dotSide": "left",
+      "impactScore": -1.7
+    },
+    {
+      "slug": "next-generation-packaging",
+      "jsonFile": "trends/next-generation-packaging.json",
+      "name": "Next-Generation\nPackaging",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 929.62,
+        "left": 1434.78
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "environmental_sustainability",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "internet_of_things",
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "life_sciences_and_healthcare"
+        ]
+      },
+      "popup": {
+        "trendName": "Next-Gen Packaging",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Next-Generation Packaging refers to the evolving options for materials used for primary, secondary, and tertiary packaging as well as the technology added to this packaging."
+      },
+      "dotSide": "left",
+      "impactScore": 1.0
+    },
+    {
+      "slug": "outdoor-autonomous-vehicles",
+      "jsonFile": "trends/outdoor-autonomous-vehicles.json",
+      "name": "Outdoor Autonomous\nVehicles",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 621.35,
+        "left": 1371.58
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency"
+        ],
+        "trendClusters": [
+          "robotics"
+        ],
+        "sectors": [
+          "auto_mobility"
+        ]
+      },
+      "popup": {
+        "trendName": "Outdoor Autonomous Vehicles",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Outdoor Autonomous Vehicles (AVs) encompass the range of self-driving vehicles operating primarily on land and water, both within private property and on public rights of way."
+      },
+      "dotSide": "left",
+      "impactScore": 4.8
+    },
+    {
+      "slug": "remote-operations",
+      "jsonFile": "trends/remote-operations.json",
+      "name": "Remote Operations",
+      "trendType": "technology",
+      "labelAlign": "left",
+      "position": {
+        "top": 1397.75,
+        "left": 1279.75
+      },
+      "filters": {
+        "focusAreas": [
+          "health_safety_and_future_of_work",
+          "physical_and_digital_security",
+          "environmental_sustainability"
+        ],
+        "trendClusters": [
+          "bionic_enhancements",
+          "robotics"
+        ],
+        "sectors": [
+          "energy",
+          "engineering_and_manufacturing"
+        ]
+      },
+      "popup": {
+        "trendName": "Remote Operations",
+        "impact": "Low",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Remote Operations refers to the control and management of machinery, vehicles, and other devices or systems by operators from a distance, without their physical presence at the asset."
+      },
+      "dotSide": "right",
+      "impactScore": -5.0
+    },
+    {
+      "slug": "renewable-energy-infrastructure",
+      "jsonFile": "trends/renewable-energy-infrastructure.json",
+      "name": "Renewable Energy\r\nInfrastructure",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 498.25,
+        "left": 1264.84
+      },
+      "filters": {
+        "focusAreas": [
+          "physical_and_digital_security",
+          "environmental_sustainability",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "internet_of_things"
+        ],
+        "sectors": [
+          "energy"
+        ]
+      },
+      "popup": {
+        "trendName": "Renewable Energy Infrastructure",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Renewable Energy Infrastructure represents the movement toward developing sufficient and reliable networks for the efficient generation, transmission, distribution, and storage of energy from solar, wind, geothermal sources, hydropower, ocean power, biomass, and hydrogen from renewable processes."
+      },
+      "dotSide": "left",
+      "impactScore": 6.8
+    },
+    {
+      "slug": "smart-printables",
+      "jsonFile": "trends/smart-printables.json",
+      "name": "Smart Printables",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 820.47,
+        "left": 1230.77
+      },
+      "filters": {
+        "focusAreas": [
+          "customer_experience",
+          "physical_and_digital_security",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "internet_of_things",
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "e_retail_and_fashion"
+        ]
+      },
+      "popup": {
+        "trendName": "Smart Printables",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Smart Printables reflects the emergence of a new generation of smart labels that can be attached to any product, shipment, or asset."
+      },
+      "dotSide": "left",
+      "impactScore": 3.1
+    },
+    {
+      "slug": "smartification",
+      "jsonFile": "trends/smartification.json",
+      "name": "Smartification",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 886.05,
+        "left": 731.9
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "physical_and_digital_security",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "internet_of_things",
+          "packaging_and_containers"
+        ],
+        "sectors": [
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Smartification",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Smartification describes the production of connected devices or retrofitting analog assets with sensor and communication technology."
+      },
+      "dotSide": "right",
+      "impactScore": 2.2
+    },
+    {
+      "slug": "space-economy",
+      "jsonFile": "trends/space-economy.json",
+      "name": "Space Economy",
+      "trendType": "social-and-business",
+      "labelAlign": "right",
+      "position": {
+        "top": 1526.87,
+        "left": 667.36
+      },
+      "filters": {
+        "focusAreas": [
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [
+          "internet_of_things"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Space Economy",
+        "impact": "Low",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Space Economy refers to all activities surrounding the exploration, understanding, utilization, and administration of space for various purposes, including science, telecommunications, resource extraction, manufacturing, and tourism."
+      },
+      "dotSide": "left",
+      "impactScore": -7.1
+    },
+    {
+      "slug": "stationary-robotics",
+      "jsonFile": "trends/stationary-robotics.json",
+      "name": "Stationary Robotics",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 870.58,
+        "left": 1325.02
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency"
+        ],
+        "trendClusters": [
+          "robotics"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Stationary Robotics",
+        "impact": "Considerable",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Stationary Robotics encompasses all robots that perform value-adding tasks from a fixed location."
+      },
+      "dotSide": "left",
+      "impactScore": 2.0
+    },
+    {
+      "slug": "supply-chain-diversification",
+      "jsonFile": "trends/supply-chain-diversification.json",
+      "name": "Supply Chain\nDiversification",
+      "trendType": "social-and-business",
+      "labelAlign": "left",
+      "position": {
+        "top": 561.31,
+        "left": 859.52
+      },
+      "filters": {
+        "focusAreas": [
+          "environmental_sustainability",
+          "visibility_and_resiliance"
+        ],
+        "trendClusters": [],
+        "sectors": [
+          "auto_mobility",
+          "e_retail_and_fashion",
+          "engineering_and_manufacturing",
+          "life_sciences_and_healthcare",
+          "technology"
+        ]
+      },
+      "popup": {
+        "trendName": "Supply Chain Diversification",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Supply Chain Diversification describes a proactive strategy that embeds multiple forms of redundancy and optionality across the supply chain network."
+      },
+      "dotSide": "right",
+      "impactScore": 6.9
+    },
+    {
+      "slug": "sustainable-fuels",
+      "jsonFile": "trends/sustainable-fuels.json",
+      "name": "Sustainable Fuels",
+      "trendType": "technology",
+      "labelAlign": "left",
+      "position": {
+        "top": 511.85,
+        "left": 1070.82
+      },
+      "filters": {
+        "focusAreas": [
+          "environmental_sustainability"
+        ],
+        "trendClusters": [],
+        "sectors": [
+          "energy"
+        ]
+      },
+      "popup": {
+        "trendName": "Sustainable Fuels",
+        "impact": "High",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Sustainable Fuels represents the trend toward using alternative fuels that may deliver lower lifecycle greenhouse gas emissions than conventional fossil fuels, depending on the feedstock, production pathway, energy source and end use. "
+      },
+      "dotSide": "right",
+      "impactScore": 8.0
+    },
+    {
+      "slug": "unmanned-aerial-systems",
+      "jsonFile": "trends/unmanned-aerial-systems.json",
+      "name": "Unmanned\nAerial Systems",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 794.43,
+        "left": 1594.31
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "customer_experience",
+          "physical_and_digital_security"
+        ],
+        "trendClusters": [
+          "robotics"
+        ],
+        "sectors": [
+          "energy"
+        ]
+      },
+      "popup": {
+        "trendName": "Unmanned Aerial Systems",
+        "impact": "Considerable",
+        "adoption": "5 - 10 Years",
+        "excerts-long": "The trend of Unmanned Aerial Systems (UAS) encompasses drones, airships, helicopters, and other aircraft without a human pilot or crew on board."
+      },
+      "dotSide": "left",
+      "impactScore": 3.4
+    },
+    {
+      "slug": "wearable-sensors",
+      "jsonFile": "trends/wearable-sensors.json",
+      "name": "Wearable Sensors",
+      "trendType": "technology",
+      "labelAlign": "right",
+      "position": {
+        "top": 1211.48,
+        "left": 1108.78
+      },
+      "filters": {
+        "focusAreas": [
+          "automation_and_efficiency",
+          "health_safety_and_future_of_work",
+          "physical_and_digital_security"
+        ],
+        "trendClusters": [
+          "bionic_enhancements",
+          "internet_of_things"
+        ],
+        "sectors": []
+      },
+      "popup": {
+        "trendName": "Wearable Sensors",
+        "impact": "Low",
+        "adoption": "< 5 Years",
+        "excerts-long": "The trend of Wearable Sensors describes sensor-equipped devices worn on the body to capture movement, behavior, and work-related conditions."
+      },
+      "dotSide": "left",
+      "impactScore": -2.7
+    }
+  ]
+}

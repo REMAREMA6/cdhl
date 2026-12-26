@@ -1,0 +1,4370 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T08:19:47.606Z",
+  "base": "https://www.dhl.com",
+  "source": "site/",
+  "stats": {
+    "htmlFiles": 1409,
+    "matchedFiles": 380,
+    "skippedDotPath": 105,
+    "skippedAssetTree": 713,
+    "skippedExtArtifact": 32,
+    "skippedNotHtml": 0,
+    "skippedPlaceholder": 177,
+    "skipped404": 2
+  },
+  "totals": {
+    "routes": 331,
+    "locales": 152
+  },
+  "routes": [
+    {
+      "route": "/fr-en/home.html",
+      "url": "https://www.dhl.com/fr-en/home.html",
+      "locale": "fr-en",
+      "priority": 0,
+      "interactions": [
+        "homepage-nav"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home.html",
+        "fr-en/home.html",
+        "index.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/book-online.html",
+      "url": "https://www.dhl.com/fr-en/home/book-online.html",
+      "locale": "fr-en",
+      "priority": 0,
+      "interactions": [
+        "book-online-widget"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/book-online.html",
+        "fr-en/home/book-online.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/request-a-business-account.html",
+      "url": "https://www.dhl.com/fr-en/home/request-a-business-account.html",
+      "locale": "fr-en",
+      "priority": 0,
+      "interactions": [
+        "business-account-form"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/request-a-business-account.html",
+        "fr-en/home/dhl-for-business.html",
+        "fr-en/home/request-a-business-account.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/tracking.html",
+      "url": "https://www.dhl.com/fr-en/home/tracking.html",
+      "locale": "fr-en",
+      "priority": 0,
+      "interactions": [
+        "tracking-lookup"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/tracking.html",
+        "fr-en/home/tracking.html"
+      ]
+    },
+    {
+      "route": "/ae-ar/home.html",
+      "url": "https://www.dhl.com/ae-ar/home.html",
+      "locale": "ae-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ae-ar/home.html"
+      ]
+    },
+    {
+      "route": "/af-en/home.html",
+      "url": "https://www.dhl.com/af-en/home.html",
+      "locale": "af-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "af-en/home.html"
+      ]
+    },
+    {
+      "route": "/al-en/home.html",
+      "url": "https://www.dhl.com/al-en/home.html",
+      "locale": "al-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "al-en/home.html"
+      ]
+    },
+    {
+      "route": "/ao-pt/home.html",
+      "url": "https://www.dhl.com/ao-pt/home.html",
+      "locale": "ao-pt",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ao-pt/home.html"
+      ]
+    },
+    {
+      "route": "/ar-es/home.html",
+      "url": "https://www.dhl.com/ar-es/home.html",
+      "locale": "ar-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ar-es/home.html"
+      ]
+    },
+    {
+      "route": "/at-de/home.html",
+      "url": "https://www.dhl.com/at-de/home.html",
+      "locale": "at-de",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "at-de/home.html"
+      ]
+    },
+    {
+      "route": "/au-en/home.html",
+      "url": "https://www.dhl.com/au-en/home.html",
+      "locale": "au-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "au-en/home.html"
+      ]
+    },
+    {
+      "route": "/ba-en/home.html",
+      "url": "https://www.dhl.com/ba-en/home.html",
+      "locale": "ba-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ba-en/home.html"
+      ]
+    },
+    {
+      "route": "/bb-en/home.html",
+      "url": "https://www.dhl.com/bb-en/home.html",
+      "locale": "bb-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bb-en/home.html"
+      ]
+    },
+    {
+      "route": "/bd-en/home.html",
+      "url": "https://www.dhl.com/bd-en/home.html",
+      "locale": "bd-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bd-en/home.html"
+      ]
+    },
+    {
+      "route": "/be-en/home.html",
+      "url": "https://www.dhl.com/be-en/home.html",
+      "locale": "be-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "be-en/home.html"
+      ]
+    },
+    {
+      "route": "/bg-bg/home.html",
+      "url": "https://www.dhl.com/bg-bg/home.html",
+      "locale": "bg-bg",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bg-bg/home.html"
+      ]
+    },
+    {
+      "route": "/bh-en/home.html",
+      "url": "https://www.dhl.com/bh-en/home.html",
+      "locale": "bh-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bh-en/home.html"
+      ]
+    },
+    {
+      "route": "/bj-fr/home.html",
+      "url": "https://www.dhl.com/bj-fr/home.html",
+      "locale": "bj-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bj-fr/home.html"
+      ]
+    },
+    {
+      "route": "/bm-en/home.html",
+      "url": "https://www.dhl.com/bm-en/home.html",
+      "locale": "bm-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bm-en/home.html"
+      ]
+    },
+    {
+      "route": "/bn-en/home.html",
+      "url": "https://www.dhl.com/bn-en/home.html",
+      "locale": "bn-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bn-en/home.html"
+      ]
+    },
+    {
+      "route": "/bo-es/home.html",
+      "url": "https://www.dhl.com/bo-es/home.html",
+      "locale": "bo-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bo-es/home.html"
+      ]
+    },
+    {
+      "route": "/br-pt/home.html",
+      "url": "https://www.dhl.com/br-pt/home.html",
+      "locale": "br-pt",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "br-pt/home.html"
+      ]
+    },
+    {
+      "route": "/bs-en/home.html",
+      "url": "https://www.dhl.com/bs-en/home.html",
+      "locale": "bs-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bs-en/home.html"
+      ]
+    },
+    {
+      "route": "/bt-en/home.html",
+      "url": "https://www.dhl.com/bt-en/home.html",
+      "locale": "bt-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bt-en/home.html"
+      ]
+    },
+    {
+      "route": "/bw-en/home.html",
+      "url": "https://www.dhl.com/bw-en/home.html",
+      "locale": "bw-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bw-en/home.html"
+      ]
+    },
+    {
+      "route": "/bz-es/home.html",
+      "url": "https://www.dhl.com/bz-es/home.html",
+      "locale": "bz-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "bz-es/home.html"
+      ]
+    },
+    {
+      "route": "/ca-en/home.html",
+      "url": "https://www.dhl.com/ca-en/home.html",
+      "locale": "ca-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ca-en/home.html"
+      ]
+    },
+    {
+      "route": "/cd-fr/home.html",
+      "url": "https://www.dhl.com/cd-fr/home.html",
+      "locale": "cd-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cd-fr/home.html"
+      ]
+    },
+    {
+      "route": "/cg-fr/home.html",
+      "url": "https://www.dhl.com/cg-fr/home.html",
+      "locale": "cg-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cg-fr/home.html"
+      ]
+    },
+    {
+      "route": "/ch-de/home.html",
+      "url": "https://www.dhl.com/ch-de/home.html",
+      "locale": "ch-de",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ch-de/home.html"
+      ]
+    },
+    {
+      "route": "/ci-fr/home.html",
+      "url": "https://www.dhl.com/ci-fr/home.html",
+      "locale": "ci-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ci-fr/home.html"
+      ]
+    },
+    {
+      "route": "/cl-es/home.html",
+      "url": "https://www.dhl.com/cl-es/home.html",
+      "locale": "cl-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cl-es/home.html"
+      ]
+    },
+    {
+      "route": "/cm-fr/home.html",
+      "url": "https://www.dhl.com/cm-fr/home.html",
+      "locale": "cm-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cm-fr/home.html"
+      ]
+    },
+    {
+      "route": "/cn-zh/home.html",
+      "url": "https://www.dhl.com/cn-zh/home.html",
+      "locale": "cn-zh",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cn-zh/home.html"
+      ]
+    },
+    {
+      "route": "/co-es/home.html",
+      "url": "https://www.dhl.com/co-es/home.html",
+      "locale": "co-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "co-es/home.html"
+      ]
+    },
+    {
+      "route": "/cr-es/home.html",
+      "url": "https://www.dhl.com/cr-es/home.html",
+      "locale": "cr-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cr-es/home.html"
+      ]
+    },
+    {
+      "route": "/cw-en/home.html",
+      "url": "https://www.dhl.com/cw-en/home.html",
+      "locale": "cw-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cw-en/home.html"
+      ]
+    },
+    {
+      "route": "/cy-en/home.html",
+      "url": "https://www.dhl.com/cy-en/home.html",
+      "locale": "cy-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cy-en/home.html"
+      ]
+    },
+    {
+      "route": "/cz-cs/home.html",
+      "url": "https://www.dhl.com/cz-cs/home.html",
+      "locale": "cz-cs",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "cz-cs/home.html"
+      ]
+    },
+    {
+      "route": "/de-de/home.html",
+      "url": "https://www.dhl.com/de-de/home.html",
+      "locale": "de-de",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "de-de/home.html"
+      ]
+    },
+    {
+      "route": "/dk-da/home.html",
+      "url": "https://www.dhl.com/dk-da/home.html",
+      "locale": "dk-da",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "dk-da/home.html"
+      ]
+    },
+    {
+      "route": "/do-es/home.html",
+      "url": "https://www.dhl.com/do-es/home.html",
+      "locale": "do-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "do-es/home.html"
+      ]
+    },
+    {
+      "route": "/dz-fr/home.html",
+      "url": "https://www.dhl.com/dz-fr/home.html",
+      "locale": "dz-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "dz-fr/home.html"
+      ]
+    },
+    {
+      "route": "/ec-es/home.html",
+      "url": "https://www.dhl.com/ec-es/home.html",
+      "locale": "ec-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ec-es/home.html"
+      ]
+    },
+    {
+      "route": "/ee-et/home.html",
+      "url": "https://www.dhl.com/ee-et/home.html",
+      "locale": "ee-et",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ee-et/home.html"
+      ]
+    },
+    {
+      "route": "/eg-en/home.html",
+      "url": "https://www.dhl.com/eg-en/home.html",
+      "locale": "eg-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "eg-en/home.html"
+      ]
+    },
+    {
+      "route": "/es-es/home.html",
+      "url": "https://www.dhl.com/es-es/home.html",
+      "locale": "es-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "es-es/home.html"
+      ]
+    },
+    {
+      "route": "/et-en/home.html",
+      "url": "https://www.dhl.com/et-en/home.html",
+      "locale": "et-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "et-en/home.html"
+      ]
+    },
+    {
+      "route": "/fi-fi/home.html",
+      "url": "https://www.dhl.com/fi-fi/home.html",
+      "locale": "fi-fi",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fi-fi/home.html"
+      ]
+    },
+    {
+      "route": "/fj-en/home.html",
+      "url": "https://www.dhl.com/fj-en/home.html",
+      "locale": "fj-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fj-en/home.html"
+      ]
+    },
+    {
+      "route": "/fr-fr/home.html",
+      "url": "https://www.dhl.com/fr-fr/home.html",
+      "locale": "fr-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-fr/home.html"
+      ]
+    },
+    {
+      "route": "/ga-fr/home.html",
+      "url": "https://www.dhl.com/ga-fr/home.html",
+      "locale": "ga-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ga-fr/home.html"
+      ]
+    },
+    {
+      "route": "/gb-en/home.html",
+      "url": "https://www.dhl.com/gb-en/home.html",
+      "locale": "gb-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gb-en/home.html"
+      ]
+    },
+    {
+      "route": "/ge-en/home.html",
+      "url": "https://www.dhl.com/ge-en/home.html",
+      "locale": "ge-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ge-en/home.html"
+      ]
+    },
+    {
+      "route": "/gf-fr/home.html",
+      "url": "https://www.dhl.com/gf-fr/home.html",
+      "locale": "gf-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gf-fr/home.html"
+      ]
+    },
+    {
+      "route": "/gh-en/home.html",
+      "url": "https://www.dhl.com/gh-en/home.html",
+      "locale": "gh-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gh-en/home.html"
+      ]
+    },
+    {
+      "route": "/gm-en/home.html",
+      "url": "https://www.dhl.com/gm-en/home.html",
+      "locale": "gm-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gm-en/home.html"
+      ]
+    },
+    {
+      "route": "/gp-fr/home.html",
+      "url": "https://www.dhl.com/gp-fr/home.html",
+      "locale": "gp-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gp-fr/home.html"
+      ]
+    },
+    {
+      "route": "/gq-es/home.html",
+      "url": "https://www.dhl.com/gq-es/home.html",
+      "locale": "gq-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gq-es/home.html"
+      ]
+    },
+    {
+      "route": "/gr-el/home.html",
+      "url": "https://www.dhl.com/gr-el/home.html",
+      "locale": "gr-el",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gr-el/home.html"
+      ]
+    },
+    {
+      "route": "/gt-es/home.html",
+      "url": "https://www.dhl.com/gt-es/home.html",
+      "locale": "gt-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "gt-es/home.html"
+      ]
+    },
+    {
+      "route": "/hk-en/home.html",
+      "url": "https://www.dhl.com/hk-en/home.html",
+      "locale": "hk-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "hk-en/home.html"
+      ]
+    },
+    {
+      "route": "/hn-es/home.html",
+      "url": "https://www.dhl.com/hn-es/home.html",
+      "locale": "hn-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "hn-es/home.html"
+      ]
+    },
+    {
+      "route": "/hr-hr/home.html",
+      "url": "https://www.dhl.com/hr-hr/home.html",
+      "locale": "hr-hr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "hr-hr/home.html"
+      ]
+    },
+    {
+      "route": "/ht-fr/home.html",
+      "url": "https://www.dhl.com/ht-fr/home.html",
+      "locale": "ht-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ht-fr/home.html"
+      ]
+    },
+    {
+      "route": "/hu-hu/home.html",
+      "url": "https://www.dhl.com/hu-hu/home.html",
+      "locale": "hu-hu",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "hu-hu/home.html"
+      ]
+    },
+    {
+      "route": "/id-en/home.html",
+      "url": "https://www.dhl.com/id-en/home.html",
+      "locale": "id-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "id-en/home.html"
+      ]
+    },
+    {
+      "route": "/ie-en/home.html",
+      "url": "https://www.dhl.com/ie-en/home.html",
+      "locale": "ie-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ie-en/home.html"
+      ]
+    },
+    {
+      "route": "/il-he/home.html",
+      "url": "https://www.dhl.com/il-he/home.html",
+      "locale": "il-he",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "il-he/home.html"
+      ]
+    },
+    {
+      "route": "/in-en/home.html",
+      "url": "https://www.dhl.com/in-en/home.html",
+      "locale": "in-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "in-en/home.html"
+      ]
+    },
+    {
+      "route": "/iq-ar/home.html",
+      "url": "https://www.dhl.com/iq-ar/home.html",
+      "locale": "iq-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "iq-ar/home.html"
+      ]
+    },
+    {
+      "route": "/ir-en/home.html",
+      "url": "https://www.dhl.com/ir-en/home.html",
+      "locale": "ir-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ir-en/home.html"
+      ]
+    },
+    {
+      "route": "/is-en/home.html",
+      "url": "https://www.dhl.com/is-en/home.html",
+      "locale": "is-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "is-en/home.html"
+      ]
+    },
+    {
+      "route": "/it-it/home.html",
+      "url": "https://www.dhl.com/it-it/home.html",
+      "locale": "it-it",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "it-it/home.html"
+      ]
+    },
+    {
+      "route": "/jm-en/home.html",
+      "url": "https://www.dhl.com/jm-en/home.html",
+      "locale": "jm-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "jm-en/home.html"
+      ]
+    },
+    {
+      "route": "/jo-ar/home.html",
+      "url": "https://www.dhl.com/jo-ar/home.html",
+      "locale": "jo-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "jo-ar/home.html"
+      ]
+    },
+    {
+      "route": "/jp-ja/home.html",
+      "url": "https://www.dhl.com/jp-ja/home.html",
+      "locale": "jp-ja",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "jp-ja/home.html"
+      ]
+    },
+    {
+      "route": "/ke-en/home.html",
+      "url": "https://www.dhl.com/ke-en/home.html",
+      "locale": "ke-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ke-en/home.html"
+      ]
+    },
+    {
+      "route": "/kh-en/home.html",
+      "url": "https://www.dhl.com/kh-en/home.html",
+      "locale": "kh-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "kh-en/home.html"
+      ]
+    },
+    {
+      "route": "/kr-ko/home.html",
+      "url": "https://www.dhl.com/kr-ko/home.html",
+      "locale": "kr-ko",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "kr-ko/home.html"
+      ]
+    },
+    {
+      "route": "/kw-ar/home.html",
+      "url": "https://www.dhl.com/kw-ar/home.html",
+      "locale": "kw-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "kw-ar/home.html"
+      ]
+    },
+    {
+      "route": "/ky-en/home.html",
+      "url": "https://www.dhl.com/ky-en/home.html",
+      "locale": "ky-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ky-en/home.html"
+      ]
+    },
+    {
+      "route": "/kz-ru/home.html",
+      "url": "https://www.dhl.com/kz-ru/home.html",
+      "locale": "kz-ru",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "kz-ru/home.html"
+      ]
+    },
+    {
+      "route": "/la-en/home.html",
+      "url": "https://www.dhl.com/la-en/home.html",
+      "locale": "la-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "la-en/home.html"
+      ]
+    },
+    {
+      "route": "/lb-ar/home.html",
+      "url": "https://www.dhl.com/lb-ar/home.html",
+      "locale": "lb-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "lb-ar/home.html"
+      ]
+    },
+    {
+      "route": "/lk-en/home.html",
+      "url": "https://www.dhl.com/lk-en/home.html",
+      "locale": "lk-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "lk-en/home.html"
+      ]
+    },
+    {
+      "route": "/ls-en/home.html",
+      "url": "https://www.dhl.com/ls-en/home.html",
+      "locale": "ls-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ls-en/home.html"
+      ]
+    },
+    {
+      "route": "/lt-lt/home.html",
+      "url": "https://www.dhl.com/lt-lt/home.html",
+      "locale": "lt-lt",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "lt-lt/home.html"
+      ]
+    },
+    {
+      "route": "/lu-en/home.html",
+      "url": "https://www.dhl.com/lu-en/home.html",
+      "locale": "lu-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "lu-en/home.html"
+      ]
+    },
+    {
+      "route": "/lv-lv/home.html",
+      "url": "https://www.dhl.com/lv-lv/home.html",
+      "locale": "lv-lv",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "lv-lv/home.html"
+      ]
+    },
+    {
+      "route": "/ma-fr/home.html",
+      "url": "https://www.dhl.com/ma-fr/home.html",
+      "locale": "ma-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ma-fr/home.html"
+      ]
+    },
+    {
+      "route": "/mg-fr/home.html",
+      "url": "https://www.dhl.com/mg-fr/home.html",
+      "locale": "mg-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mg-fr/home.html"
+      ]
+    },
+    {
+      "route": "/mk-en/home.html",
+      "url": "https://www.dhl.com/mk-en/home.html",
+      "locale": "mk-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mk-en/home.html"
+      ]
+    },
+    {
+      "route": "/ml-fr/home.html",
+      "url": "https://www.dhl.com/ml-fr/home.html",
+      "locale": "ml-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ml-fr/home.html"
+      ]
+    },
+    {
+      "route": "/mm-en/home.html",
+      "url": "https://www.dhl.com/mm-en/home.html",
+      "locale": "mm-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mm-en/home.html"
+      ]
+    },
+    {
+      "route": "/mn-en/home.html",
+      "url": "https://www.dhl.com/mn-en/home.html",
+      "locale": "mn-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mn-en/home.html"
+      ]
+    },
+    {
+      "route": "/mo-en/home.html",
+      "url": "https://www.dhl.com/mo-en/home.html",
+      "locale": "mo-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mo-en/home.html"
+      ]
+    },
+    {
+      "route": "/mq-fr/home.html",
+      "url": "https://www.dhl.com/mq-fr/home.html",
+      "locale": "mq-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mq-fr/home.html"
+      ]
+    },
+    {
+      "route": "/mt-en/home.html",
+      "url": "https://www.dhl.com/mt-en/home.html",
+      "locale": "mt-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mt-en/home.html"
+      ]
+    },
+    {
+      "route": "/mu-en/home.html",
+      "url": "https://www.dhl.com/mu-en/home.html",
+      "locale": "mu-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mu-en/home.html"
+      ]
+    },
+    {
+      "route": "/mv-en/home.html",
+      "url": "https://www.dhl.com/mv-en/home.html",
+      "locale": "mv-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mv-en/home.html"
+      ]
+    },
+    {
+      "route": "/mw-en/home.html",
+      "url": "https://www.dhl.com/mw-en/home.html",
+      "locale": "mw-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mw-en/home.html"
+      ]
+    },
+    {
+      "route": "/mx-es/home.html",
+      "url": "https://www.dhl.com/mx-es/home.html",
+      "locale": "mx-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mx-es/home.html"
+      ]
+    },
+    {
+      "route": "/my-en/home.html",
+      "url": "https://www.dhl.com/my-en/home.html",
+      "locale": "my-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "my-en/home.html"
+      ]
+    },
+    {
+      "route": "/mz-pt/home.html",
+      "url": "https://www.dhl.com/mz-pt/home.html",
+      "locale": "mz-pt",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "mz-pt/home.html"
+      ]
+    },
+    {
+      "route": "/na-en/home.html",
+      "url": "https://www.dhl.com/na-en/home.html",
+      "locale": "na-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "na-en/home.html"
+      ]
+    },
+    {
+      "route": "/ng-en/home.html",
+      "url": "https://www.dhl.com/ng-en/home.html",
+      "locale": "ng-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ng-en/home.html"
+      ]
+    },
+    {
+      "route": "/ni-es/home.html",
+      "url": "https://www.dhl.com/ni-es/home.html",
+      "locale": "ni-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ni-es/home.html"
+      ]
+    },
+    {
+      "route": "/nl-nl/home.html",
+      "url": "https://www.dhl.com/nl-nl/home.html",
+      "locale": "nl-nl",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "nl-nl/home.html"
+      ]
+    },
+    {
+      "route": "/no-no/home.html",
+      "url": "https://www.dhl.com/no-no/home.html",
+      "locale": "no-no",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "no-no/home.html"
+      ]
+    },
+    {
+      "route": "/np-en/home.html",
+      "url": "https://www.dhl.com/np-en/home.html",
+      "locale": "np-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "np-en/home.html"
+      ]
+    },
+    {
+      "route": "/nz-en/home.html",
+      "url": "https://www.dhl.com/nz-en/home.html",
+      "locale": "nz-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "nz-en/home.html"
+      ]
+    },
+    {
+      "route": "/om-ar/home.html",
+      "url": "https://www.dhl.com/om-ar/home.html",
+      "locale": "om-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "om-ar/home.html"
+      ]
+    },
+    {
+      "route": "/pa-es/home.html",
+      "url": "https://www.dhl.com/pa-es/home.html",
+      "locale": "pa-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pa-es/home.html"
+      ]
+    },
+    {
+      "route": "/pe-es/home.html",
+      "url": "https://www.dhl.com/pe-es/home.html",
+      "locale": "pe-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pe-es/home.html"
+      ]
+    },
+    {
+      "route": "/pg-en/home.html",
+      "url": "https://www.dhl.com/pg-en/home.html",
+      "locale": "pg-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pg-en/home.html"
+      ]
+    },
+    {
+      "route": "/ph-en/home.html",
+      "url": "https://www.dhl.com/ph-en/home.html",
+      "locale": "ph-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ph-en/home.html"
+      ]
+    },
+    {
+      "route": "/pk-en/home.html",
+      "url": "https://www.dhl.com/pk-en/home.html",
+      "locale": "pk-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pk-en/home.html"
+      ]
+    },
+    {
+      "route": "/pl-pl/home.html",
+      "url": "https://www.dhl.com/pl-pl/home.html",
+      "locale": "pl-pl",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pl-pl/home.html"
+      ]
+    },
+    {
+      "route": "/pt-pt/home.html",
+      "url": "https://www.dhl.com/pt-pt/home.html",
+      "locale": "pt-pt",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "pt-pt/home.html"
+      ]
+    },
+    {
+      "route": "/py-es/home.html",
+      "url": "https://www.dhl.com/py-es/home.html",
+      "locale": "py-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "py-es/home.html"
+      ]
+    },
+    {
+      "route": "/qa-ar/home.html",
+      "url": "https://www.dhl.com/qa-ar/home.html",
+      "locale": "qa-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "qa-ar/home.html"
+      ]
+    },
+    {
+      "route": "/re-fr/home.html",
+      "url": "https://www.dhl.com/re-fr/home.html",
+      "locale": "re-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "re-fr/home.html"
+      ]
+    },
+    {
+      "route": "/ro-ro/home.html",
+      "url": "https://www.dhl.com/ro-ro/home.html",
+      "locale": "ro-ro",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ro-ro/home.html"
+      ]
+    },
+    {
+      "route": "/rs-sr/home.html",
+      "url": "https://www.dhl.com/rs-sr/home.html",
+      "locale": "rs-sr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "rs-sr/home.html"
+      ]
+    },
+    {
+      "route": "/sa-ar/home.html",
+      "url": "https://www.dhl.com/sa-ar/home.html",
+      "locale": "sa-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sa-ar/home.html"
+      ]
+    },
+    {
+      "route": "/sc-en/home.html",
+      "url": "https://www.dhl.com/sc-en/home.html",
+      "locale": "sc-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sc-en/home.html"
+      ]
+    },
+    {
+      "route": "/sd-ar/home.html",
+      "url": "https://www.dhl.com/sd-ar/home.html",
+      "locale": "sd-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sd-ar/home.html"
+      ]
+    },
+    {
+      "route": "/se-sv/home.html",
+      "url": "https://www.dhl.com/se-sv/home.html",
+      "locale": "se-sv",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "se-sv/home.html"
+      ]
+    },
+    {
+      "route": "/sg-en/home.html",
+      "url": "https://www.dhl.com/sg-en/home.html",
+      "locale": "sg-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sg-en/home.html"
+      ]
+    },
+    {
+      "route": "/si-sl/home.html",
+      "url": "https://www.dhl.com/si-sl/home.html",
+      "locale": "si-sl",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "si-sl/home.html"
+      ]
+    },
+    {
+      "route": "/sk-sk/home.html",
+      "url": "https://www.dhl.com/sk-sk/home.html",
+      "locale": "sk-sk",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sk-sk/home.html"
+      ]
+    },
+    {
+      "route": "/sl-en/home.html",
+      "url": "https://www.dhl.com/sl-en/home.html",
+      "locale": "sl-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sl-en/home.html"
+      ]
+    },
+    {
+      "route": "/sn-fr/home.html",
+      "url": "https://www.dhl.com/sn-fr/home.html",
+      "locale": "sn-fr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sn-fr/home.html"
+      ]
+    },
+    {
+      "route": "/ss-ar/home.html",
+      "url": "https://www.dhl.com/ss-ar/home.html",
+      "locale": "ss-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ss-ar/home.html"
+      ]
+    },
+    {
+      "route": "/sv-es/home.html",
+      "url": "https://www.dhl.com/sv-es/home.html",
+      "locale": "sv-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sv-es/home.html"
+      ]
+    },
+    {
+      "route": "/sy-ar/home.html",
+      "url": "https://www.dhl.com/sy-ar/home.html",
+      "locale": "sy-ar",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sy-ar/home.html"
+      ]
+    },
+    {
+      "route": "/sz-en/home.html",
+      "url": "https://www.dhl.com/sz-en/home.html",
+      "locale": "sz-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "sz-en/home.html"
+      ]
+    },
+    {
+      "route": "/th-th/home.html",
+      "url": "https://www.dhl.com/th-th/home.html",
+      "locale": "th-th",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "th-th/home.html"
+      ]
+    },
+    {
+      "route": "/tl-en/home.html",
+      "url": "https://www.dhl.com/tl-en/home.html",
+      "locale": "tl-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "tl-en/home.html"
+      ]
+    },
+    {
+      "route": "/tr-tr/home.html",
+      "url": "https://www.dhl.com/tr-tr/home.html",
+      "locale": "tr-tr",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "tr-tr/home.html"
+      ]
+    },
+    {
+      "route": "/tt-en/home.html",
+      "url": "https://www.dhl.com/tt-en/home.html",
+      "locale": "tt-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "tt-en/home.html"
+      ]
+    },
+    {
+      "route": "/tw-zh/home.html",
+      "url": "https://www.dhl.com/tw-zh/home.html",
+      "locale": "tw-zh",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "tw-zh/home.html"
+      ]
+    },
+    {
+      "route": "/tz-en/home.html",
+      "url": "https://www.dhl.com/tz-en/home.html",
+      "locale": "tz-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "tz-en/home.html"
+      ]
+    },
+    {
+      "route": "/ua-uk/home.html",
+      "url": "https://www.dhl.com/ua-uk/home.html",
+      "locale": "ua-uk",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ua-uk/home.html"
+      ]
+    },
+    {
+      "route": "/ug-en/home.html",
+      "url": "https://www.dhl.com/ug-en/home.html",
+      "locale": "ug-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ug-en/home.html"
+      ]
+    },
+    {
+      "route": "/us-en/home.html",
+      "url": "https://www.dhl.com/us-en/home.html",
+      "locale": "us-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "us-en/home.html"
+      ]
+    },
+    {
+      "route": "/uy-es/home.html",
+      "url": "https://www.dhl.com/uy-es/home.html",
+      "locale": "uy-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "uy-es/home.html"
+      ]
+    },
+    {
+      "route": "/ve-es/home.html",
+      "url": "https://www.dhl.com/ve-es/home.html",
+      "locale": "ve-es",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ve-es/home.html"
+      ]
+    },
+    {
+      "route": "/vg-en/home.html",
+      "url": "https://www.dhl.com/vg-en/home.html",
+      "locale": "vg-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "vg-en/home.html"
+      ]
+    },
+    {
+      "route": "/vn-vi/home.html",
+      "url": "https://www.dhl.com/vn-vi/home.html",
+      "locale": "vn-vi",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "vn-vi/home.html"
+      ]
+    },
+    {
+      "route": "/ye-en/home.html",
+      "url": "https://www.dhl.com/ye-en/home.html",
+      "locale": "ye-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "ye-en/home.html"
+      ]
+    },
+    {
+      "route": "/za-en/home.html",
+      "url": "https://www.dhl.com/za-en/home.html",
+      "locale": "za-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "za-en/home.html"
+      ]
+    },
+    {
+      "route": "/zm-en/home.html",
+      "url": "https://www.dhl.com/zm-en/home.html",
+      "locale": "zm-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "zm-en/home.html"
+      ]
+    },
+    {
+      "route": "/zw-en/home.html",
+      "url": "https://www.dhl.com/zw-en/home.html",
+      "locale": "zw-en",
+      "priority": 1,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "zw-en/home.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/about-us.html",
+      "url": "https://www.dhl.com/fr-en/home/about-us.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/about-us.html",
+        "fr-en/home/about-us.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/about-us/partnerships.html",
+      "url": "https://www.dhl.com/fr-en/home/about-us/partnerships.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/about-us/partnerships.html",
+        "fr-en/home/about-us/partnerships.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/aerospace-and-industrial-technologies.html",
+      "url": "https://www.dhl.com/fr-en/home/aerospace-and-industrial-technologies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/aerospace-and-industrial-technologies.html",
+        "fr-en/home/aerospace-and-industrial-technologies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/aerospace-and-industrial-technologies/aerospace.html",
+      "url": "https://www.dhl.com/fr-en/home/aerospace-and-industrial-technologies/aerospace.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/aerospace-and-industrial-technologies/aerospace.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/aerospace-and-industrial-technologies/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/aerospace-and-industrial-technologies/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/aerospace-and-industrial-technologies/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/aerospace-and-industrial-technologies/mining-and-construction.html",
+      "url": "https://www.dhl.com/fr-en/home/aerospace-and-industrial-technologies/mining-and-construction.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/aerospace-and-industrial-technologies/mining-and-construction.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/auto-mobility-logistics.html",
+        "fr-en/home/auto-mobility-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/component-manufacturers-suppliers.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/component-manufacturers-suppliers.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/component-manufacturers-suppliers.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/ecommerce-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/ecommerce-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/ecommerce-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/ev-logistics-electrification.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/ev-logistics-electrification.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/ev-logistics-electrification.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/future-of-mobility-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/future-of-mobility-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/future-of-mobility-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/risk-mitigation.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/risk-mitigation.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/risk-mitigation.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/auto-mobility-logistics/tire-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/auto-mobility-logistics/tire-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/auto-mobility-logistics/tire-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/careers.html",
+      "url": "https://www.dhl.com/fr-en/home/careers.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/careers.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/customer-service.html",
+      "url": "https://www.dhl.com/fr-en/home/customer-service.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/customer-service.html",
+        "fr-en/home/customer-service.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/customer-service/find-your-contact.html",
+      "url": "https://www.dhl.com/fr-en/home/customer-service/find-your-contact.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/customer-service/find-your-contact.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-small-and-medium-business.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-small-and-medium-business.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-small-and-medium-business.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/dhl-for-your-business.html",
+        "fr-en/home/dhl-for-your-business.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/contact-our-small-and-medium-business-shipping-and-logistics-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/contact-our-small-and-medium-business-shipping-and-logistics-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/contact-our-small-and-medium-business-shipping-and-logistics-experts.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/knowledge-hub.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/knowledge-hub.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/knowledge-hub.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/shipping-challenges/ecommerce-logistics-fulfillment.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/shipping-challenges/ecommerce-logistics-fulfillment.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/shipping-challenges/ecommerce-logistics-fulfillment.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/shipping-challenges/heavy-large-or-unusually-shaped-item-shipping.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/shipping-challenges/heavy-large-or-unusually-shaped-item-shipping.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/shipping-challenges/heavy-large-or-unusually-shaped-item-shipping.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/shipping-challenges/how-dropshipping-works.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/shipping-challenges/how-dropshipping-works.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/shipping-challenges/how-dropshipping-works.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/shipping-challenges/managing-your-growing-volume.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/shipping-challenges/managing-your-growing-volume.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/shipping-challenges/managing-your-growing-volume.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/shipping-challenges/navigating-international-shipping-expansion.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/shipping-challenges/navigating-international-shipping-expansion.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/shipping-challenges/navigating-international-shipping-expansion.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/why-partner-with-us/integrations-and-tools.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/why-partner-with-us/integrations-and-tools.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/why-partner-with-us/integrations-and-tools.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/why-partner-with-us/parcel-and-document-business-shipping-options.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/why-partner-with-us/parcel-and-document-business-shipping-options.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/why-partner-with-us/parcel-and-document-business-shipping-options.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/dhl-for-your-business/why-partner-with-us/partnering-with-dhl.html",
+      "url": "https://www.dhl.com/fr-en/home/dhl-for-your-business/why-partner-with-us/partnering-with-dhl.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/dhl-for-your-business/why-partner-with-us/partnering-with-dhl.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/ecommerce.html",
+        "fr-en/home/ecommerce.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/contact-dhl-cross-border-solutions-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/contact-dhl-cross-border-solutions-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/contact-dhl-cross-border-solutions-experts.html",
+        "fr-en/home/redirect/csi/reverse-logistics/connect-with-an-ecommerce-expert.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/dhl-ecommerce-servicepoint-finder-for-e-commerce-pickups-and-returns.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/dhl-ecommerce-servicepoint-finder-for-e-commerce-pickups-and-returns.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/dhl-ecommerce-servicepoint-finder-for-e-commerce-pickups-and-returns.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/parcel-connect.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/parcel-connect.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/parcel-connect.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/parcel-connect/benefits.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/parcel-connect/benefits.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/parcel-connect/benefits.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/parcel-connect/case-study.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/parcel-connect/case-study.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/parcel-connect/case-study.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/parcel-connect/contact-us.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/parcel-connect/contact-us.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/parcel-connect/contact-us.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ecommerce/parcel-connect/how-it-works.html",
+      "url": "https://www.dhl.com/fr-en/home/ecommerce/parcel-connect/how-it-works.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ecommerce/parcel-connect/how-it-works.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/energy-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/energy-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/energy-logistics.html",
+        "fr-en/home/energy-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/energy-logistics/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/energy-logistics/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/energy-logistics/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/energy-logistics/oil-and-gas-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/energy-logistics/oil-and-gas-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/energy-logistics/oil-and-gas-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/energy-logistics/renewable-energy-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/energy-logistics/renewable-energy-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/energy-logistics/renewable-energy-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/events.html",
+      "url": "https://www.dhl.com/fr-en/home/events.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/events.html",
+        "fr-en/home/events.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/events/life-sciences-and-healthcare-logistics/life-sciences-and-healthcare-customer-forum-2026.html",
+      "url": "https://www.dhl.com/fr-en/home/events/life-sciences-and-healthcare-logistics/life-sciences-and-healthcare-customer-forum-2026.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/events/life-sciences-and-healthcare-logistics/life-sciences-and-healthcare-customer-forum-2026.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/express.html",
+      "url": "https://www.dhl.com/fr-en/home/express.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/express.html",
+        "fr-en/home/express.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/express/products-and-solutions/gogreen-plus.html",
+      "url": "https://www.dhl.com/fr-en/home/express/products-and-solutions/gogreen-plus.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/express/products-and-solutions/gogreen-plus.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/express/shipping-and-tracking/shipping.html",
+      "url": "https://www.dhl.com/fr-en/home/express/shipping-and-tracking/shipping.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/express/shipping-and-tracking/shipping.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/accessibility.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/accessibility.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/accessibility.html",
+        "fr-en/home/footer/accessibility.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/additional-information.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/additional-information.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/additional-information.html",
+        "fr-en/home/footer/additional-information.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/fraud-awareness.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/fraud-awareness.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/fraud-awareness.html",
+        "fr-en/home/footer/fraud-awareness.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/legal-notice.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/legal-notice.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/legal-notice.html",
+        "fr-en/home/footer/legal-notice.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/privacy-notice.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/privacy-notice.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/privacy-notice.html",
+        "fr-en/home/footer/privacy-notice.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/privacy-notice/data-protection-contact.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/privacy-notice/data-protection-contact.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/footer/privacy-notice/data-protection-contact.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/footer/terms-of-use.html",
+      "url": "https://www.dhl.com/fr-en/home/footer/terms-of-use.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/footer/terms-of-use.html",
+        "fr-en/home/footer/terms-of-use.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight.html",
+      "url": "https://www.dhl.com/fr-en/home/freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/freight.html",
+        "fr-en/home/freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/become-a-dhl-freight-carrier.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/become-a-dhl-freight-carrier.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/become-a-dhl-freight-carrier.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/contact-freight-shipping-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/contact-freight-shipping-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/contact-freight-shipping-experts.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/european-road-freight.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/european-road-freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/european-road-freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/gogreen.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/gogreen.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/gogreen.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/help-center-for-european-road-and-rail.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/help-center-for-european-road-and-rail.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/help-center-for-european-road-and-rail.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/help-center-for-european-road-and-rail/dhl-freight-terminal-and-locations.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/help-center-for-european-road-and-rail/dhl-freight-terminal-and-locations.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/help-center-for-european-road-and-rail/dhl-freight-terminal-and-locations.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/industry-expertise.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/industry-expertise.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/industry-expertise.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/mydhlfreight.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/mydhlfreight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/mydhlfreight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/tools/book-european-road-freight-online.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/tools/book-european-road-freight-online.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/tools/book-european-road-freight-online.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/tools/european-road-freight-transit-time-calculator.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/tools/european-road-freight-transit-time-calculator.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/tools/european-road-freight-transit-time-calculator.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/freight/tools/request-european-road-freight-quote.html",
+      "url": "https://www.dhl.com/fr-en/home/freight/tools/request-european-road-freight-quote.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/tools/european-road-freight-quote-tool.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/get-a-quote.html",
+      "url": "https://www.dhl.com/fr-en/home/get-a-quote.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/get-a-quote.html",
+        "fr-en/home/get-a-quote.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/global-forwarding.html",
+        "fr-en/home/global-forwarding.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/contact-our-freight-shipping-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/contact-our-freight-shipping-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/contact-our-freight-shipping-experts.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/freight-forwarding-education-center.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/freight-forwarding-education-center.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/freight-forwarding-education-center.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/freight-forwarding-education-center/overcome-container-shortage-with-lcl.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/freight-forwarding-education-center/overcome-container-shortage-with-lcl.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/freight-forwarding-education-center/overcome-container-shortage-with-lcl.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/freight-forwarding-education-center/save-costs-air-cargo.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/freight-forwarding-education-center/save-costs-air-cargo.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/freight-forwarding-education-center/save-costs-air-cargo.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/help-center.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/help-center.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/help-center.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/industry-expertise.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/industry-expertise.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/industry-expertise.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/5-global-customs-trends.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/air-freight-market-update.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/air-freight-market-update.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/air-freight-market-update.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/china-plus-x-multi-shoring.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/china-plus-x-multi-shoring.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/china-plus-x-multi-shoring.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-market-update.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-market-update.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-market-update.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-port-situtaion-updates.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-port-situtaion-updates.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-port-situtaion-updates.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-reefer-market-update.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-reefer-market-update.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/latest-news-and-webinars/ocean-freight-reefer-market-update.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/mydhli/explore-mydhli.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/mydhli/explore-mydhli.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/mydhli/explore-mydhli.html",
+        "fr-en/home/global-forwarding/mydhli.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/open-an-account.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/open-an-account.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/open-an-account.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/air-freight.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/air-freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/air-freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/air-freight/dhl-sameday.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/air-freight/dhl-sameday.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/air-freight/dhl-sameday.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/cargo-insurance.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/cargo-insurance.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/cargo-insurance.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/customs-services.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/customs-services.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/customs-services.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/dhl-industrial-projects.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/dhl-industrial-projects.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/dhl-industrial-projects.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/gogreen-solutions.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/gogreen-solutions.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/gogreen-solutions.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/intergrated-warehouse-services.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/intergrated-warehouse-services.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/intergrated-warehouse-services.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/multimodal-transport-solutions.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/multimodal-transport-solutions.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/multimodal-transport-solutions.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/ocean-freight.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/ocean-freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/ocean-freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/rail-freight.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/rail-freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/freight/european-rail-freight.html",
+        "fr-en/home/global-forwarding/products-and-solutions/rail-freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/global-forwarding/products-and-solutions/road-freight.html",
+      "url": "https://www.dhl.com/fr-en/home/global-forwarding/products-and-solutions/road-freight.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/global-forwarding/products-and-solutions/road-freight.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/important-information/2026/express-fuel-surcharge-updates.html",
+      "url": "https://www.dhl.com/fr-en/home/important-information/2026/express-fuel-surcharge-updates.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/important-information/2026/express-fuel-surcharge-updates.html",
+        "fr-en/home/important-information/2026/express-fuel-surcharge-updates.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/important-information/2026/new-customs-rules.html",
+      "url": "https://www.dhl.com/fr-en/home/important-information/2026/new-customs-rules.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/important-information/2026/new-customs-rules.html",
+        "fr-en/home/important-information/2026/new-customs-rules.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/important-information/2026/operational-update-middle-east.html",
+      "url": "https://www.dhl.com/fr-en/home/important-information/2026/operational-update-middle-east.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/important-information/2026/operational-update-middle-east.html",
+        "fr-en/home/important-information/2026/operational-update-middle-east.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html",
+      "url": "https://www.dhl.com/fr-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html",
+        "fr-en/home/important-information/2026/statement-regarding-an-unauthorized-third-party-data-access.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/innovation-in-logistics.html",
+        "fr-en/home/innovation-in-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-center-americas.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-center-americas.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-center-americas.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-center-asia-pacific.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-center-asia-pacific.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-center-asia-pacific.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-center-europe.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-center-europe.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-center-europe.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-center-middle-east-and-africa.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-center-middle-east-and-africa.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-center-middle-east-and-africa.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-in-action.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-in-action.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-in-action.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-insights.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-insights.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-insights.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/innovation-insights/innovation-insights-live.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/innovation-insights/innovation-insights-live.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/innovation-insights/innovation-insights-live.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/innovation-in-logistics/logistics-trend-radar.html",
+      "url": "https://www.dhl.com/fr-en/home/innovation-in-logistics/logistics-trend-radar.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/innovation-in-logistics/logistics-trend-radar.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/insights.html",
+      "url": "https://www.dhl.com/fr-en/home/insights.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/insights.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/life-sciences-and-healthcare-logistics.html",
+        "fr-en/home/life-sciences-and-healthcare-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/aid-and-relief.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/aid-and-relief.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/aid-and-relief.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/clinical-trials.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/clinical-trials.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/clinical-trials.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/consumer-healthcare.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/consumer-healthcare.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/consumer-healthcare.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/medical-devices.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/medical-devices.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/medical-devices.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/pharmaceuticals.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/pharmaceuticals.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/pharmaceuticals.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/life-sciences-and-healthcare-logistics/specialty-pharma.html",
+      "url": "https://www.dhl.com/fr-en/home/life-sciences-and-healthcare-logistics/specialty-pharma.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/life-sciences-and-healthcare-logistics/specialty-pharma.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/location-selector.html",
+      "url": "https://www.dhl.com/fr-en/home/location-selector.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/location-selector.html",
+        "fr-en/home/location-selector.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/login.html",
+      "url": "https://www.dhl.com/fr-en/home/login.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/login.html",
+        "fr-en/home/login.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/other-global-divisions.html",
+      "url": "https://www.dhl.com/fr-en/home/other-global-divisions.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/other-global-divisions.html",
+        "fr-en/home/other-global-divisions.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/press.html",
+      "url": "https://www.dhl.com/fr-en/home/press.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/press.html",
+        "fr-en/home/press.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/press/press-contact.html",
+      "url": "https://www.dhl.com/fr-en/home/press/press-contact.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/press/press-contact.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/create-new-shipment.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/create-new-shipment.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/create-new-shipment.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/exp-customs-services.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/exp-customs-services.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/exp-customs-services.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/get-a-quote.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/get-a-quote.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/get-a-quote.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/mydhl-privacy-and-cookies.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/mydhl-privacy-and-cookies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/mydhl-privacy-and-cookies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/portal.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/portal.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/portal.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/rate-and-quote.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/rate-and-quote.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/rate-and-quote.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/redirect/express/schedule-on-demand-delivery.html",
+      "url": "https://www.dhl.com/fr-en/home/redirect/express/schedule-on-demand-delivery.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/express/schedule-on-demand-delivery.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/retail-and-fashion-logistics.html",
+        "fr-en/home/retail-and-fashion-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics/beauty-and-cosmetics.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics/beauty-and-cosmetics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/retail-and-fashion-logistics/beauty-and-cosmetics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/retail-and-fashion-logistics/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics/fashion-and-athletics.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics/fashion-and-athletics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/retail-and-fashion-logistics/fashion-and-athletics.html",
+        "fr-en/home/retail-and-fashion-logistics/fashion-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics/luxury-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics/luxury-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/retail-and-fashion-logistics/luxury-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/retail-and-fashion-logistics/online-marketplaces.html",
+      "url": "https://www.dhl.com/fr-en/home/retail-and-fashion-logistics/online-marketplaces.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/retail-and-fashion-logistics/online-marketplaces.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ship/customs-clearance-and-customs-declaration-faq.html",
+      "url": "https://www.dhl.com/fr-en/home/ship/customs-clearance-and-customs-declaration-faq.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ship/customs-clearance-and-customs-declaration-faq.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ship/direct-mail-for-business.html",
+      "url": "https://www.dhl.com/fr-en/home/ship/direct-mail-for-business.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/ship/direct-mail-for-business.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ship/freight-shipping-options.html",
+      "url": "https://www.dhl.com/fr-en/home/ship/freight-shipping-options.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/ship/freight-shipping-options.html",
+        "fr-en/home/ship/freight-shipping-options.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/ship/retailer-and-volume-shipper-options.html",
+      "url": "https://www.dhl.com/fr-en/home/ship/retailer-and-volume-shipper-options.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/ship/retailer-and-volume-shipper-options.html",
+        "fr-en/home/ship/retailer-and-volume-shipper-options.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/specialized-industry-capabilities.html",
+      "url": "https://www.dhl.com/fr-en/home/specialized-industry-capabilities.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/specialized-industry-capabilities.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/specialized-industry-capabilities/battery-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/specialized-industry-capabilities/battery-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/specialized-industry-capabilities/battery-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses.html",
+      "url": "https://www.dhl.com/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses.html",
+        "fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses/contact-our-supply-chain-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses/contact-our-supply-chain-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/csi/reverse-logistics/connect-with-a-supply-chain-expert.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/supply-chain.html",
+        "fr-en/home/supply-chain.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/about-us.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/about-us.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/about-us.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/about-us/careers-at-dhl-supply-chain/great-place-to-work-map.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/about-us/careers-at-dhl-supply-chain/great-place-to-work-map.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/about-us/careers-at-dhl-supply-chain/great-place-to-work-map.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/about-us/gartner-magic-quadrant.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/about-us/gartner-magic-quadrant.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/about-us/gartner-magic-quadrant.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/contact-our-experts.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/contact-our-experts.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/contact-our-experts.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/auto-mobility.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/auto-mobility.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/auto-mobility.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/consumer-goods.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/consumer-goods.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/consumer-goods.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/engineering-and-manufacturing-energy-and-chemicals.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/engineering-and-manufacturing-energy-and-chemicals.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/engineering-and-manufacturing-energy-and-chemicals.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/life-sciences-and-healthcare.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/life-sciences-and-healthcare.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/life-sciences-and-healthcare.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/retail.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/retail.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/retail.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/industries/technology.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/industries/technology.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/industries/technology.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/innovations.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/innovations.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/innovations.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/insights-and-trends.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/insights-and-trends.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/insights-and-trends.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/clinical-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/clinical-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/clinical-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/dhl-fulfillment-network.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/dhl-fulfillment-network.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/dhl-fulfillment-network.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/ecommerce-and-omnichannel.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/ecommerce-and-omnichannel.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/ecommerce-and-omnichannel.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/gogreen-plus-services.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/gogreen-plus-services.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/gogreen-plus-services.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/inbound-to-manufacturing.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/inbound-to-manufacturing.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/inbound-to-manufacturing.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/lead-logistics-partner.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/lead-logistics-partner.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/lead-logistics-partner.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/packaging.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/packaging.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/packaging.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/real-estate.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/real-estate.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/real-estate.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/returns-and-circularity.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/returns-and-circularity.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/returns-and-circularity.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/service-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/service-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/service-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/transport.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/transport.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/transport.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/supply-chain/solutions/warehousing.html",
+      "url": "https://www.dhl.com/fr-en/home/supply-chain/solutions/warehousing.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/supply-chain/solutions/warehousing.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/sustainability.html",
+      "url": "https://www.dhl.com/fr-en/home/sustainability.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/sustainability.html",
+        "fr-en/home/about-us/sustainability.html",
+        "fr-en/home/sustainability.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/sustainability/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/sustainability/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/sustainability/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/sustainability/knowledge-hub.html",
+      "url": "https://www.dhl.com/fr-en/home/sustainability/knowledge-hub.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/sustainability/knowledge-hub.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/sustainability/sustainable-product-portfolio.html",
+      "url": "https://www.dhl.com/fr-en/home/sustainability/sustainable-product-portfolio.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/sustainability/sustainable-product-portfolio.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/technology-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/technology-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "assets/fr-en/home/technology-logistics.html",
+        "fr-en/home/technology-logistics/circular-economy.html",
+        "fr-en/home/technology-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/technology-logistics/case-studies.html",
+      "url": "https://www.dhl.com/fr-en/home/technology-logistics/case-studies.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/technology-logistics/case-studies.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/technology-logistics/data-center-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/technology-logistics/data-center-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/technology-logistics/data-center-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/technology-logistics/semiconductor-logistics.html",
+      "url": "https://www.dhl.com/fr-en/home/technology-logistics/semiconductor-logistics.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/technology-logistics/semiconductor-logistics.html"
+      ]
+    },
+    {
+      "route": "/fr-en/home/technology-logistics/supply-chain-resilience.html",
+      "url": "https://www.dhl.com/fr-en/home/technology-logistics/supply-chain-resilience.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/technology-logistics/supply-chain-resilience.html"
+      ]
+    },
+    {
+      "route": "/fr-en/microsites/supply-chain/fulfillment-network/get-a-quote.html",
+      "url": "https://www.dhl.com/fr-en/microsites/supply-chain/fulfillment-network/get-a-quote.html",
+      "locale": "fr-en",
+      "priority": 2,
+      "interactions": [
+        "cookie-consent",
+        "scroll"
+      ],
+      "sourceFiles": [
+        "fr-en/home/redirect/csi/reverse-logistics/connect-with-a-dfn-expert.html",
+        "fr-en/home/redirect/sme-hub/get-a-fulfillment-quote.html"
+      ]
+    }
+  ]
+}

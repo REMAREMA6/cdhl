@@ -1,0 +1,10 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=596000,CODECS="avc1.4d001f,mp4a.40.2",RESOLUTION=512x288
+hdntl=exp=1798360802~acl=%2f*~data=hdntl~hmac=cd331cc95d44dd0804e3fcda7d347a7c42cdba863332ee0b276f007bad17fe88/chunklist_b596000.m3u8?set-cc-attribute=cc
+#EXT-X-STREAM-INF:BANDWIDTH=828000,CODECS="avc1.4d001f,mp4a.40.2",RESOLUTION=640x360
+hdntl=exp=1798360802~acl=%2f*~data=hdntl~hmac=cd331cc95d44dd0804e3fcda7d347a7c42cdba863332ee0b276f007bad17fe88/chunklist_b828000.m3u8?set-cc-attribute=cc
+#EXT-X-STREAM-INF:BANDWIDTH=1656000,CODECS="avc1.4d001f,mp4a.40.2",RESOLUTION=854x480
+hdntl=exp=1798360802~acl=%2f*~data=hdntl~hmac=cd331cc95d44dd0804e3fcda7d347a7c42cdba863332ee0b276f007bad17fe88/chunklist_b1656000.m3u8?set-cc-attribute=cc
+#EXT-X-STREAM-INF:BANDWIDTH=2356000,CODECS="avc1.4d001f,mp4a.40.2",RESOLUTION=1280x720
+hdntl=exp=1798360802~acl=%2f*~data=hdntl~hmac=cd331cc95d44dd0804e3fcda7d347a7c42cdba863332ee0b276f007bad17fe88/chunklist_b2356000.m3u8?set-cc-attribute=cc

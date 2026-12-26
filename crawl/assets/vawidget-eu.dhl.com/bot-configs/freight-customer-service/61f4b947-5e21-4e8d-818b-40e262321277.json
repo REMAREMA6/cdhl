@@ -1,0 +1,255 @@
+{
+  "apiUrl": "https://api.dhl.com/gbs/virtual-assistants/webchat/v2",
+  "pollingUrl": "https://api.dhl.com/gbs/virtual-assistants/webchat/v2",
+  "customParameters": {
+    "useVapWSProxy": false,
+    "useVapCustomLongPolling": true
+  },
+  "reportWidgetEvents": [
+    "online",
+    "sessionExpired",
+    "userTyping",
+    "hangupHuman"
+  ],
+  "enablePersistentSession": true,
+  "enableHumanTakeoverEnd": true,
+  "apiAccessToken": "311f4847-9686-467c-9ca4-5a5a955f67bf",
+  "personality": "freight-customer-service",
+  "enableCharCounter": true,
+  "availableLanguageCodes": ["en"],
+  "widgetPopupOpenTimeout": 10,
+  "widgetPopupCloseTimeout":180000,
+  "disableWidgetPopupOnHover": true,
+  "personalityDetail": {
+    "botIcon": "default5",
+    "botIconHasTransparentBackground": true,
+    "locales": {
+      "en": {
+        "name": "DHL Freight",
+        "greeting": "Help with a variety of questions like tracking, booking and much more.",
+        "bubbleTitle": "",
+        "bubbleText": "Hello, I’m Viva! You can chat with me to get assistance with a variety of questions like tracking, booking and much more!"
+      },
+      "sv": {
+        "name": "DHL Freight",
+        "greeting": "Hjälp med flera olika frågor som spårning, bokning och mycket mer.",
+        "bubbleTitle": "",
+        "bubbleText": "Hej, jag är Viva! Du kan chatta med mig för att få hjälp med flera olika frågor som till exempel spårning, bokning och mycket mer!"
+      },
+      "fr": {
+        "name": "DHL Freight",
+        "greeting": "",
+        "bubbleTitle": "",
+        "bubbleText": "Bonjour, je m'appelle Viva! Vous pouvez discuter avec moi et obtenir de l'aide sur des questions comme le suivi de vos envois"
+      },
+      "cs": {
+        "name": "DHL Freight",
+        "greeting": "Vám pomůže s řadou otázek jako je sledování zásilek,objednání přepravy a mnoho dalšího.",
+        "bubbleTitle": "",
+        "bubbleText": "Ahoj, jmenuji se Viva! Mohu vám pomoci získat odpovědi na vaše otázky, jako je sledování zásilky, objednání přepravy a mnoho dalšího!"
+      },
+       "de": {
+        "name": "DHL Freight",
+        "greeting": "Hilfe bei einer Vielzahl von Fragen – wie Sendungsverfolgung, Buchungen und vielem mehr.",
+        "bubbleTitle": "",
+        "bubbleText": "Hallo, ich bin Viva! Ich unterstütze Sie bei Themen wie Sendungsverfolgung, Buchung und vieles mehr."
+      },
+       "it": {
+        "name": "DHL Freight",
+        "greeting": "Assistenza per una varietà di domande, come tracciamento, prenotazioni e molto altro.",
+        "bubbleTitle": "",
+        "bubbleText": "Ciao, sono Viva! Puoi chattare con me per ottenere assistenza su diverse tipologie di richieste, come tracciamento, prenotazioni e molto altro!"
+      },
+       "nl": {
+        "name": "DHL Freight",
+        "greeting": "Hulp bij diverse vragen, zoals tracking, boekingen en nog veel meer.",
+        "bubbleTitle": "",
+        "bubbleText": "Hallo, ik ben Viva! Je kunt met mij chatten voor hulp bij allerlei vragen, zoals het volgen van zendingen, het boeken van transport en nog veel meer!"
+      },
+      "pl": {
+        "name": "DHL Freight",
+        "greeting": "Pomoc w różnych kwestiach, takich jak śledzenie przesyłek, rezerwacje i wiele innych.",
+        "bubbleTitle": "",
+        "bubbleText": "Cześć, jestem Viva! Możesz ze mną porozmawiać, aby uzyskać pomoc w różnych kwestiach, takich jak śledzenie przesyłek, rezerwacje i wiele innych!"
+      },
+      "fi": {
+        "name": "DHL Freight",
+        "greeting": "Apua monenlaisiin kysymyksiin, kuten seurantaan, varauksiin ja paljon muuhun.",
+        "bubbleTitle": "",
+        "bubbleText": "Hei, olen Viva! Voit keskustella kanssani saadaksesi apua monenlaisiin kysymyksiin, kuten lähetyksesi seurantaan, varauksiin ja paljon muuhun!"
+      },
+      "pt": {
+        "name": "DHL Freight",
+        "greeting": "Ajuda com uma variedade de perguntas, como rastreamento, reservas e muito mais.",
+        "bubbleTitle": "",
+        "bubbleText": "Olá, eu sou a Viva! Você pode conversar comigo para obter assistência com uma variedade de perguntas, como rastreamento, reservas e muito mais!"
+      },
+      "pt-br": {
+        "name": "DHL Freight",
+        "greeting": "Ajuda com uma variedade de perguntas, como rastreamento, reservas e muito mais.",
+        "bubbleTitle": "",
+        "bubbleText": "Olá, eu sou a Viva! Você pode conversar comigo para obter assistência com uma variedade de perguntas, como rastreamento, reservas e muito mais!"
+      },
+      "es": {
+        "name": "DHL Freight",
+        "greeting": "Ayuda con una variedad de preguntas, como seguimiento, reservas y mucho más.",
+        "bubbleTitle": "",
+        "bubbleText": "¡Hola, soy Viva! Puedes chatear conmigo para obtener ayuda con una variedad de preguntas, como el seguimiento de tus envíos, reservas y mucho más."
+      },
+      "da": {
+        "name": "DHL Freight",
+        "greeting": "Hjælp med en række spørgsmål, såsom sporing, booking og meget mere.",
+        "bubbleTitle": "",
+        "bubbleText": "Hej, jeg er Viva! Du kan chatte med mig for at få hjælp med en række spørgsmål, såsom sporing, booking og meget mere!"
+      }
+    }
+  },
+  "locales": {
+    "en": {
+      "yourDigitalAssistant": "Your Virtual Assistant",
+      "getStarted": "Start chat",
+      "humanTakeoverAnAgent": "The participant",
+      "humanTakeoverAgentLogout": "has left the conversation.",
+      "humanTakeoverEnded": "You are now chatting with Viva, your virtual assistant."
+    },
+    "sv": {
+      "yourDigitalAssistant": "Din Virtuella Assistent",
+      "getStarted": "Starta chatt",
+      "messagePlaceholderDisabled": "Skrift avaktiverat...",
+      "humanTakeoverAnAgent": "En kundservicemedarbetare",
+      "humanTakeoverAgentLogout": "har lämnat konversationen.",
+      "humanTakeoverEnded": "Du chattar nu med Viva, din virtuella assistent."
+    },
+    "fr": {
+      "feedbackPlaceholder": "Veuillez nous faire part de vos commentaires pour nous améliorer.",
+      "sessionExpired": "Votre session a expiré pour cause d'inactivité.",
+      "historyCleared": "Historique effacé",
+      "humanTakeoverAnAgent": "L'interlocuteur",
+      "humanTakeoverAgentLogout": "a quitté la conversation.",
+      "apiError": "Oups! Une erreur s'est produite. Veuillez réessayer.",
+      "messagePlaceholder": "Veuillez taper votre message ici ...",
+      "formFirstName": "Prénom / Nom",
+      "startNewSession": "Démarrer une nouvelle session"
+    },
+    "cs": {
+      "yourDigitalAssistant": "Váše virtuální asistentka",
+      "getStarted": "Zahájit chat",
+      "humanTakeoverAnAgent": "Účastník",
+      "humanTakeoverAgentLogout": "opustil konverzaci.",
+      "humanTakeoverEnded": "Právě si píšete s Vivou, vaším virtuálním asistentem.",
+      "formName": "Název společnosti",
+      "formFirstName": "Jméno kontaktu",
+      "formEmail": "Emailová adresa (Emailová adresa kontaktu)",
+      "formPhone": "Telefonní číslo (Telefonní číslo kontaktu)",
+      "formQuestion": "Poznámka pro zákaznický servis"
+    },
+    "de": {
+      "yourDigitalAssistant": "Ihr digitaler Assistent",
+      "getStarted": "Chat starten",
+      "humanTakeoverAnAgent": "Teilnehmer",
+      "humanTakeoverAgentLogout": "hat die Unterhaltung verlassen.",
+      "humanTakeoverEnded": "Sie chatten jetzt mit Viva, Ihrem digitalen Assistenten.",
+      "formName": "Firmenname",
+      "formFirstName": "Kontaktname",
+      "formEmail": "E‑Mail‑Adresse (Kontakt‑E‑Mail‑Adresse)",
+      "formPhone": "Telefonnummer (Kontakt‑Telefonnummer)",
+      "formQuestion": "Mitteilung an den Kundenservice"
+    },
+    "it": {
+      "yourDigitalAssistant": "Il tuo assistente digitale",
+      "getStarted": "Avvia chat",
+      "humanTakeoverAnAgent": "Agente",
+      "humanTakeoverAgentLogout": "ha lasciato la conversazione.",
+      "humanTakeoverEnded": "Stai chattando con Viva, il tuo assistente digitale.",
+      "formName": "Nome dell’azienda",
+      "formFirstName": "Nome del contatto",
+      "formEmail": "Indirizzo email (email del contatto)",
+      "formPhone": "Numero di telefono (numero di telefono del contatto)",
+      "formQuestion": "Nota per il servizio clienti"
+    },
+    "nl": {
+      "yourDigitalAssistant": "Uw digitale assistent",
+      "getStarted": "Chat starten",
+      "humanTakeoverAnAgent": "Agent",
+      "humanTakeoverAgentLogout": "heeft het gesprek verlaten.",
+      "humanTakeoverEnded": "U chat nu met Viva, uw digitale assistent.",
+      "formName": "Bedrijfsnaam",
+      "formFirstName": "Naam contactpersoon",
+      "formEmail": "E‑mailadres (e‑mailadres van contactpersoon)",
+      "formPhone": "Telefoonnummer (telefoonnummer van contactpersoon)",
+      "formQuestion": "Bericht voor de klantenservice"
+    },
+    "pl": {
+      "yourDigitalAssistant": "Twój wirtualny asystent",
+      "getStarted": "Rozpocznij czat",
+      "humanTakeoverAnAgent": "Uczestnik",
+      "humanTakeoverAgentLogout": "opuścił rozmowę.",
+      "humanTakeoverEnded": "Rozmawiasz teraz z Vivą, Twoim wirtualnym asystentem.",
+      "formName": "Nazwa firmy",
+      "formFirstName": "Nazwa kontaktu",
+      "formEmail": "Adres e-mail (adres e-mail kontaktu)",
+      "formPhone": "Numer telefonu (numer telefonu kontaktu)",
+      "formQuestion": "Notatka dla obsługi klienta"
+    },
+    "fi": {
+      "yourDigitalAssistant": "Virtuaalinen avustajasi",
+      "getStarted": "Aloita chat",
+      "humanTakeoverAnAgent": "Osallistuja",
+      "humanTakeoverAgentLogout": "poistui keskustelusta.",
+      "humanTakeoverEnded": "Keskustelet nyt Vivan kanssa, virtuaalisen avustajasi kanssa.",
+      "formName": "Yrityksen nimi",
+      "formFirstName": "Yhteyshenkilön nimi",
+      "formEmail": "Sähköpostiosoite (yhteyshenkilön sähköpostiosoite)",
+      "formPhone": "Puhelinnumero (yhteyshenkilön puhelinnumero)",
+      "formQuestion": "Viesti asiakaspalvelulle"
+    },
+    "pt": {
+      "yourDigitalAssistant": "O seu assistente virtual",
+      "getStarted": "Iniciar chat",
+      "humanTakeoverAnAgent": "Participante",
+      "humanTakeoverAgentLogout": "saiu da conversa.",
+      "humanTakeoverEnded": "Está agora a conversar com a Viva, a sua assistente virtual.",
+      "formName": "Nome da empresa",
+      "formFirstName": "Nome do contacto",
+      "formEmail": "Endereço de e-mail (endereço de e-mail do contacto)",
+      "formPhone": "Número de telefone (número de telefone do contacto)",
+      "formQuestion": "Nota para o serviço de apoio ao cliente"
+    },
+    "pt-br": {
+      "yourDigitalAssistant": "Seu assistente virtual",
+      "getStarted": "Iniciar chat",
+      "humanTakeoverAnAgent": "Participante",
+      "humanTakeoverAgentLogout": "saiu da conversa.",
+      "humanTakeoverEnded": "Agora você está conversando com a Viva, sua assistente virtual.",
+      "formName": "Nome da empresa",
+      "formFirstName": "Nome do contato",
+      "formEmail": "Endereço de e-mail (endereço de e-mail do contato)",
+      "formPhone": "Número de telefone (número de telefone do contato)",
+      "formQuestion": "Observação para o atendimento ao cliente"
+    },
+    "es": {
+      "yourDigitalAssistant": "Tu asistente virtual",
+      "getStarted": "Iniciar chat",
+      "humanTakeoverAnAgent": "Participante",
+      "humanTakeoverAgentLogout": "ha abandonado la conversación.",
+      "humanTakeoverEnded": "Ahora estás chateando con Viva, tu asistente virtual.",
+      "formName": "Nombre de la empresa",
+      "formFirstName": "Nombre de contacto",
+      "formEmail": "Dirección de correo electrónico (correo electrónico de contacto)",
+      "formPhone": "Número de teléfono (número de teléfono de contacto)",
+      "formQuestion": "Nota para atención al cliente"
+    },
+    "da": {
+      "yourDigitalAssistant": "Din virtuelle assistent",
+      "getStarted": "Start chat",
+      "humanTakeoverAnAgent": "Deltager",
+      "humanTakeoverAgentLogout": "har forladt samtalen.",
+      "humanTakeoverEnded": "Du chatter nu med Viva, din virtuelle assistent.",
+      "formName": "Virksomhedsnavn",
+      "formFirstName": "Kontaktnavn",
+      "formEmail": "E-mailadresse (kontaktens e-mailadresse)",
+      "formPhone": "Telefonnummer (kontaktens telefonnummer)",
+      "formQuestion": "Bemærkning til kundeservice"
+  }
+  }
+}

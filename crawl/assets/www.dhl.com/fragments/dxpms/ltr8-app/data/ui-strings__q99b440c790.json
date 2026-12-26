@@ -1,0 +1,100 @@
+{
+  "radar": {
+    "introText": "The DHL Logistics Trend Radar 8.0 is DHL's comprehensive strategic foresight tool, published every two years to provide valuable insights into emerging Social & Business as well as Technology trends shaping the future of the logistics industry.",
+    "showFilters": "Show Filters",
+    "openFilter": "Open filter",
+    "loading": "Loading…",
+    "errorPrefix": "Error: ",
+    "closeRadar": "Close radar",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetZoom": "Reset zoom",
+    "trendCount": {
+      "singular": "Trend",
+      "plural": "Trends"
+    },
+    "legend": {
+      "socialBusiness": "Social & Business",
+      "technology": "Technology",
+      "highLowImpact": "High/Low Impact",
+      "adoptionInYears": "Adoption in Years"
+    }
+  },
+  "filterPanel": {
+    "title": "Trends Filter",
+    "instruction": "Use the toggles below to filter visible trends.",
+    "resetFilters": "Reset Filters",
+    "closeFilter": "Close filter",
+    "logoAlt": "The Logistics Trend Radar 8.0 — Insights. Shaping Tomorrow"
+  },
+  "trendNotFound": {
+    "heading": "Trend not found",
+    "messageSuffix": " is part of the upcoming Logistics Trend Radar. Detailed content for this trend is not yet available.",
+    "openRadar": "Open Trend Radar",
+    "backToAll": "Back to all trends",
+    "radarBtn": "Trend Radar"
+  },
+  "trendDetail": {
+    "loadErrorPrefix": "Could not load trend: ",
+    "backToAll": "Back to all trends"
+  },
+  "nav": {
+    "brand": "LTR 8.0",
+    "about": "About This Edition",
+    "radar": "Trend Radar",
+    "mobileMenu": "Trend Radar Menu",
+    "download": "Download",
+    "downloadFull": "Download PDF",
+    "fullScreen": "Full Screen",
+    "exitFullScreen": "Exit Full Screen"
+  },
+  "challenges": {
+    "heading": "Challenges"
+  },
+  "outlook": {
+    "heading": "Outlook"
+  },
+  "overviewOfChanges": {
+    "newTrendsHeading": "New Trends",
+    "refinedTrendsHeading": "Refined Trends",
+    "splitBadge": "SPLIT"
+  },
+  "relatedContent": {
+    "heading": "Related Content"
+  },
+  "relatedTrends": {
+    "heading": "Related Trends"
+  },
+  "sources": {
+    "heading": "Sources"
+  },
+  "trendOverview": {
+    "heading": "Trend Overview",
+    "impactLabel": "Impact",
+    "adoptionLabel": "Adoption",
+    "focusAreasLabel": "Focus Areas",
+    "trendAreasLabel": "Trend Clusters",
+    "sectorsLabel": "Sectors",
+    "showMore": "Show more",
+    "showLess": "Show less"
+  },
+  "useCases": {
+    "heading": "Relevance to the Future of Logistics",
+    "prevMobile": "Prev use case",
+    "nextMobile": "Next use case",
+    "prevDesktop": "Previous use case",
+    "nextDesktop": "Next use case"
+  },
+  "downloadTeaser": {
+    "fileTypeLabel": "PDF"
+  },
+  "infographic": {
+    "defaultAlt": "Infographic",
+    "sourceLabel": "Source",
+    "replay": "↻ Replay"
+  },
+  "hoverTile": {
+    "impactLabel": "Impact",
+    "adoptionLabel": "Adoption"
+  }
+}

@@ -1,0 +1,158 @@
+<html>
+
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   <title>Challenge Page</title>
+   <link rel="stylesheet" type="text/css" href="/crypto/cca-new.css">
+</head>
+
+<body onload="display_message()">
+   <nav class="c-nav">
+      <img src="/crypto/dhl-logo.svg" alt="Back to Home">
+   </nav>
+
+   <script type="text/javascript">
+
+      // Polyfill for the startWith function as its not supported in IE
+      // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith#Polyfill
+      if (!String.prototype.startsWith) {
+         Object.defineProperty(String.prototype, 'startsWith', {
+            value: function (search, rawPos) {
+               var pos = rawPos > 0 ? rawPos | 0 : 0;
+               return this.substring(pos, pos + search.length) === search;
+            }
+         });
+      }
+
+      function display_message() {
+         // get the language. Lowercase because safari can act differently
+         var language = navigator.language ? navigator.language.toLowerCase() : 'en';
+         //default language is english
+         var message = "Your request is being processed";
+         var message2 = "Tip : If you encounter an error on DHL.com, click on the DHL logo and try again there! <br>" +
+            "<small> Powered by DHL's open Unified Shipment Tracking API <br>" +
+            "To learn more go to developer.dhl.com </small>";
+         //support for other languages (doing startsWith to avoid missing things like fr-FR, ja-JP)
+         if (language.startsWith('cs')) {
+            message = "Váš požadavek se zpracovává";
+            message2 = "Tip: Pokud se vám na stránkách DHL.com zobrazí chybová hláška, klikněte na logo DHL a zkuste akci znovu opakovat! <br>" +
+               "<small> Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Pro více informací jděte na stránky developer.dhl.com </small>";
+         };
+         if (language.startsWith('da')) {
+            message = "Din forespørgsel behandles";
+            message2 = "Tip : Hvis du oplever problemer på DHL.com, kan du altid klikke på DHL-logoet og forsøge igen. <br>" +
+               "<small> Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Se developer.dhl.com hvis du vil vide mere </small>";
+         };
+         if (language.startsWith('de')) {
+            message = "Ihre Anfrage wird bearbeitet";
+            message2 = "Tipp: Wenn Sie auf DHL.com eine Fehlermeldung erhalten, klicken Sie bitte auf das DHL Logo und versuchen es bitte erneut. <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Um mehr zu erfahren, besuchen Sie bitte developer.dhl.com </small>";
+         };
+         if (language.startsWith('es')) {
+            message = "Tu petición está siendo procesada";
+            message2 = "Consejo : Si encuentra un error en DHL.com, haga clic en el logotipo de DHL y vuelva a intentarlo allí. <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Para obtener más información, visite developer.dhl.com </small>";
+         };
+         if (language.startsWith('fi')) {
+            message = "Pyyntöäsi käsitellään";
+            message2 = "Vinkki : Jos DHL.com-sivulla ilmenee ongelmia, klikkaa DHL-logoa ja yritä uudestaan! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Lue lisää osoitteessa developer.dhl.com </small>";
+         };
+         if (language.startsWith('fr')) {
+            message = "Votre demande est en cours de traitement";
+            message2 = "Conseil  : Si vous rencontrez un problème sur DHL.com, cliquez sur le logo DHL pour réessayer <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Pour en savoir plus, rendez-vous sur developer.dhl.com </small>";
+         };
+         if (language.startsWith('it')) {
+            message = "La tua richiesta è in fase di elaborazione";
+            message2 = "Suggerimento: Se riscontri un errore su DHL.com, clicca sul logo DHL e riprova! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Per scoprire di più consulta il sito developer.dhl.com </small>";
+         };
+         if (language.startsWith('ja')) {
+            message = "リクエストは受け付けされました";
+            message2 = "ヒント：DHL.comでエラーが出た場合、DHLロゴをクリックしてもう一度やり直してください！<br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "詳しくは、developer.dhl.comでご確認ください </small>";
+         };
+         if (language.startsWith('ko')) {
+            message = "요청을 처리 중입니다";
+            message2 = "팁: 오류가 발생하면, DHL 로고를 눌러 다시 시도해 주세요! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "더 알아보려면 developer.dhl.com를 방문해 주세요 </small>";
+         };
+         if (language.startsWith('nl')) {
+            message = "Jouw aanvraag is momenteel in behandeling";
+            message2 = "Tip:  Krijg je een foutmelding op DHL.com, klik dan op het DHL logo en probeer het nog een keer. <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Om meer te weten te komen, ga naar developer.dhl.com </small>";
+         }
+         if (language.startsWith('no')) {
+            message = "Din forespørsel blir behandlet";
+            message2 = "Tips : Hvis du får feilmelding på DHL.com, klikk på DHL-logoen og forsøk igjen! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Les mer på developer.dhl.com </small>";
+         }
+         if (language.startsWith('pl')) {
+            message = "Twoje zapytanie jest przetwarzane";
+            message2 = "Wskazówka: jeśli napotkasz błąd na DHL.com, kliknij logo DHL i spróbuj ponownie! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Aby dowiedzieć się więcej, wejdź na stronę developer.dhl.com </small>";
+         }
+         if (language.startsWith('pt')) {
+            message = "O seu pedido está a ser processado";
+            message2 = "Dica: Se encontrar um erro na página DHL.com, clique no logo DHL e tente novamente! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Para saber mais vá a developer.dhl.com </small>";
+         }
+         if (language.startsWith('pt_br')) {
+            message = "Sua solicitação está sendo processada";
+            message2 = "Dica: Se você encontrar um erro em DHL.com, clique no logotipo da DHL e tente novamente! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Para saber mais, acesse developer.dhl.com </small>";
+         }
+         if (language.startsWith('ru')) {
+            message = "Ваш запрос обрабатывается";
+            message2 = "Совет: Если в ходе работы с сайтом DHL.com возникнет ошибка, пожалуйста, кликните на логотип DHL и повторите попытку. <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Для получения более подробной информации, пожалуйста, перейдите на сайт developer.dhl.com. </small>";
+         }
+         if (language.startsWith('sk')) {
+            message = "Vaša požiadavka sa spracováva";
+            message2 = "Tip : Ak narazíte na chybu na DHL.com, kliknite na logo DHL a skúste to znova! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "Ďalšie informácie nájdete na adrese developer.dhl.com </small>";
+         }
+         if (language.startsWith('sv')) {
+            message = "Din förfrågan behandlas";
+            message2 = "Tips:  Om du stöter på ett fel på DHL.com, klicka på DHL-loggan och försök igen! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "För att lära dig mer, gå till developer.dhl.com </small>";
+         }
+         if (language.startsWith('zh')) {
+            message = "您的请求正在处理中";
+            message2 = "提示：如果您在 DHL 网站上遇到错误，请单击 DHL 标志并重试！<br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "想了解更多信息，请访问 developer.dhl.com </small>";
+         }
+         if (language.startsWith('zh_tw')) {
+            message = "您的要求正在處理中";
+            message2 = "小秘訣: 如果您在瀏覽DHL網站時遭遇錯誤,請點選DHL標誌並再試一次! <br>" +
+               "<small>Powered by DHL's open Unified Shipment Tracking API <br>" +
+               "若要瞭解更多,請前往開發者網站 (developer.dhl.com) </small>";
+         }
+         document.getElementById('sec-if-cpt-message').innerHTML = '<span class="message-text-red">' + message + '</span>' + '<span class="message-text">' + message2 + '</span>';
+      }
+   </script>
+   <div id="sec-if-customtext-container">
+      <div id="sec-if-cpt-message" class="modal-body"></div>
+   </div>
+</body>
+
+</html>

@@ -1,0 +1,784 @@
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616606.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312686326.woff2) format('woff2');
+font-weight:500;
+font-display:swap;
+font-family:'Assistant-Medium';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612047.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614047.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615646.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312613540.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617192.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312683146.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312684090.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312611482.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617934.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612962.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617934.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312679614.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312680502.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312681583.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312684964.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312685526.woff2) format('woff2');
+font-weight:250;
+font-display:swap;
+font-family:'Assistant-ExtraLight';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612047.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615154.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617510.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610261.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612495.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610888.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312611482.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616195.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618486.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312677719.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312679203.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312685891.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Assistant-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612495.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618939.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618939.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312680824.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312681250.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312682341.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614047.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615646.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616195.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312686699.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Assistant-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612962.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617192.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312613540.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614700.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615154.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617510.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312681972.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312683666.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312684530.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610888.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312678300.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312678724.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312679951.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312682811.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610261.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614700.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616606.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618486.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610261.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610888.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312611482.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612047.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612495.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612962.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312613540.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614047.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614700.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615154.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615646.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616195.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616606.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617192.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617510.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617934.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618486.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618939.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610261.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610888.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312611482.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612047.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612495.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612962.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312613540.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614047.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614700.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615154.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615646.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616195.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616606.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617192.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617510.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617934.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618486.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618939.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616606.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612047.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-LightItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614047.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'phenom-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615646.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617192.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612962.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617934.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-Bold';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610261.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Black';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312612495.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Web-BoldItalic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312610888.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Arabic-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312611482.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Italic';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312616195.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery-Web-Regular';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618486.woff2) format('woff2');
+font-weight:800;
+font-display:swap;
+font-family:'Delivery_Viet_W_CdBlk';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312618939.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'Delivery_Viet_W_Rg';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312613540.woff2) format('woff2');
+font-weight:300;
+font-display:swap;
+font-family:'Delivery-Web-Condensed-Light';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312614700.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'platform-font';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312615154.woff2) format('woff2');
+font-weight:400;
+font-display:swap;
+font-family:'internalmobility';
+font-style:normal;
+}
+@font-face {
+src:url(https://assets.phenompeople.com/CareerConnectResources/prod/DPDHGLOBAL/canvas/font/font-1770312617510.woff2) format('woff2');
+font-weight:700;
+font-display:swap;
+font-family:'Delivery-Arabic-Web-Bold';
+font-style:normal;
+}

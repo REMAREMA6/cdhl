@@ -1,0 +1,1593 @@
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-color-duil-alias-color-categorical-07: #fb9a99ff;
+  --duil303-dui-color-duil-alias-color-categorical-06: #b359f8ff;
+  --duil303-dui-color-duil-alias-color-categorical-05: #60dc6cff;
+  --duil303-dui-color-duil-alias-color-categorical-04: #ee6fcaff;
+  --duil303-dui-color-duil-alias-color-categorical-03: #4fc4c5ff;
+  --duil303-dui-color-duil-alias-color-categorical-02: #f06f3bff;
+  --duil303-dui-color-duil-alias-color-categorical-01: #4d73feff;
+  --duil303-dui-color-duil-alias-post-yellow-050: #ffeda9ff;
+  --duil303-dui-color-duil-alias-post-yellow-025: #fffae6ff;
+  --duil303-dui-color-duil-alias-post-yellow-075: #ffe37bff;
+  --duil303-dui-color-duil-alias-post-yellow-950: #1b1500ff;
+  --duil303-dui-color-duil-alias-post-yellow-900: #271f00ff;
+  --duil303-dui-color-duil-alias-post-yellow-850: #403300ff;
+  --duil303-dui-color-duil-alias-post-yellow-800: #514000ff;
+  --duil303-dui-color-duil-alias-post-yellow-750: #594700ff;
+  --duil303-dui-color-duil-alias-post-yellow-700: #675300ff;
+  --duil303-dui-color-duil-alias-post-yellow-650: #765e00ff;
+  --duil303-dui-color-duil-alias-post-yellow-600: #7f6500ff;
+  --duil303-dui-color-duil-alias-post-yellow-500: #8e7100ff;
+  --duil303-dui-color-duil-alias-post-yellow-400: #a68500ff;
+  --duil303-dui-color-duil-alias-post-yellow-300: #c69e00ff;
+  --duil303-dui-color-duil-alias-post-yellow-200: #d1a700ff;
+  --duil303-dui-color-duil-alias-post-yellow-150: #ddb100ff;
+  --duil303-dui-color-duil-alias-post-yellow-100: #ffcc00ff;
+  --duil303-dui-color-duil-alias-black-alpha-075: #00000014;
+  --duil303-dui-color-duil-alias-black-alpha-050: #0000000a;
+  --duil303-dui-color-duil-alias-black-alpha-025: #00000005;
+  --duil303-dui-color-duil-alias-black-alpha-950: #000000eb;
+  --duil303-dui-color-duil-alias-black-alpha-900: #000000de;
+  --duil303-dui-color-duil-alias-black-alpha-850: #000000cc;
+  --duil303-dui-color-duil-alias-black-alpha-800: #000000bd;
+  --duil303-dui-color-duil-alias-black-alpha-750: #000000b8;
+  --duil303-dui-color-duil-alias-black-alpha-700: #000000ab;
+  --duil303-dui-color-duil-alias-black-alpha-650: #0000009e;
+  --duil303-dui-color-duil-alias-black-alpha-600: #00000094;
+  --duil303-dui-color-duil-alias-black-alpha-500: #0000008a;
+  --duil303-dui-color-duil-alias-black-alpha-400: #00000078;
+  --duil303-dui-color-duil-alias-black-alpha-300: #0000006b;
+  --duil303-dui-color-duil-alias-black-alpha-200: #0000005c;
+  --duil303-dui-color-duil-alias-black-alpha-150: #0000004a;
+  --duil303-dui-color-duil-alias-black-alpha-100: #0000002e;
+  --duil303-dui-color-duil-alias-white-alpha-075: #ffffff1a;
+  --duil303-dui-color-duil-alias-white-alpha-050: #ffffff0f;
+  --duil303-dui-color-duil-alias-white-alpha-025: #ffffff05;
+  --duil303-dui-color-duil-alias-white-alpha-950: #fffffff0;
+  --duil303-dui-color-duil-alias-white-alpha-900: #ffffffe3;
+  --duil303-dui-color-duil-alias-white-alpha-850: #ffffffc7;
+  --duil303-dui-color-duil-alias-white-alpha-800: #ffffffb3;
+  --duil303-dui-color-duil-alias-white-alpha-750: #ffffffab;
+  --duil303-dui-color-duil-alias-white-alpha-700: #ffffff99;
+  --duil303-dui-color-duil-alias-white-alpha-650: #ffffff8c;
+  --duil303-dui-color-duil-alias-white-alpha-600: #ffffff80;
+  --duil303-dui-color-duil-alias-white-alpha-500: #ffffff75;
+  --duil303-dui-color-duil-alias-white-alpha-400: #ffffff63;
+  --duil303-dui-color-duil-alias-white-alpha-300: #ffffff59;
+  --duil303-dui-color-duil-alias-white-alpha-200: #ffffff4d;
+  --duil303-dui-color-duil-alias-white-alpha-150: #ffffff40;
+  --duil303-dui-color-duil-alias-white-alpha-100: #ffffff2e;
+  --duil303-dui-color-duil-alias-dhl-red-025: #fefafaff;
+  --duil303-dui-color-duil-alias-dhl-red-075: #fae0e2ff;
+  --duil303-dui-color-duil-alias-dhl-red-050: #fdf2f2ff;
+  --duil303-dui-color-duil-alias-dhl-red-950: #340104ff;
+  --duil303-dui-color-duil-alias-dhl-red-900: #4a0206ff;
+  --duil303-dui-color-duil-alias-dhl-red-850: #6e0309ff;
+  --duil303-dui-color-duil-alias-dhl-red-800: #8b030bff;
+  --duil303-dui-color-duil-alias-dhl-red-750: #95040cff;
+  --duil303-dui-color-duil-alias-dhl-red-700: #ad040eff;
+  --duil303-dui-color-duil-alias-dhl-red-650: #c30510ff;
+  --duil303-dui-color-duil-alias-dhl-red-600: #d40511ff;
+  --duil303-dui-color-duil-alias-dhl-red-500: #dc353fff;
+  --duil303-dui-color-duil-alias-dhl-red-400: #e35b63ff;
+  --duil303-dui-color-duil-alias-dhl-red-300: #e67077ff;
+  --duil303-dui-color-duil-alias-dhl-red-200: #ea878dff;
+  --duil303-dui-color-duil-alias-dhl-red-150: #f0a6aaff;
+  --duil303-dui-color-duil-alias-dhl-red-100: #f5c4c7ff;
+  --duil303-dui-color-duil-alias-go-green-050: #eff5f3ff;
+  --duil303-dui-color-duil-alias-go-green-025: #fafcfbff;
+  --duil303-dui-color-duil-alias-go-green-075: #ddeae6ff;
+  --duil303-dui-color-duil-alias-go-green-950: #001911ff;
+  --duil303-dui-color-duil-alias-go-green-900: #002619ff;
+  --duil303-dui-color-duil-alias-go-green-850: #003c28ff;
+  --duil303-dui-color-duil-alias-go-green-800: #004d34ff;
+  --duil303-dui-color-duil-alias-go-green-750: #005439ff;
+  --duil303-dui-color-duil-alias-go-green-700: #006443ff;
+  --duil303-dui-color-duil-alias-go-green-650: #106e4fff;
+  --duil303-dui-color-duil-alias-go-green-600: #1f775aff;
+  --duil303-dui-color-duil-alias-go-green-500: #338369ff;
+  --duil303-dui-color-duil-alias-go-green-400: #50947eff;
+  --duil303-dui-color-duil-alias-go-green-300: #62a08bff;
+  --duil303-dui-color-duil-alias-go-green-200: #7db09fff;
+  --duil303-dui-color-duil-alias-go-green-150: #96bfb2ff;
+  --duil303-dui-color-duil-alias-go-green-100: #bbd6cdff;
+  --duil303-dui-color-duil-alias-warning-050: #fcf2ebff;
+  --duil303-dui-color-duil-alias-warning-025: #fefaf8ff;
+  --duil303-dui-color-duil-alias-warning-075: #fae9dcff;
+  --duil303-dui-color-duil-alias-warning-950: #211206ff;
+  --duil303-dui-color-duil-alias-warning-900: #341b09ff;
+  --duil303-dui-color-duil-alias-warning-850: #4f290eff;
+  --duil303-dui-color-duil-alias-warning-800: #663612ff;
+  --duil303-dui-color-duil-alias-warning-750: #6f3a14ff;
+  --duil303-dui-color-duil-alias-warning-700: #824418ff;
+  --duil303-dui-color-duil-alias-warning-650: #954e1bff;
+  --duil303-dui-color-duil-alias-warning-600: #a5571eff;
+  --duil303-dui-color-duil-alias-warning-500: #b55f21ff;
+  --duil303-dui-color-duil-alias-warning-400: #d06d26ff;
+  --duil303-dui-color-duil-alias-warning-300: #e37729ff;
+  --duil303-dui-color-duil-alias-warning-200: #e88d4cff;
+  --duil303-dui-color-duil-alias-warning-150: #eda673ff;
+  --duil303-dui-color-duil-alias-warning-100: #f4ccaeff;
+  --duil303-dui-color-duil-alias-information-050: #ecf5fbff;
+  --duil303-dui-color-duil-alias-information-025: #f9fcfeff;
+  --duil303-dui-color-duil-alias-information-075: #d5e9f7ff;
+  --duil303-dui-color-duil-alias-information-950: #001726ff;
+  --duil303-dui-color-duil-alias-information-900: #002843ff;
+  --duil303-dui-color-duil-alias-information-850: #00365aff;
+  --duil303-dui-color-duil-alias-information-800: #004573ff;
+  --duil303-dui-color-duil-alias-information-750: #004b7dff;
+  --duil303-dui-color-duil-alias-information-700: #005893ff;
+  --duil303-dui-color-duil-alias-information-650: #0064a7ff;
+  --duil303-dui-color-duil-alias-information-600: #006fb9ff;
+  --duil303-dui-color-duil-alias-information-500: #007accff;
+  --duil303-dui-color-duil-alias-information-400: #278ed4ff;
+  --duil303-dui-color-duil-alias-information-300: #449ddaff;
+  --duil303-dui-color-duil-alias-information-200: #5dabdfff;
+  --duil303-dui-color-duil-alias-information-150: #82bee6ff;
+  --duil303-dui-color-duil-alias-information-100: #b1d6efff;
+  --duil303-dui-color-duil-alias-neutral-white: #ffffffff;
+  --duil303-dui-color-duil-alias-neutral-black: #000000ff;
+  --duil303-dui-color-duil-alias-neutral-050: #f5f5f5ff;
+  --duil303-dui-color-duil-alias-neutral-075: #ebebebff;
+  --duil303-dui-color-duil-alias-neutral-025: #fafafaff;
+  --duil303-dui-color-duil-alias-neutral-950: #141414ff;
+  --duil303-dui-color-duil-alias-neutral-900: #212121ff;
+  --duil303-dui-color-duil-alias-neutral-850: #333333ff;
+  --duil303-dui-color-duil-alias-neutral-800: #424242ff;
+  --duil303-dui-color-duil-alias-neutral-750: #474747ff;
+  --duil303-dui-color-duil-alias-neutral-700: #545454ff;
+  --duil303-dui-color-duil-alias-neutral-650: #616161ff;
+  --duil303-dui-color-duil-alias-neutral-600: #6b6b6bff;
+  --duil303-dui-color-duil-alias-neutral-500: #757575ff;
+  --duil303-dui-color-duil-alias-neutral-400: #878787ff;
+  --duil303-dui-color-duil-alias-neutral-300: #949494ff;
+  --duil303-dui-color-duil-alias-neutral-200: #a3a3a3ff;
+  --duil303-dui-color-duil-alias-neutral-150: #b5b5b5ff;
+  --duil303-dui-color-duil-alias-neutral-100: #d1d1d1ff;
+  --duil303-dui-color-duil-alias-positive-025: #f9fcf5ff;
+  --duil303-dui-color-duil-alias-positive-075: #e2f1d0ff;
+  --duil303-dui-color-duil-alias-positive-050: #eff8e6ff;
+  --duil303-dui-color-duil-alias-positive-950: #0f1804ff;
+  --duil303-dui-color-duil-alias-positive-900: #172507ff;
+  --duil303-dui-color-duil-alias-positive-850: #243a0aff;
+  --duil303-dui-color-duil-alias-positive-800: #2e4a0dff;
+  --duil303-dui-color-duil-alias-positive-750: #33510fff;
+  --duil303-dui-color-duil-alias-positive-700: #3b5f11ff;
+  --duil303-dui-color-duil-alias-positive-650: #436b13ff;
+  --duil303-dui-color-duil-alias-positive-600: #4b7816ff;
+  --duil303-dui-color-duil-alias-positive-500: #518217ff;
+  --duil303-dui-color-duil-alias-positive-400: #5d951bff;
+  --duil303-dui-color-duil-alias-positive-300: #66a41eff;
+  --duil303-dui-color-duil-alias-positive-200: #76bd22ff;
+  --duil303-dui-color-duil-alias-positive-150: #8fc94aff;
+  --duil303-dui-color-duil-alias-positive-100: #bcdf93ff;
+  --duil303-dui-color-duil-alias-negative-050: #fdf2f3ff;
+  --duil303-dui-color-duil-alias-negative-025: #fefafaff;
+  --duil303-dui-color-duil-alias-negative-075: #f9e1e3ff;
+  --duil303-dui-color-duil-alias-negative-950: #300306ff;
+  --duil303-dui-color-duil-alias-negative-900: #470409ff;
+  --duil303-dui-color-duil-alias-negative-850: #6d060fff;
+  --duil303-dui-color-duil-alias-negative-800: #890812ff;
+  --duil303-dui-color-duil-alias-negative-750: #940814ff;
+  --duil303-dui-color-duil-alias-negative-700: #ac0a17ff;
+  --duil303-dui-color-duil-alias-negative-650: #c30b1aff;
+  --duil303-dui-color-duil-alias-negative-600: #d41625ff;
+  --duil303-dui-color-duil-alias-negative-500: #da3845ff;
+  --duil303-dui-color-duil-alias-negative-400: #e15b66ff;
+  --duil303-dui-color-duil-alias-negative-300: #e46f79ff;
+  --duil303-dui-color-duil-alias-negative-200: #e98890ff;
+  --duil303-dui-color-duil-alias-negative-150: #eea3a9ff;
+  --duil303-dui-color-duil-alias-negative-100: #f4c3c7ff;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-opacity-05: 5%;
+  --duil303-dui-opacity-08: 8%;
+  --duil303-dui-opacity-80: 80%;
+  --duil303-dui-opacity-70: 70%;
+  --duil303-dui-opacity-60: 60%;
+  --duil303-dui-opacity-45: 45%;
+  --duil303-dui-opacity-30: 30%;
+  --duil303-dui-opacity-20: 20%;
+  --duil303-dui-opacity-10: 10%;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-full: 100%;
+  --duil303-dui-size-56x: calc(var(--duil303-dui-size-theme) * 7rem); /* 112/baseFontSize (16) */
+  --duil303-dui-size-200x: calc(var(--duil303-dui-size-theme) * 25rem); /* 400/baseFontSize (16) */
+  --duil303-dui-size-150x: calc(var(--duil303-dui-size-theme) * 18.75rem); /* 300/baseFontSize (16) */
+  --duil303-dui-size-100x: calc(var(--duil303-dui-size-theme) * 12.5rem); /* 200/baseFontSize (16) */
+  --duil303-dui-size-90x: calc(var(--duil303-dui-size-theme) * 11.25rem); /* 180/baseFontSize (16) */
+  --duil303-dui-size-80x: calc(var(--duil303-dui-size-theme) * 10rem); /* 160/baseFontSize (16) */
+  --duil303-dui-size-72x: calc(var(--duil303-dui-size-theme) * 9rem); /* 144/baseFontSize (16) */
+  --duil303-dui-size-64x: calc(var(--duil303-dui-size-theme) * 8rem); /* 128/baseFontSize (16) */
+  --duil303-dui-size-50x: calc(var(--duil303-dui-size-theme) * 6.25rem); /* 100/baseFontSize (16) */
+  --duil303-dui-size-48x: calc(var(--duil303-dui-size-theme) * 6rem); /* 96/baseFontSize (16) */
+  --duil303-dui-size-40x: calc(var(--duil303-dui-size-theme) * 5rem); /* 80/baseFontSize (16) */
+  --duil303-dui-size-32x: calc(var(--duil303-dui-size-theme) * 4rem); /* 64/baseFontSize (16) */
+  --duil303-dui-size-24x: calc(var(--duil303-dui-size-theme) * 3rem); /* 48/baseFontSize (16) */
+  --duil303-dui-size-20x: calc(var(--duil303-dui-size-theme) * 2.5rem); /* 40/baseFontSize (16) */
+  --duil303-dui-size-16x: calc(var(--duil303-dui-size-theme) * 2rem); /* 32/baseFontSize (16) */
+  --duil303-dui-size-12x: calc(var(--duil303-dui-size-theme) * 1.5rem); /* 24/baseFontSize (16) */
+  --duil303-dui-size-11x: calc(var(--duil303-dui-size-theme) * 1.375rem); /* 22/baseFontSize (16) */
+  --duil303-dui-size-10x: calc(var(--duil303-dui-size-theme) * 1.25rem); /* 20/baseFontSize (16) */
+  --duil303-dui-size-9x: calc(var(--duil303-dui-size-theme) * 1.125rem); /* 18/baseFontSize (16) */
+  --duil303-dui-size-8x: calc(var(--duil303-dui-size-theme) * 1rem); /* 16/baseFontSize (16) */
+  --duil303-dui-size-7x: calc(var(--duil303-dui-size-theme) * 0.875rem); /* 14/baseFontSize (16) */
+  --duil303-dui-size-6x: calc(var(--duil303-dui-size-theme) * 0.75rem); /* 12/baseFontSize (16) */
+  --duil303-dui-size-5x: calc(var(--duil303-dui-size-theme) * 0.625rem); /* 10/baseFontSize (16) */
+  --duil303-dui-size-4x: calc(var(--duil303-dui-size-theme) * 0.5rem); /* 8/baseFontSize (16) */
+  --duil303-dui-size-3x: calc(var(--duil303-dui-size-theme) * 0.375rem); /* 6/baseFontSize (16) */
+  --duil303-dui-size-2x: calc(var(--duil303-dui-size-theme) * 0.25rem); /* 4/baseFontSize (16) */
+  --duil303-dui-size-1x: calc(var(--duil303-dui-size-theme) * 0.125rem); /* 2/baseFontSize (16) */
+  --duil303-dui-size-1: calc(var(--duil303-dui-size-theme) * 0.0625rem); /* 1/baseFontSize (16) */
+  --duil303-dui-size-0: 0;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-box-radius-tight: var(--duil303-dui-size-4x);
+  --duil303-dui-box-radius-compact: var(--duil303-dui-size-6x);
+  --duil303-dui-box-radius-standard: var(--duil303-dui-size-8x);
+  --duil303-dui-box-radius-hero: var(--duil303-dui-size-12x);
+  --duil303-dui-box-radius-display: var(--duil303-dui-size-16x);
+  --duil303-dui-box-padding-none: var(--duil303-dui-size-0);
+  --duil303-dui-box-padding-extra-tight: var(--duil303-dui-size-2x);
+  --duil303-dui-box-padding-tight: var(--duil303-dui-size-4x);
+  --duil303-dui-box-padding-compact: var(--duil303-dui-size-6x);
+  --duil303-dui-box-padding-standard: var(--duil303-dui-size-8x);
+  --duil303-dui-box-padding-relaxed: var(--duil303-dui-size-12x);
+  --duil303-dui-box-padding-roomy: var(--duil303-dui-size-16x);
+  --duil303-dui-box-padding-extra-roomy: var(--duil303-dui-size-20x);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-breakpoint-xs: 0; /* Starting point (0px) */
+  --duil303-dui-breakpoint-xl: calc(var(--duil303-dui-size-theme) * 85.3125rem); /* Standard Desktop size (1365px) */
+  --duil303-dui-breakpoint-sm: calc(var(--duil303-dui-size-theme) * 20rem); /* Average Mobile size (320px) */
+  --duil303-dui-breakpoint-md: calc(var(--duil303-dui-size-theme) * 48rem); /* Portrait Tablet (768px) */
+  --duil303-dui-breakpoint-lg: calc(var(--duil303-dui-size-theme) * 64rem); /* Landscape Tablet, or a Small Desktop (1024px) */
+  --duil303-dui-breakpoint-3xl: calc(var(--duil303-dui-size-theme) * 160rem); /* Very Large desktop (2560px) */
+  --duil303-dui-breakpoint-2xl: calc(var(--duil303-dui-size-theme) * 120rem); /* Large desktop (1920px) */
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-high: var(--duil303-dui-color-duil-alias-positive-800);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-mid: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-low: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-neutral: var(--duil303-dui-color-duil-alias-neutral-200);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-low: var(--duil303-dui-color-duil-alias-negative-400);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-mid: var(--duil303-dui-color-duil-alias-negative-600);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-high: var(--duil303-dui-color-duil-alias-negative-800);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-info-subtle: var(--duil303-dui-color-duil-alias-information-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-info: var(--duil303-dui-color-duil-alias-information-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-success-subtle: var(--duil303-dui-color-duil-alias-positive-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-success: var(--duil303-dui-color-duil-alias-positive-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-warning-subtle: var(--duil303-dui-color-duil-alias-warning-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-warning: var(--duil303-dui-color-duil-alias-warning-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-error-subtle: var(--duil303-dui-color-duil-alias-negative-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-error: var(--duil303-dui-color-duil-alias-negative-600);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-warning-900);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-warning-750);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-warning-600);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-warning-400);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-warning-300);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-warning-200);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-warning-100);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-positive-900);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-positive-750);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-positive-300);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-positive-200);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-information-900);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-information-750);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-information-600);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-information-400);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-information-300);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-information-200);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-information-100);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-07: var(--duil303-dui-color-duil-alias-color-categorical-07);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-06: var(--duil303-dui-color-duil-alias-color-categorical-06);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-05: var(--duil303-dui-color-duil-alias-color-categorical-05);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-04: var(--duil303-dui-color-duil-alias-color-categorical-04);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-03: var(--duil303-dui-color-duil-alias-color-categorical-03);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-02: var(--duil303-dui-color-duil-alias-color-categorical-02);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-01: var(--duil303-dui-color-duil-alias-color-categorical-01);
+    --duil303-dui-colors-action-foreground-ghost-functional-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-ghost-functional-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-ghost-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-ghost-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-action-foreground-tonal-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-tonal-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-secondary-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+    --duil303-dui-colors-action-foreground-secondary-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-700);
+    --duil303-dui-colors-action-foreground-secondary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-secondary-pressed: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-action-foreground-secondary-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+    --duil303-dui-colors-action-foreground-secondary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-secondary-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+    --duil303-dui-colors-action-foreground-secondary-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-secondary-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-colors-action-foreground-secondary-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-action-foreground-secondary-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-800);
+    --duil303-dui-colors-action-foreground-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-primary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-functional-pressed: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-action-foreground-text-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+    --duil303-dui-colors-action-foreground-text-default-2: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-functional-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-text-functional-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+    --duil303-dui-colors-action-foreground-text-functional-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-text-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+    --duil303-dui-colors-action-foreground-text-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-700);
+    --duil303-dui-colors-action-foreground-text-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-foreground-text-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-colors-action-foreground-text-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-action-foreground-text-highlight-muted: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-colors-action-foreground-text-highlight-visited: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-colors-action-background-ghost-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-075);
+    --duil303-dui-colors-action-background-ghost-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-050);
+    --duil303-dui-colors-action-background-ghost-pressed: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-background-ghost-hover: var(--duil303-dui-color-duil-alias-black-alpha-100);
+    --duil303-dui-colors-action-background-tonal-disabled: var(--duil303-dui-color-duil-alias-black-alpha-025);
+    --duil303-dui-colors-action-background-tonal-pressed: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-background-tonal-hover: var(--duil303-dui-color-duil-alias-black-alpha-100);
+    --duil303-dui-colors-action-background-tonal-default: var(--duil303-dui-color-duil-alias-black-alpha-050);
+    --duil303-dui-colors-action-background-secondary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-action-background-secondary-highlight-default: var(--duil303-dui-color-duil-alias-white-alpha-025);
+    --duil303-dui-colors-action-background-primary-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+    --duil303-dui-colors-action-background-primary-positive-hover: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-action-background-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+    --duil303-dui-colors-action-background-primary-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-background-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-background-primary-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-action-background-primary-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-colors-action-background-primary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-stroke-neutral: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-stroke-information: var(--duil303-dui-color-duil-alias-information-650);
+    --duil303-dui-colors-stroke-positive: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-stroke-negative: var(--duil303-dui-color-duil-alias-negative-700);
+    --duil303-dui-colors-stroke-warning: var(--duil303-dui-color-duil-alias-warning-600);
+    --duil303-dui-colors-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-stroke-secondary: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-stroke-tertiary: var(--duil303-dui-color-duil-alias-black-alpha-150);
+    --duil303-dui-colors-stroke-muted: var(--duil303-dui-color-duil-alias-black-alpha-075);
+    --duil303-dui-colors-stroke-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-stroke-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-stroke-functional-scroll-bar: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-colors-stroke-functional-divider: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-colors-stroke-functional-focus: var(--duil303-dui-color-duil-alias-information-500);
+    --duil303-dui-colors-stroke-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-stroke-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-stroke-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-background-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-background-positive: var(--duil303-dui-color-duil-alias-positive-050);
+    --duil303-dui-colors-background-negative: var(--duil303-dui-color-duil-alias-negative-075);
+    --duil303-dui-colors-background-information: var(--duil303-dui-color-duil-alias-information-075);
+    --duil303-dui-colors-background-warning: var(--duil303-dui-color-duil-alias-warning-075);
+    --duil303-dui-colors-background-base: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-background-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-background-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-background-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-background-secondary: var(--duil303-dui-color-duil-alias-neutral-025);
+    --duil303-dui-colors-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-colors-background-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-background-functional-brand: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-background-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+    --duil303-dui-colors-background-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-background-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-background-functional-skeleton: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-colors-foreground-neutral: var(--duil303-dui-color-duil-alias-neutral-800);
+    --duil303-dui-colors-foreground-information: var(--duil303-dui-color-duil-alias-information-850);
+    --duil303-dui-colors-foreground-positive: var(--duil303-dui-color-duil-alias-positive-850);
+    --duil303-dui-colors-foreground-negative: var(--duil303-dui-color-duil-alias-negative-700);
+    --duil303-dui-colors-foreground-warning: var(--duil303-dui-color-duil-alias-warning-750);
+    --duil303-dui-colors-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-colors-foreground-tertiary: var(--duil303-dui-color-duil-alias-neutral-150);
+    --duil303-dui-colors-foreground-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-foreground-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-foreground-functional-dhl-red: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-foreground-functional-brand: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-foreground-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+    --duil303-dui-colors-foreground-functional-neutral: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-colors-foreground-functional-error: var(--duil303-dui-color-duil-alias-negative-600);
+    --duil303-dui-colors-foreground-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-foreground-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-foreground-functional-important: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-colors-icons-neutral: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-colors-icons-information: var(--duil303-dui-color-duil-alias-information-750);
+    --duil303-dui-colors-icons-warning: var(--duil303-dui-color-duil-alias-warning-650);
+    --duil303-dui-colors-icons-positive: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-icons-negative: var(--duil303-dui-color-duil-alias-negative-700);
+    --duil303-dui-colors-icons-primary: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-icons-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-icons-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-icons-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-icons-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  }
+}
+
+html[data-dui-theme="theme-light"]:root {
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-high: var(--duil303-dui-color-duil-alias-positive-800);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-mid: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-low: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-neutral: var(--duil303-dui-color-duil-alias-neutral-200);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-low: var(--duil303-dui-color-duil-alias-negative-400);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-mid: var(--duil303-dui-color-duil-alias-negative-600);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-high: var(--duil303-dui-color-duil-alias-negative-800);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-info-subtle: var(--duil303-dui-color-duil-alias-information-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-info: var(--duil303-dui-color-duil-alias-information-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-success-subtle: var(--duil303-dui-color-duil-alias-positive-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-success: var(--duil303-dui-color-duil-alias-positive-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-warning-subtle: var(--duil303-dui-color-duil-alias-warning-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-warning: var(--duil303-dui-color-duil-alias-warning-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-error-subtle: var(--duil303-dui-color-duil-alias-negative-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-error: var(--duil303-dui-color-duil-alias-negative-600);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-warning-900);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-warning-750);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-warning-600);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-warning-400);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-warning-300);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-warning-200);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-warning-100);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-positive-900);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-positive-750);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-positive-300);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-positive-200);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-information-900);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-information-750);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-information-600);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-information-400);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-information-300);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-information-200);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-information-100);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-07: var(--duil303-dui-color-duil-alias-color-categorical-07);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-06: var(--duil303-dui-color-duil-alias-color-categorical-06);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-05: var(--duil303-dui-color-duil-alias-color-categorical-05);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-04: var(--duil303-dui-color-duil-alias-color-categorical-04);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-03: var(--duil303-dui-color-duil-alias-color-categorical-03);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-02: var(--duil303-dui-color-duil-alias-color-categorical-02);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-01: var(--duil303-dui-color-duil-alias-color-categorical-01);
+  --duil303-dui-colors-action-foreground-ghost-functional-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-ghost-functional-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-ghost-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-ghost-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-action-foreground-tonal-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-tonal-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-secondary-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+  --duil303-dui-colors-action-foreground-secondary-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-700);
+  --duil303-dui-colors-action-foreground-secondary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-secondary-pressed: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-action-foreground-secondary-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+  --duil303-dui-colors-action-foreground-secondary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-secondary-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+  --duil303-dui-colors-action-foreground-secondary-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-secondary-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-colors-action-foreground-secondary-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-action-foreground-secondary-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-800);
+  --duil303-dui-colors-action-foreground-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-primary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-functional-pressed: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-action-foreground-text-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+  --duil303-dui-colors-action-foreground-text-default-2: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-functional-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-text-functional-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+  --duil303-dui-colors-action-foreground-text-functional-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-text-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+  --duil303-dui-colors-action-foreground-text-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-700);
+  --duil303-dui-colors-action-foreground-text-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-highlight-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-foreground-text-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-colors-action-foreground-text-highlight-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-action-foreground-text-highlight-muted: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-colors-action-foreground-text-highlight-visited: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-colors-action-background-ghost-highlight-pressed: var(--duil303-dui-color-duil-alias-dhl-red-075);
+  --duil303-dui-colors-action-background-ghost-highlight-hover: var(--duil303-dui-color-duil-alias-dhl-red-050);
+  --duil303-dui-colors-action-background-ghost-pressed: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-background-ghost-hover: var(--duil303-dui-color-duil-alias-black-alpha-100);
+  --duil303-dui-colors-action-background-tonal-disabled: var(--duil303-dui-color-duil-alias-black-alpha-025);
+  --duil303-dui-colors-action-background-tonal-pressed: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-background-tonal-hover: var(--duil303-dui-color-duil-alias-black-alpha-100);
+  --duil303-dui-colors-action-background-tonal-default: var(--duil303-dui-color-duil-alias-black-alpha-050);
+  --duil303-dui-colors-action-background-secondary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-action-background-secondary-highlight-default: var(--duil303-dui-color-duil-alias-white-alpha-025);
+  --duil303-dui-colors-action-background-primary-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+  --duil303-dui-colors-action-background-primary-positive-hover: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-action-background-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-white-alpha-500);
+  --duil303-dui-colors-action-background-primary-inverted-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-background-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-background-primary-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-action-background-primary-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-colors-action-background-primary-disabled: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-stroke-neutral: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-stroke-information: var(--duil303-dui-color-duil-alias-information-650);
+  --duil303-dui-colors-stroke-positive: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-stroke-negative: var(--duil303-dui-color-duil-alias-negative-700);
+  --duil303-dui-colors-stroke-warning: var(--duil303-dui-color-duil-alias-warning-600);
+  --duil303-dui-colors-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-stroke-secondary: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-stroke-tertiary: var(--duil303-dui-color-duil-alias-black-alpha-150);
+  --duil303-dui-colors-stroke-muted: var(--duil303-dui-color-duil-alias-black-alpha-075);
+  --duil303-dui-colors-stroke-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-stroke-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-stroke-functional-scroll-bar: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-colors-stroke-functional-divider: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-colors-stroke-functional-focus: var(--duil303-dui-color-duil-alias-information-500);
+  --duil303-dui-colors-stroke-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-stroke-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-stroke-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-background-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-background-positive: var(--duil303-dui-color-duil-alias-positive-050);
+  --duil303-dui-colors-background-negative: var(--duil303-dui-color-duil-alias-negative-075);
+  --duil303-dui-colors-background-information: var(--duil303-dui-color-duil-alias-information-075);
+  --duil303-dui-colors-background-warning: var(--duil303-dui-color-duil-alias-warning-075);
+  --duil303-dui-colors-background-base: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-background-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-background-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-background-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-background-secondary: var(--duil303-dui-color-duil-alias-neutral-025);
+  --duil303-dui-colors-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-colors-background-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-background-functional-brand: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-background-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+  --duil303-dui-colors-background-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-background-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-background-functional-skeleton: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-colors-foreground-neutral: var(--duil303-dui-color-duil-alias-neutral-800);
+  --duil303-dui-colors-foreground-information: var(--duil303-dui-color-duil-alias-information-850);
+  --duil303-dui-colors-foreground-positive: var(--duil303-dui-color-duil-alias-positive-850);
+  --duil303-dui-colors-foreground-negative: var(--duil303-dui-color-duil-alias-negative-700);
+  --duil303-dui-colors-foreground-warning: var(--duil303-dui-color-duil-alias-warning-750);
+  --duil303-dui-colors-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-colors-foreground-tertiary: var(--duil303-dui-color-duil-alias-neutral-150);
+  --duil303-dui-colors-foreground-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-foreground-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-foreground-functional-dhl-red: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-foreground-functional-brand: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-foreground-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+  --duil303-dui-colors-foreground-functional-neutral: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-colors-foreground-functional-error: var(--duil303-dui-color-duil-alias-negative-600);
+  --duil303-dui-colors-foreground-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-foreground-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-foreground-functional-important: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-colors-icons-neutral: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-colors-icons-information: var(--duil303-dui-color-duil-alias-information-750);
+  --duil303-dui-colors-icons-warning: var(--duil303-dui-color-duil-alias-warning-650);
+  --duil303-dui-colors-icons-positive: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-icons-negative: var(--duil303-dui-color-duil-alias-negative-700);
+  --duil303-dui-colors-icons-primary: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-icons-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-icons-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-icons-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-icons-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  }@media (prefers-color-scheme: dark) {
+  :root {
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-high: var(--duil303-dui-color-duil-alias-positive-800);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-mid: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-low: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-neutral: var(--duil303-dui-color-duil-alias-neutral-200);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-low: var(--duil303-dui-color-duil-alias-negative-400);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-mid: var(--duil303-dui-color-duil-alias-negative-600);
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-high: var(--duil303-dui-color-duil-alias-negative-800);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-info-subtle: var(--duil303-dui-color-duil-alias-information-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-info: var(--duil303-dui-color-duil-alias-information-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-success-subtle: var(--duil303-dui-color-duil-alias-positive-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-success: var(--duil303-dui-color-duil-alias-positive-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-warning-subtle: var(--duil303-dui-color-duil-alias-warning-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-warning: var(--duil303-dui-color-duil-alias-warning-500);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-error-subtle: var(--duil303-dui-color-duil-alias-negative-200);
+    --duil303-dui-colors-data-viz-feedback-fill-feedback-error: var(--duil303-dui-color-duil-alias-negative-600);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-warning-900);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-warning-750);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-warning-600);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-warning-400);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-warning-300);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-warning-200);
+    --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-warning-100);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-positive-900);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-positive-750);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-positive-600);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-positive-300);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-positive-200);
+    --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-information-900);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-information-750);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-information-600);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-information-400);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-information-300);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-information-200);
+    --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-information-100);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-07: var(--duil303-dui-color-duil-alias-color-categorical-07);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-06: var(--duil303-dui-color-duil-alias-color-categorical-06);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-05: var(--duil303-dui-color-duil-alias-color-categorical-05);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-04: var(--duil303-dui-color-duil-alias-color-categorical-04);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-03: var(--duil303-dui-color-duil-alias-color-categorical-03);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-02: var(--duil303-dui-color-duil-alias-color-categorical-02);
+    --duil303-dui-colors-data-viz-categorical-fill-categorical-01: var(--duil303-dui-color-duil-alias-color-categorical-01);
+    --duil303-dui-colors-action-foreground-ghost-functional-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-ghost-functional-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-ghost-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-ghost-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-tonal-disabled: var(--duil303-dui-color-duil-alias-white-alpha-600);
+    --duil303-dui-colors-action-foreground-tonal-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-secondary-inverted-disabled: var(--duil303-dui-color-duil-alias-black-alpha-600);
+    --duil303-dui-colors-action-foreground-secondary-inverted-hover: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-action-foreground-secondary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-secondary-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+    --duil303-dui-colors-action-foreground-secondary-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+    --duil303-dui-colors-action-foreground-secondary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-secondary-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-foreground-secondary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-secondary-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-foreground-secondary-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-secondary-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-750);
+    --duil303-dui-colors-action-foreground-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-action-foreground-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-primary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-functional-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+    --duil303-dui-colors-action-foreground-text-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+    --duil303-dui-colors-action-foreground-text-default-2: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-action-foreground-text-functional-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-text-functional-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-foreground-text-functional-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-inverted-disabled: var(--duil303-dui-color-duil-alias-black-alpha-600);
+    --duil303-dui-colors-action-foreground-text-inverted-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+    --duil303-dui-colors-action-foreground-text-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-colors-action-foreground-text-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-foreground-text-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-foreground-text-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-highlight-muted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-foreground-text-highlight-visited: var(--duil303-dui-color-duil-alias-white-alpha-850);
+    --duil303-dui-colors-action-background-ghost-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+    --duil303-dui-colors-action-background-ghost-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+    --duil303-dui-colors-action-background-ghost-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+    --duil303-dui-colors-action-background-ghost-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+    --duil303-dui-colors-action-background-tonal-disabled: var(--duil303-dui-color-duil-alias-white-alpha-075);
+    --duil303-dui-colors-action-background-tonal-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+    --duil303-dui-colors-action-background-tonal-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+    --duil303-dui-colors-action-background-tonal-default: var(--duil303-dui-color-duil-alias-white-alpha-100);
+    --duil303-dui-colors-action-background-secondary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+    --duil303-dui-colors-action-background-secondary-highlight-default: var(--duil303-dui-color-duil-alias-black-alpha-025);
+    --duil303-dui-colors-action-background-primary-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+    --duil303-dui-colors-action-background-primary-positive-hover: var(--duil303-dui-color-duil-alias-positive-400);
+    --duil303-dui-colors-action-background-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-background-primary-inverted-hover: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-background-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-action-background-primary-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-action-background-primary-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-colors-action-background-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-100);
+    --duil303-dui-colors-stroke-neutral: var(--duil303-dui-color-duil-alias-neutral-300);
+    --duil303-dui-colors-stroke-information: var(--duil303-dui-color-duil-alias-information-400);
+    --duil303-dui-colors-stroke-positive: var(--duil303-dui-color-duil-alias-positive-150);
+    --duil303-dui-colors-stroke-negative: var(--duil303-dui-color-duil-alias-negative-500);
+    --duil303-dui-colors-stroke-warning: var(--duil303-dui-color-duil-alias-warning-200);
+    --duil303-dui-colors-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-colors-stroke-muted: var(--duil303-dui-color-duil-alias-neutral-750);
+    --duil303-dui-colors-stroke-inverted: var(--duil303-dui-color-duil-alias-neutral-950);
+    --duil303-dui-colors-stroke-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-stroke-functional-scroll-bar: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-colors-stroke-functional-divider: var(--duil303-dui-color-duil-alias-neutral-300);
+    --duil303-dui-colors-stroke-functional-focus: var(--duil303-dui-color-duil-alias-information-400);
+    --duil303-dui-colors-stroke-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-stroke-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-stroke-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+    --duil303-dui-colors-background-neutral: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-background-positive: var(--duil303-dui-color-duil-alias-positive-850);
+    --duil303-dui-colors-background-negative: var(--duil303-dui-color-duil-alias-negative-900);
+    --duil303-dui-colors-background-information: var(--duil303-dui-color-duil-alias-information-900);
+    --duil303-dui-colors-background-warning: var(--duil303-dui-color-duil-alias-warning-850);
+    --duil303-dui-colors-background-base: var(--duil303-dui-color-duil-alias-neutral-950);
+    --duil303-dui-colors-background-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-background-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-background-primary: var(--duil303-dui-color-duil-alias-neutral-750);
+    --duil303-dui-colors-background-secondary: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-colors-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-background-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-colors-background-functional-brand: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-background-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+    --duil303-dui-colors-background-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-background-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-background-functional-skeleton: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-foreground-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-foreground-information: var(--duil303-dui-color-duil-alias-information-075);
+    --duil303-dui-colors-foreground-positive: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-colors-foreground-negative: var(--duil303-dui-color-duil-alias-negative-100);
+    --duil303-dui-colors-foreground-warning: var(--duil303-dui-color-duil-alias-warning-075);
+    --duil303-dui-colors-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-colors-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-150);
+    --duil303-dui-colors-foreground-tertiary: var(--duil303-dui-color-duil-alias-neutral-150);
+    --duil303-dui-colors-foreground-highlight: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-950);
+    --duil303-dui-colors-foreground-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-foreground-functional-dhl-red: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-foreground-functional-brand: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-colors-foreground-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+    --duil303-dui-colors-foreground-functional-neutral: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-colors-foreground-functional-error: var(--duil303-dui-color-duil-alias-dhl-red-400);
+    --duil303-dui-colors-foreground-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-foreground-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+    --duil303-dui-colors-foreground-functional-important: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-colors-icons-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-colors-icons-information: var(--duil303-dui-color-duil-alias-information-075);
+    --duil303-dui-colors-icons-warning: var(--duil303-dui-color-duil-alias-warning-075);
+    --duil303-dui-colors-icons-positive: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-colors-icons-negative: var(--duil303-dui-color-duil-alias-negative-100);
+    --duil303-dui-colors-icons-primary: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-colors-icons-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-colors-icons-inverted: var(--duil303-dui-color-duil-alias-neutral-750);
+    --duil303-dui-colors-icons-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+    --duil303-dui-colors-icons-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  }
+}
+
+html[data-dui-theme="theme-dark"]:root {
+    --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-high: var(--duil303-dui-color-duil-alias-positive-800);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-mid: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-positive-low: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-neutral: var(--duil303-dui-color-duil-alias-neutral-200);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-low: var(--duil303-dui-color-duil-alias-negative-400);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-mid: var(--duil303-dui-color-duil-alias-negative-600);
+  --duil303-dui-colors-data-viz-divergent-fill-divergent-negative-high: var(--duil303-dui-color-duil-alias-negative-800);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-info-subtle: var(--duil303-dui-color-duil-alias-information-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-info: var(--duil303-dui-color-duil-alias-information-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-success-subtle: var(--duil303-dui-color-duil-alias-positive-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-success: var(--duil303-dui-color-duil-alias-positive-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-warning-subtle: var(--duil303-dui-color-duil-alias-warning-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-warning: var(--duil303-dui-color-duil-alias-warning-500);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-error-subtle: var(--duil303-dui-color-duil-alias-negative-200);
+  --duil303-dui-colors-data-viz-feedback-fill-feedback-error: var(--duil303-dui-color-duil-alias-negative-600);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-warning-900);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-warning-750);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-warning-600);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-warning-400);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-warning-300);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-warning-200);
+  --duil303-dui-colors-data-viz-sequential-tertiary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-warning-100);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-positive-900);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-positive-750);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-positive-600);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-positive-300);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-positive-200);
+  --duil303-dui-colors-data-viz-sequential-secondary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-07: var(--duil303-dui-color-duil-alias-information-900);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-06: var(--duil303-dui-color-duil-alias-information-750);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-05: var(--duil303-dui-color-duil-alias-information-600);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-04: var(--duil303-dui-color-duil-alias-information-400);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-03: var(--duil303-dui-color-duil-alias-information-300);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-02: var(--duil303-dui-color-duil-alias-information-200);
+  --duil303-dui-colors-data-viz-sequential-primary-fill-sequential-primary-01: var(--duil303-dui-color-duil-alias-information-100);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-07: var(--duil303-dui-color-duil-alias-color-categorical-07);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-06: var(--duil303-dui-color-duil-alias-color-categorical-06);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-05: var(--duil303-dui-color-duil-alias-color-categorical-05);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-04: var(--duil303-dui-color-duil-alias-color-categorical-04);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-03: var(--duil303-dui-color-duil-alias-color-categorical-03);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-02: var(--duil303-dui-color-duil-alias-color-categorical-02);
+  --duil303-dui-colors-data-viz-categorical-fill-categorical-01: var(--duil303-dui-color-duil-alias-color-categorical-01);
+  --duil303-dui-colors-action-foreground-ghost-functional-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-ghost-functional-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-ghost-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-ghost-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-tonal-disabled: var(--duil303-dui-color-duil-alias-white-alpha-600);
+  --duil303-dui-colors-action-foreground-tonal-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-secondary-inverted-disabled: var(--duil303-dui-color-duil-alias-black-alpha-600);
+  --duil303-dui-colors-action-foreground-secondary-inverted-hover: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-action-foreground-secondary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-secondary-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+  --duil303-dui-colors-action-foreground-secondary-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+  --duil303-dui-colors-action-foreground-secondary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-secondary-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-foreground-secondary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-secondary-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-foreground-secondary-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-secondary-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-750);
+  --duil303-dui-colors-action-foreground-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-action-foreground-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-primary-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-functional-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+  --duil303-dui-colors-action-foreground-text-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-800);
+  --duil303-dui-colors-action-foreground-text-default-2: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-action-foreground-text-functional-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-text-functional-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-foreground-text-functional-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-inverted-disabled: var(--duil303-dui-color-duil-alias-black-alpha-600);
+  --duil303-dui-colors-action-foreground-text-inverted-hover: var(--duil303-dui-color-duil-alias-black-alpha-600);
+  --duil303-dui-colors-action-foreground-text-inverted-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-colors-action-foreground-text-highlight-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-foreground-text-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-foreground-text-highlight-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-highlight-muted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-foreground-text-highlight-visited: var(--duil303-dui-color-duil-alias-white-alpha-850);
+  --duil303-dui-colors-action-background-ghost-highlight-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+  --duil303-dui-colors-action-background-ghost-highlight-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+  --duil303-dui-colors-action-background-ghost-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+  --duil303-dui-colors-action-background-ghost-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+  --duil303-dui-colors-action-background-tonal-disabled: var(--duil303-dui-color-duil-alias-white-alpha-075);
+  --duil303-dui-colors-action-background-tonal-pressed: var(--duil303-dui-color-duil-alias-white-alpha-300);
+  --duil303-dui-colors-action-background-tonal-hover: var(--duil303-dui-color-duil-alias-white-alpha-200);
+  --duil303-dui-colors-action-background-tonal-default: var(--duil303-dui-color-duil-alias-white-alpha-100);
+  --duil303-dui-colors-action-background-secondary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-650);
+  --duil303-dui-colors-action-background-secondary-highlight-default: var(--duil303-dui-color-duil-alias-black-alpha-025);
+  --duil303-dui-colors-action-background-primary-pressed: var(--duil303-dui-color-duil-alias-dhl-red-850);
+  --duil303-dui-colors-action-background-primary-positive-hover: var(--duil303-dui-color-duil-alias-positive-400);
+  --duil303-dui-colors-action-background-primary-inverted-disabled: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-background-primary-inverted-hover: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-background-primary-inverted-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-action-background-primary-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-action-background-primary-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-colors-action-background-primary-disabled: var(--duil303-dui-color-duil-alias-white-alpha-100);
+  --duil303-dui-colors-stroke-neutral: var(--duil303-dui-color-duil-alias-neutral-300);
+  --duil303-dui-colors-stroke-information: var(--duil303-dui-color-duil-alias-information-400);
+  --duil303-dui-colors-stroke-positive: var(--duil303-dui-color-duil-alias-positive-150);
+  --duil303-dui-colors-stroke-negative: var(--duil303-dui-color-duil-alias-negative-500);
+  --duil303-dui-colors-stroke-warning: var(--duil303-dui-color-duil-alias-warning-200);
+  --duil303-dui-colors-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-colors-stroke-muted: var(--duil303-dui-color-duil-alias-neutral-750);
+  --duil303-dui-colors-stroke-inverted: var(--duil303-dui-color-duil-alias-neutral-950);
+  --duil303-dui-colors-stroke-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-stroke-functional-scroll-bar: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-colors-stroke-functional-divider: var(--duil303-dui-color-duil-alias-neutral-300);
+  --duil303-dui-colors-stroke-functional-focus: var(--duil303-dui-color-duil-alias-information-400);
+  --duil303-dui-colors-stroke-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-stroke-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-stroke-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  --duil303-dui-colors-background-neutral: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-background-positive: var(--duil303-dui-color-duil-alias-positive-850);
+  --duil303-dui-colors-background-negative: var(--duil303-dui-color-duil-alias-negative-900);
+  --duil303-dui-colors-background-information: var(--duil303-dui-color-duil-alias-information-900);
+  --duil303-dui-colors-background-warning: var(--duil303-dui-color-duil-alias-warning-850);
+  --duil303-dui-colors-background-base: var(--duil303-dui-color-duil-alias-neutral-950);
+  --duil303-dui-colors-background-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-background-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-background-primary: var(--duil303-dui-color-duil-alias-neutral-750);
+  --duil303-dui-colors-background-secondary: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-colors-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-background-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-colors-background-functional-brand: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-background-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+  --duil303-dui-colors-background-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-background-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-background-functional-skeleton: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-foreground-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-foreground-information: var(--duil303-dui-color-duil-alias-information-075);
+  --duil303-dui-colors-foreground-positive: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-colors-foreground-negative: var(--duil303-dui-color-duil-alias-negative-100);
+  --duil303-dui-colors-foreground-warning: var(--duil303-dui-color-duil-alias-warning-075);
+  --duil303-dui-colors-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-colors-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-150);
+  --duil303-dui-colors-foreground-tertiary: var(--duil303-dui-color-duil-alias-neutral-150);
+  --duil303-dui-colors-foreground-highlight: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-950);
+  --duil303-dui-colors-foreground-functional-notification: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-foreground-functional-dhl-red: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-foreground-functional-brand: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-colors-foreground-functional-overlay: var(--duil303-dui-color-duil-alias-black-alpha-750);
+  --duil303-dui-colors-foreground-functional-neutral: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-colors-foreground-functional-error: var(--duil303-dui-color-duil-alias-dhl-red-400);
+  --duil303-dui-colors-foreground-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-foreground-functional-post-yellow: var(--duil303-dui-color-duil-alias-post-yellow-100);
+  --duil303-dui-colors-foreground-functional-important: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-colors-icons-neutral: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-colors-icons-information: var(--duil303-dui-color-duil-alias-information-075);
+  --duil303-dui-colors-icons-warning: var(--duil303-dui-color-duil-alias-warning-075);
+  --duil303-dui-colors-icons-positive: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-colors-icons-negative: var(--duil303-dui-color-duil-alias-negative-100);
+  --duil303-dui-colors-icons-primary: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-colors-icons-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-colors-icons-inverted: var(--duil303-dui-color-duil-alias-neutral-750);
+  --duil303-dui-colors-icons-functional-sustainability: var(--duil303-dui-color-duil-alias-go-green-700);
+  --duil303-dui-colors-icons-disabled: var(--duil303-dui-color-duil-alias-black-alpha-400);
+  }
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --duil303-dui-components-navigation-background-sidenav-hover: var(--duil303-dui-color-duil-alias-post-yellow-025);
+    --duil303-dui-components-navigation-background-sidenav-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-navigation-background-secondary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-navigation-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-navigation-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-components-navigation-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-navigation-foreground-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-components-navigation-foreground-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-components-navigation-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-navigation-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-navigation-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-content-toggle-control-foreground-default: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-background-shadow: var(--duil303-dui-color-duil-alias-black-alpha-075);
+    --duil303-dui-components-content-toggle-control-background-active-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-background-active: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-content-toggle-control-background-inactive: var(--duil303-dui-color-duil-alias-black-alpha-075);
+    --duil303-dui-components-content-table-cell-selected: var(--duil303-dui-color-duil-alias-post-yellow-025);
+    --duil303-dui-components-content-table-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-components-content-table-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-content-draggable-stroke-dropzone: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-components-content-draggable-background-dropzone: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-content-draggable-foreground-handle-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-components-content-draggable-foreground-handle-default: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-content-bar-background-default: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-switch-stroke-error-hover: var(--duil303-dui-color-duil-alias-negative-700);
+    --duil303-dui-components-forms-switch-stroke-active-hover: var(--duil303-dui-color-duil-alias-positive-700);
+    --duil303-dui-components-forms-switch-background-error-hover: var(--duil303-dui-color-duil-alias-negative-100);
+    --duil303-dui-components-forms-switch-background-active-hover: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-components-forms-stroke-disabled: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-components-forms-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-forms-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-forms-stroke-hover: var(--duil303-dui-color-duil-alias-neutral-650);
+    --duil303-dui-components-forms-stroke-default: var(--duil303-dui-color-duil-alias-neutral-200);
+    --duil303-dui-components-forms-background-disabled: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-background-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-background-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-background-dropdown-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-background-dropdown-focus: var(--duil303-dui-color-duil-alias-black-alpha-075);
+    --duil303-dui-components-forms-background-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  }
+}
+
+html[data-dui-theme="theme-light"]:root {
+    --duil303-dui-components-navigation-background-sidenav-hover: var(--duil303-dui-color-duil-alias-post-yellow-025);
+  --duil303-dui-components-navigation-background-sidenav-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-navigation-background-secondary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-navigation-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-navigation-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-components-navigation-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-navigation-foreground-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-components-navigation-foreground-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-components-navigation-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-navigation-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-navigation-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-content-toggle-control-foreground-default: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-background-shadow: var(--duil303-dui-color-duil-alias-black-alpha-075);
+  --duil303-dui-components-content-toggle-control-background-active-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-background-active: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-content-toggle-control-background-inactive: var(--duil303-dui-color-duil-alias-black-alpha-075);
+  --duil303-dui-components-content-table-cell-selected: var(--duil303-dui-color-duil-alias-post-yellow-025);
+  --duil303-dui-components-content-table-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-components-content-table-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-content-draggable-stroke-dropzone: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-components-content-draggable-background-dropzone: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-content-draggable-foreground-handle-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-components-content-draggable-foreground-handle-default: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-content-bar-background-default: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-switch-stroke-error-hover: var(--duil303-dui-color-duil-alias-negative-700);
+  --duil303-dui-components-forms-switch-stroke-active-hover: var(--duil303-dui-color-duil-alias-positive-700);
+  --duil303-dui-components-forms-switch-background-error-hover: var(--duil303-dui-color-duil-alias-negative-100);
+  --duil303-dui-components-forms-switch-background-active-hover: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-components-forms-stroke-disabled: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-components-forms-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-forms-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-forms-stroke-hover: var(--duil303-dui-color-duil-alias-neutral-650);
+  --duil303-dui-components-forms-stroke-default: var(--duil303-dui-color-duil-alias-neutral-200);
+  --duil303-dui-components-forms-background-disabled: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-background-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-background-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-background-dropdown-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-background-dropdown-focus: var(--duil303-dui-color-duil-alias-black-alpha-075);
+  --duil303-dui-components-forms-background-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  }@media (prefers-color-scheme: dark) {
+  :root {
+    --duil303-dui-components-navigation-background-sidenav-hover: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-components-navigation-background-sidenav-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-navigation-background-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-navigation-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-navigation-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-components-navigation-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-navigation-foreground-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+    --duil303-dui-components-navigation-foreground-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+    --duil303-dui-components-navigation-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-navigation-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-navigation-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-foreground-default: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-content-toggle-control-background-shadow: var(--duil303-dui-color-duil-alias-black-alpha-025);
+    --duil303-dui-components-content-toggle-control-background-active-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+    --duil303-dui-components-content-toggle-control-background-active: var(--duil303-dui-color-duil-alias-neutral-black);
+    --duil303-dui-components-content-toggle-control-background-inactive: var(--duil303-dui-color-duil-alias-white-alpha-200);
+    --duil303-dui-components-content-table-cell-selected: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-components-content-table-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-100);
+    --duil303-dui-components-content-table-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-content-draggable-stroke-dropzone: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-components-content-draggable-background-dropzone: var(--duil303-dui-color-duil-alias-neutral-750);
+    --duil303-dui-components-content-draggable-foreground-handle-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-content-draggable-foreground-handle-default: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-content-bar-background-default: var(--duil303-dui-color-duil-alias-neutral-075);
+    --duil303-dui-components-forms-switch-stroke-error-hover: var(--duil303-dui-color-duil-alias-negative-100);
+    --duil303-dui-components-forms-switch-stroke-active-hover: var(--duil303-dui-color-duil-alias-positive-100);
+    --duil303-dui-components-forms-switch-background-error-hover: var(--duil303-dui-color-duil-alias-negative-750);
+    --duil303-dui-components-forms-switch-background-active-hover: var(--duil303-dui-color-duil-alias-positive-750);
+    --duil303-dui-components-forms-stroke-disabled: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-components-forms-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-components-forms-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+    --duil303-dui-components-forms-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-050);
+    --duil303-dui-components-forms-stroke-hover: var(--duil303-dui-color-duil-alias-neutral-200);
+    --duil303-dui-components-forms-stroke-default: var(--duil303-dui-color-duil-alias-neutral-600);
+    --duil303-dui-components-forms-background-disabled: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-components-forms-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-850);
+    --duil303-dui-components-forms-background-secondary: var(--duil303-dui-color-duil-alias-neutral-150);
+    --duil303-dui-components-forms-background-hover: var(--duil303-dui-color-duil-alias-neutral-150);
+    --duil303-dui-components-forms-background-dropdown-hover: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-components-forms-background-dropdown-focus: var(--duil303-dui-color-duil-alias-neutral-900);
+    --duil303-dui-components-forms-background-default: var(--duil303-dui-color-duil-alias-neutral-950);
+  }
+}
+
+html[data-dui-theme="theme-dark"]:root {
+    --duil303-dui-components-navigation-background-sidenav-hover: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-components-navigation-background-sidenav-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-navigation-background-secondary: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-navigation-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-navigation-stroke-highlight: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-components-navigation-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-navigation-foreground-hover: var(--duil303-dui-color-duil-alias-dhl-red-750);
+  --duil303-dui-components-navigation-foreground-default: var(--duil303-dui-color-duil-alias-dhl-red-600);
+  --duil303-dui-components-navigation-foreground-secondary: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-navigation-foreground-disabled: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-navigation-foreground-primary: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-foreground-inverted: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-foreground-default: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-content-toggle-control-background-shadow: var(--duil303-dui-color-duil-alias-black-alpha-025);
+  --duil303-dui-components-content-toggle-control-background-active-inverted: var(--duil303-dui-color-duil-alias-neutral-white);
+  --duil303-dui-components-content-toggle-control-background-active: var(--duil303-dui-color-duil-alias-neutral-black);
+  --duil303-dui-components-content-toggle-control-background-inactive: var(--duil303-dui-color-duil-alias-white-alpha-200);
+  --duil303-dui-components-content-table-cell-selected: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-components-content-table-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-100);
+  --duil303-dui-components-content-table-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-content-draggable-stroke-dropzone: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-components-content-draggable-background-dropzone: var(--duil303-dui-color-duil-alias-neutral-750);
+  --duil303-dui-components-content-draggable-foreground-handle-hover: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-content-draggable-foreground-handle-default: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-content-bar-background-default: var(--duil303-dui-color-duil-alias-neutral-075);
+  --duil303-dui-components-forms-switch-stroke-error-hover: var(--duil303-dui-color-duil-alias-negative-100);
+  --duil303-dui-components-forms-switch-stroke-active-hover: var(--duil303-dui-color-duil-alias-positive-100);
+  --duil303-dui-components-forms-switch-background-error-hover: var(--duil303-dui-color-duil-alias-negative-750);
+  --duil303-dui-components-forms-switch-background-active-hover: var(--duil303-dui-color-duil-alias-positive-750);
+  --duil303-dui-components-forms-stroke-disabled: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-components-forms-stroke-tertiary: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-components-forms-stroke-secondary: var(--duil303-dui-color-duil-alias-neutral-400);
+  --duil303-dui-components-forms-stroke-primary: var(--duil303-dui-color-duil-alias-neutral-050);
+  --duil303-dui-components-forms-stroke-hover: var(--duil303-dui-color-duil-alias-neutral-200);
+  --duil303-dui-components-forms-stroke-default: var(--duil303-dui-color-duil-alias-neutral-600);
+  --duil303-dui-components-forms-background-disabled: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-components-forms-background-tertiary: var(--duil303-dui-color-duil-alias-neutral-850);
+  --duil303-dui-components-forms-background-secondary: var(--duil303-dui-color-duil-alias-neutral-150);
+  --duil303-dui-components-forms-background-hover: var(--duil303-dui-color-duil-alias-neutral-150);
+  --duil303-dui-components-forms-background-dropdown-hover: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-components-forms-background-dropdown-focus: var(--duil303-dui-color-duil-alias-neutral-900);
+  --duil303-dui-components-forms-background-default: var(--duil303-dui-color-duil-alias-neutral-950);
+  }
+/**
+ * Do not edit directly
+ * Generated on Wed, 20 Mar 2024 11:09:37 GMT
+ */
+
+body[data-theme="dui-dhl"] {
+  --duil303-dui-brand-color-headline: #d40511;
+  --duil303-dui-brand-color-icon: currentColor;
+}
+
+/**
+ * Do not edit directly
+ * Generated on Wed, 20 Mar 2024 11:09:37 GMT
+ */
+
+body[data-theme="dui-dpdhl"] {
+  --duil303-dui-brand-color-headline: #000000;
+  --duil303-dui-brand-color-icon: #000000;
+}
+
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-duration-infinite: 1.5s linear infinite; /* Infinite duration */
+  --duil303-dui-duration-5x: 3.2s; /* 3.2 seconds, 192 frames */
+  --duil303-dui-duration-4x: 0.4s; /* 0.4 seconds, 24 frames */
+  --duil303-dui-duration-3x: 0.2s; /* 0.2 seconds, 12 frames */
+  --duil303-dui-duration-2x: 0.1s; /* 0.1 seconds, 6 frames */
+  --duil303-dui-duration-1x: 0.05s; /* 0.05 seconds, 3 frames */
+  --duil303-dui-duration-0x: 0s; /* 0 seconds, 0 frames */
+  --duil303-dui-duration-default: var(--duil303-dui-duration-3x);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-font-family-arabic: Delivery Arabic, Verdana, sans-serif;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-font-family-vietnamese: Delivery Vietnamese, Verdana, sans-serif;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-font-family: Delivery, Verdana, sans-serif;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-font-weight-normal: 400;
+  --duil303-dui-font-weight-medium: 500;
+  --duil303-dui-font-weight-light: 300;
+  --duil303-dui-font-weight-bold: 700;
+  --duil303-dui-font-weight-black: 900;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:21:59 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-gradient-right: linear-gradient(270deg, #ffcc00ff 0%, #ffcc00ff 30%, #ffde59ff 79%, #fff0b2ff 100%);
+  --duil303-dui-gradient-left: linear-gradient(90deg, #ffcc00ff 0%, #ffcc00ff 30%, #ffde59ff 73%, #fff0b2ff 100%);
+  --duil303-dui-gradient-bottom: linear-gradient(-7.671815945056267deg, #ffcc00ff 0%, #ffcc00ff 27%, #ffde59ff 79%, #fff0b2ff 100%, #fff0b2ff 100%);
+  --duil303-dui-gradient-top: linear-gradient(180deg, #ffcc00ff 0%, #ffcc00ff 30%, #ffde59ff 79%, #fff0b2ff 100%);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-highlight-right: linear-gradient(90deg, #45ff0000 0%, #ffcc0000 5%, #ffcc0080 30%, #ffcc00ff 90%, #ffcc00ff 100%);
+  --duil303-dui-highlight-left: linear-gradient(90deg, #ffcc00ff 0%, #ffcc00ff 10%, #ffcc0080 70%, #ffcc0000 95%, #ffcc0000 100%);
+  --duil303-dui-highlight-bottom: linear-gradient(-3.49987772096938e-8deg, #ffcc0000 0%, #ffcc0000 5%, #ffcc0080 30%, #ffcc00ff 90%, #ffcc00ff 100%);
+  --duil303-dui-highlight-top: linear-gradient(180deg, #ffcc0000 0%, #ffcc0000 5%, #ffcc0080 30%, #ffcc00ff 90%, #ffcc00ff 100%);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-icons-xs: var(--duil303-dui-size-6x);
+  --duil303-dui-size-icons-sm: var(--duil303-dui-size-9x);
+  --duil303-dui-size-icons-md: var(--duil303-dui-size-12x);
+  --duil303-dui-size-icons-lg: var(--duil303-dui-size-24x);
+  --duil303-dui-size-icons-xl: var(--duil303-dui-size-32x);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-letter-spacing-xs: 0.2px;
+  --duil303-dui-size-letter-spacing-xl: 1px;
+  --duil303-dui-size-letter-spacing-sm: 0.4px;
+  --duil303-dui-size-letter-spacing-md: 0.6px;
+  --duil303-dui-size-letter-spacing-lg: 0.8px;
+  --duil303-dui-size-letter-spacing-0: 0;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-line-height-xs: 1;
+  --duil303-dui-size-line-height-xl: 1.3;
+  --duil303-dui-size-line-height-sm: 1.15;
+  --duil303-dui-size-line-height-normal: 1;
+  --duil303-dui-size-line-height-md: 1.2;
+  --duil303-dui-size-line-height-lg: 1.25;
+  --duil303-dui-size-line-height-9xl: 1.7;
+  --duil303-dui-size-line-height-8xl: 1.65;
+  --duil303-dui-size-line-height-7xl: 1.6;
+  --duil303-dui-size-line-height-6xl: 1.55;
+  --duil303-dui-size-line-height-5xl: 1.5;
+  --duil303-dui-size-line-height-3xl: 1.4;
+  --duil303-dui-size-line-height-2xl: 1.35;
+  --duil303-dui-size-line-height-10xl: 1.75;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-radius-3xl: var(--duil303-dui-size-7x);
+  --duil303-dui-size-radius-xl: var(--duil303-dui-size-5x);
+  --duil303-dui-size-radius-2xl: var(--duil303-dui-size-6x);
+  --duil303-dui-size-radius-full: var(--duil303-dui-size-full);
+  --duil303-dui-size-radius-xs: var(--duil303-dui-size-1x);
+  --duil303-dui-size-radius-md: var(--duil303-dui-size-2x);
+  --duil303-dui-size-radius-lg: var(--duil303-dui-size-4x);
+  --duil303-dui-size-radius-0: var(--duil303-dui-size-0);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-shadow-lg-2: 0px 3px 8px -1px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-lg-1: 0px 10px 24px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-lg-0: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-md-2: 0px 1px 4px -1px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-md-1: 0px 4px 14px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-md-0: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-sm-2: 0px 0px 1px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-sm-1: 0px 2px 12px 0px rgba(0, 0, 0, 0.1);
+  --duil303-dui-shadow-sm-0: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-font-xs:  calc(var(--duil303-dui-size-theme) * 0.75rem); /* 12px */
+  --duil303-dui-size-font-xl:  calc(var(--duil303-dui-size-theme) * 1.25rem); /* 20px */
+  --duil303-dui-size-font-sm:  calc(var(--duil303-dui-size-theme) * 0.875rem); /* 14px */
+  --duil303-dui-size-font-md:  calc(var(--duil303-dui-size-theme) * 1rem); /* 16px */
+  --duil303-dui-size-font-lg:  calc(var(--duil303-dui-size-theme) * 1.125rem); /* 18px */
+  --duil303-dui-size-font-9xl:  calc(var(--duil303-dui-size-theme) * 2.375rem); /* 38px */
+  --duil303-dui-size-font-8xl:  calc(var(--duil303-dui-size-theme) * 2.25rem); /* 36px */
+  --duil303-dui-size-font-7xl:  calc(var(--duil303-dui-size-theme) * 2.125rem); /* 34px */
+  --duil303-dui-size-font-6xl:  calc(var(--duil303-dui-size-theme) * 2rem); /* 32px */
+  --duil303-dui-size-font-5xl:  calc(var(--duil303-dui-size-theme) * 1.875rem); /* 30px */
+  --duil303-dui-size-font-4xl:  calc(var(--duil303-dui-size-theme) * 1.75rem); /* 28px */
+  --duil303-dui-size-font-3xl:  calc(var(--duil303-dui-size-theme) * 1.5rem); /* 24px */
+  --duil303-dui-size-font-2xs:  calc(var(--duil303-dui-size-theme) * 0.625rem); /* 10px */
+  --duil303-dui-size-font-2xl:  calc(var(--duil303-dui-size-theme) * 1.375rem); /* 22px */
+  --duil303-dui-size-font-11xl:  calc(var(--duil303-dui-size-theme) * 3rem); /* 48px */
+  --duil303-dui-size-font-10xl:  calc(var(--duil303-dui-size-theme) * 2.625rem); /* 42px */
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-space-full: var(--duil303-dui-size-full);
+  --duil303-dui-size-space-1x: var(--duil303-dui-size-1x);
+  --duil303-dui-size-space-2x: var(--duil303-dui-size-2x);
+  --duil303-dui-size-space-3x: var(--duil303-dui-size-3x);
+  --duil303-dui-size-space-4x: var(--duil303-dui-size-4x);
+  --duil303-dui-size-space-5x: var(--duil303-dui-size-5x);
+  --duil303-dui-size-space-6x: var(--duil303-dui-size-6x);
+  --duil303-dui-size-space-7x: var(--duil303-dui-size-7x);
+  --duil303-dui-size-space-8x: var(--duil303-dui-size-8x);
+  --duil303-dui-size-space-9x: var(--duil303-dui-size-9x);
+  --duil303-dui-size-space-10x: var(--duil303-dui-size-10x);
+  --duil303-dui-size-space-11x: var(--duil303-dui-size-11x);
+  --duil303-dui-size-space-12x: var(--duil303-dui-size-12x);
+  --duil303-dui-size-space-16x: var(--duil303-dui-size-16x);
+  --duil303-dui-size-space-20x: var(--duil303-dui-size-20x);
+  --duil303-dui-size-space-24x: var(--duil303-dui-size-24x);
+  --duil303-dui-size-space-32x: var(--duil303-dui-size-32x);
+  --duil303-dui-size-space-40x: var(--duil303-dui-size-40x);
+  --duil303-dui-size-space-48x: var(--duil303-dui-size-48x);
+  --duil303-dui-size-space-50x: var(--duil303-dui-size-50x);
+  --duil303-dui-size-space-56x: var(--duil303-dui-size-56x);
+  --duil303-dui-size-space-64x: var(--duil303-dui-size-64x);
+  --duil303-dui-size-space-72x: var(--duil303-dui-size-72x);
+  --duil303-dui-size-space-80x: var(--duil303-dui-size-80x);
+  --duil303-dui-size-space-1: var(--duil303-dui-size-1);
+  --duil303-dui-size-space-0: var(--duil303-dui-size-0);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-theme: 1;
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-size-width-border-xs: var(--duil303-dui-size-1);
+  --duil303-dui-size-width-border-sm: var(--duil303-dui-size-1x);
+  --duil303-dui-size-width-border-md: var(--duil303-dui-size-2x);
+}
+/**
+ * Do not edit directly
+ * Generated on Tue, 25 Aug 2026 15:22:00 GMT
+ */
+
+
+
+:root {
+  --duil303-dui-z-index-back-to-top: 1000;
+  --duil303-dui-z-index-loader: 1000;
+  --duil303-dui-z-index-navbar: 1100;
+  --duil303-dui-z-index-drawers: 1400;
+  --duil303-dui-z-index-modal: 1500;
+  --duil303-dui-z-index-popover: 1800;
+  --duil303-dui-z-index-alert: 2000;
+}
+/* 9fbef606107a605d69c0edbcd8029e5d */ 
+
+/* 9fbef606107a605d69c0edbcd8029e5d */ 
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@keyframes appearFromSide {
+  from {
+    transform: translateX(20px) rotateZ(0.5turn);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0) rotateZ(0);
+    opacity: 1;
+  }
+}
+@keyframes appearFromTop {
+  from {
+    transform: scale(0.5) translateY(-20px);
+    opacity: 0;
+  }
+
+  to {
+    width: auto;
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes disappearFromBottom {
+  to {
+    transform: scale(0.5) translateY(-20px);
+    opacity: 0;
+  }
+
+  from {
+    width: auto;
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_Bd.ba00fc0b0a1fa038c875.woff2) format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_BdIt.0137d1622881f1445b07.woff2) format("woff2");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_CdBlk.b492465faca6a525b459.woff2) format("woff2");
+  font-weight: 800;
+  font-stretch: condensed;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_CdBlk.b492465faca6a525b459.woff2) format("woff2");
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_CdLt.4b95259124c18972f587.woff2) format("woff2");
+  font-weight: 200;
+  font-stretch: condensed;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_It.5640766ab71d6c4fdc3e.woff2) format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_Lt.f778aab3809e832ecda5.woff2) format("woff2");
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_LtIt.e0f5206d1c9da791897f.woff2) format("woff2");
+  font-weight: 100;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Delivery";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_W_Rg.bc327de584a363573f37.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery Arabic";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_Arabic.3a4002af34778bcfd2b9.woff2) format("woff2");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Delivery Vietnamese";
+  font-display: block;
+  src: url(/fragments/guest/Delivery_Viet.e30d2b3ab96972b6461a.woff2) format("woff2");
+  font-style: normal;
+}
+
+
+
+  /* 9fbef606107a605d69c0edbcd8029e5d */
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    font-family: var(--duil303-dui-font-family);
+  }
+
+  html[lang^="ar"],
+  html[lang^="ar"] body {
+    font-family: var(--duil303-dui-font-family-arabic);
+    font-style: normal;
+  }
+
+  html[lang^="vi"],
+  html[lang^="vi"] body {
+    font-family: var(--duil303-dui-font-family-vietnamese);
+    font-style: normal;
+  }
+
+
+/*# sourceMappingURL=9769.0d9fa8c524621fddab2f.css.map*/

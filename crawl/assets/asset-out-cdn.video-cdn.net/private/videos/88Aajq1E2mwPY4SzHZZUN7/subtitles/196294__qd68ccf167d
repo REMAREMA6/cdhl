@@ -1,0 +1,4540 @@
+WEBVTT
+
+NOTE
+language:en-US
+
+NOTE Confidence: 0.7846373915672302
+
+00:00:22.720 --> 00:00:26.347
+Hi, from Chicago and the DHL Americas Innovation Centre today
+
+NOTE Confidence: 0.7846373915672302
+
+00:00:26.406 --> 00:00:29.320
+with another episode of Innovation Insights Life.
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:29.720 --> 00:00:32.635
+We have seen a lot of Internet of Things technology
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:32.692 --> 00:00:35.321
+deployed at the World Cup, and this is what we
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:35.379 --> 00:00:37.779
+want to look into a little bit and take us
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:37.837 --> 00:00:41.038
+a hook to see how this technology together with computer
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:41.095 --> 00:00:44.868
+vision is actually building the backbone of the logistics industry
+
+NOTE Confidence: 0.9056187272071838
+
+00:00:44.925 --> 00:00:46.239
+and its digitalization.
+
+NOTE Confidence: 0.891341507434845
+
+00:00:46.600 --> 00:00:49.634
+So together with AI, we're going to look into how
+
+NOTE Confidence: 0.891341507434845
+
+00:00:49.696 --> 00:00:52.360
+this is shaping the industry in the future.
+
+NOTE Confidence: 0.8859837055206299
+
+00:00:52.360 --> 00:00:55.849
+And in case you have any questions during the session,
+
+NOTE Confidence: 0.8859837055206299
+
+00:00:55.913 --> 00:00:59.209
+please drop it in the respective Q&A section of our
+
+NOTE Confidence: 0.8859837055206299
+
+00:00:59.273 --> 00:01:00.760
+tool that we use today.
+
+NOTE Confidence: 0.9638135433197021
+
+00:01:01.080 --> 00:01:02.520
+Now let's go into it.
+
+NOTE Confidence: 0.8838048577308655
+
+00:01:10.040 --> 00:01:10.680
+Thanks for having me.
+
+NOTE Confidence: 0.8397006988525391
+
+00:01:10.920 --> 00:01:11.880
+Thank you for coming, Christopher.
+
+NOTE Confidence: 0.5746821761131287
+
+00:01:11.880 --> 00:01:12.880
+It's a wonderful have you here.
+
+NOTE Confidence: 0.9020771384239197
+
+00:01:13.080 --> 00:01:14.320
+You picked a great time to come.
+
+NOTE Confidence: 0.9598909020423889
+
+00:01:14.320 --> 00:01:15.840
+Great weather in Chicago right now.
+
+NOTE Confidence: 0.8649247288703918
+
+00:01:15.840 --> 00:01:17.720
+Also the World Cup we just completed.
+
+NOTE Confidence: 0.8625606894493103
+
+00:01:18.120 --> 00:01:19.120
+So it's a wonderful event.
+
+NOTE Confidence: 0.7412253618240356
+
+00:01:19.320 --> 00:01:20.080
+Yeah, yeah.
+
+NOTE Confidence: 0.7750377655029297
+
+00:01:20.080 --> 00:01:22.400
+Have you watched some of the matches or did we?
+
+NOTE Confidence: 0.84087735414505
+
+00:01:22.400 --> 00:01:24.540
+Watch a lot of the games, yeah, and just definitely
+
+NOTE Confidence: 0.84087735414505
+
+00:01:24.581 --> 00:01:26.680
+picked up the highlight reels on the rest of them.
+
+NOTE Confidence: 0.8779740929603577
+
+00:01:26.880 --> 00:01:29.473
+I feel like some of the teams I personally have
+
+NOTE Confidence: 0.8779740929603577
+
+00:01:29.528 --> 00:01:32.177
+connections to didn't make it as far as I wanted
+
+NOTE Confidence: 0.8779740929603577
+
+00:01:32.232 --> 00:01:32.839
+to them to.
+
+NOTE Confidence: 0.865687370300293
+
+00:01:32.880 --> 00:01:33.600
+That's normal.
+
+NOTE Confidence: 0.7026745676994324
+
+00:01:33.600 --> 00:01:36.151
+I think with World Cup to play been wonderful that
+
+NOTE Confidence: 0.7026745676994324
+
+00:01:36.202 --> 00:01:36.560
+though.
+
+NOTE Confidence: 0.833314836025238
+
+00:01:36.920 --> 00:01:38.200
+Yeah, I think so, yeah.
+
+NOTE Confidence: 0.9183811545372009
+
+00:01:38.600 --> 00:01:41.754
+And also new experience for us as a spectator, you
+
+NOTE Confidence: 0.9183811545372009
+
+00:01:41.817 --> 00:01:45.098
+know, with all this information that you get also at
+
+NOTE Confidence: 0.9183811545372009
+
+00:01:45.161 --> 00:01:46.359
+the screen at home.
+
+NOTE Confidence: 0.8753581047058105
+
+00:01:46.360 --> 00:01:48.195
+So I have not seen any of the matches live
+
+NOTE Confidence: 0.8753581047058105
+
+00:01:48.239 --> 00:01:50.162
+from, but yes, at the screen, this was a new
+
+NOTE Confidence: 0.8753581047058105
+
+00:01:50.206 --> 00:01:52.566
+thing and that's actually why I brought also this ball
+
+NOTE Confidence: 0.8753581047058105
+
+00:01:52.610 --> 00:01:52.959
+with me.
+
+NOTE Confidence: 0.9715668559074402
+
+00:01:53.120 --> 00:01:54.640
+Do you know about that technology?
+
+NOTE Confidence: 0.9464453458786011
+
+00:01:54.640 --> 00:01:57.694
+Have you known about, I mean the smartness of that
+
+NOTE Confidence: 0.9464453458786011
+
+00:01:57.755 --> 00:01:57.999
+one?
+
+NOTE Confidence: 0.7675191164016724
+
+00:01:58.240 --> 00:02:00.783
+Yeah, would a fair bit of a yeah, I know
+
+NOTE Confidence: 0.7675191164016724
+
+00:02:00.847 --> 00:02:04.027
+the balls are embedded with a IoT sensor, which is
+
+NOTE Confidence: 0.7675191164016724
+
+00:02:04.091 --> 00:02:04.599
+amazing.
+
+NOTE Confidence: 0.811921238899231
+
+00:02:04.600 --> 00:02:09.496
+It measures it's acceleration, it's speed, all sorts of things
+
+NOTE Confidence: 0.811921238899231
+
+00:02:09.575 --> 00:02:10.760
+of that nature.
+
+NOTE Confidence: 0.7688653469085693
+
+00:02:11.919 --> 00:02:15.741
+The whole the whole IoT in landscape and computer visual
+
+NOTE Confidence: 0.7688653469085693
+
+00:02:15.809 --> 00:02:18.879
+landscape around the World Cup is remarkable.
+
+NOTE Confidence: 0.8746054172515869
+
+00:02:18.880 --> 00:02:22.392
+And one of the reasons and topics of today's talk
+
+NOTE Confidence: 0.8746054172515869
+
+00:02:22.463 --> 00:02:26.621
+and episode of Innovation Insights Life of DHL, the second
+
+NOTE Confidence: 0.8746054172515869
+
+00:02:26.693 --> 00:02:27.839
+episode of 2026.
+
+NOTE Confidence: 0.8594197034835815
+
+00:02:27.840 --> 00:02:30.208
+And happy to be here and that you host me
+
+NOTE Confidence: 0.8594197034835815
+
+00:02:30.266 --> 00:02:32.000
+this time out of the Americas.
+
+NOTE Confidence: 0.90157151222229
+
+00:02:32.360 --> 00:02:37.174
+And yeah, we wanted to look into IoT, computer vision,
+
+NOTE Confidence: 0.90157151222229
+
+00:02:37.263 --> 00:02:41.810
+and maybe as well how AIOT makes logistics to think
+
+NOTE Confidence: 0.90157151222229
+
+00:02:41.899 --> 00:02:42.880
+for itself.
+
+NOTE Confidence: 0.824655294418335
+
+00:02:48.960 --> 00:02:51.680
+All right, Jonathan, let's talk about IoT first.
+
+NOTE Confidence: 0.7692773342132568
+
+00:02:51.920 --> 00:02:52.680
+Absolutely.
+
+NOTE Confidence: 0.5533363223075867
+
+00:02:52.680 --> 00:02:53.080
+It's what?
+
+NOTE Confidence: 0.7380484342575073
+
+00:02:53.080 --> 00:02:54.920
+It's a common question that comes up.
+
+NOTE Confidence: 0.7223665714263916
+
+00:02:55.040 --> 00:02:57.120
+Customers are visiting here at the innovation centers.
+
+NOTE Confidence: 0.6972944140434265
+
+00:02:57.400 --> 00:02:59.960
+Where do they see IoT and AI?
+
+NOTE Confidence: 0.7544721961021423
+
+00:03:00.040 --> 00:03:01.480
+IoT on the trend.
+
+NOTE Confidence: 0.9238846898078918
+
+00:03:01.480 --> 00:03:02.640
+Logistics trend radar.
+
+NOTE Confidence: 0.9724955558776855
+
+00:03:03.000 --> 00:03:03.640
+Good question.
+
+NOTE Confidence: 0.9163815975189209
+
+00:03:03.639 --> 00:03:06.675
+I was also looking for that since years because it's
+
+NOTE Confidence: 0.9163815975189209
+
+00:03:06.734 --> 00:03:07.959
+not on it apparently.
+
+NOTE Confidence: 0.87663733959198
+
+00:03:07.960 --> 00:03:09.920
+Yeah, Yeah.
+
+NOTE Confidence: 0.8740695714950562
+
+00:03:09.919 --> 00:03:13.507
+We had to split actually a trend that turned into
+
+NOTE Confidence: 0.8740695714950562
+
+00:03:13.581 --> 00:03:16.949
+reality already a few years back in one of the
+
+NOTE Confidence: 0.8740695714950562
+
+00:03:17.022 --> 00:03:20.976
+early editions of the trend radar into sub trends that
+
+NOTE Confidence: 0.8740695714950562
+
+00:03:21.049 --> 00:03:24.344
+are kind of evolving more at the site and are
+
+NOTE Confidence: 0.8740695714950562
+
+00:03:24.417 --> 00:03:27.199
+more relevant to look into as a trend.
+
+NOTE Confidence: 0.9134623408317566
+
+00:03:27.200 --> 00:03:30.454
+Because IoT today, at least in logistics, how we see
+
+NOTE Confidence: 0.9134623408317566
+
+00:03:30.517 --> 00:03:32.520
+this is not a trend but reality.
+
+NOTE Confidence: 0.7982216477394104
+
+00:03:32.800 --> 00:03:35.287
+And you mentioned Aiot, I think we can come to
+
+NOTE Confidence: 0.7982216477394104
+
+00:03:35.341 --> 00:03:36.640
+that a little bit later.
+
+NOTE Confidence: 0.8348286151885986
+
+00:03:36.880 --> 00:03:40.850
+This is a little bit a buzzwords from my perspective
+
+NOTE Confidence: 0.8348286151885986
+
+00:03:40.927 --> 00:03:44.745
+today like physical AI when we talk about a little
+
+NOTE Confidence: 0.8348286151885986
+
+00:03:44.821 --> 00:03:48.258
+bit the merger of robotics and AI that we see
+
+NOTE Confidence: 0.8348286151885986
+
+00:03:48.334 --> 00:03:48.639
+now.
+
+NOTE Confidence: 0.8699869513511658
+
+00:03:48.640 --> 00:03:51.539
+And the same is not coming up also with AI
+
+NOTE Confidence: 0.8699869513511658
+
+00:03:51.609 --> 00:03:54.439
+and IoT, but let's come to that later on.
+
+NOTE Confidence: 0.7652937173843384
+
+00:03:54.680 --> 00:03:55.880
+Sounds good, sounds good.
+
+NOTE Confidence: 0.854651927947998
+
+00:03:56.160 --> 00:03:58.303
+How do you think you how do you see this
+
+NOTE Confidence: 0.854651927947998
+
+00:03:58.357 --> 00:04:01.091
+changing more in the future and with respect to the
+
+NOTE Confidence: 0.854651927947998
+
+00:04:01.144 --> 00:04:04.199
+LTR and what are you expecting around back going forward?
+
+NOTE Confidence: 0.7941858172416687
+
+00:04:05.600 --> 00:04:08.959
+In particular on IoT, I think the topics will be
+
+NOTE Confidence: 0.7941858172416687
+
+00:04:09.029 --> 00:04:10.359
+more niche related.
+
+NOTE Confidence: 0.7909287214279175
+
+00:04:10.360 --> 00:04:14.568
+So when it comes to hardware, for example, but also
+
+NOTE Confidence: 0.7909287214279175
+
+00:04:14.650 --> 00:04:20.674
+connectivity, we see great examples and the connectivity layer, satellite
+
+NOTE Confidence: 0.7909287214279175
+
+00:04:20.756 --> 00:04:23.479
+communication seem to be far out.
+
+NOTE Confidence: 0.7938873767852783
+
+00:04:24.400 --> 00:04:27.491
+It's not only about the recent news about new record
+
+NOTE Confidence: 0.7938873767852783
+
+00:04:27.550 --> 00:04:28.680
+launches and so on.
+
+NOTE Confidence: 0.8146033883094788
+
+00:04:28.960 --> 00:04:32.636
+No, it's also about the connectivity piece of single small
+
+NOTE Confidence: 0.8146033883094788
+
+00:04:32.700 --> 00:04:36.313
+items like the small tracker there that is connecting via
+
+NOTE Confidence: 0.8146033883094788
+
+00:04:36.377 --> 00:04:40.751
+satellite but still communicating by a Bluetooth rotocol, which makes
+
+NOTE Confidence: 0.8146033883094788
+
+00:04:40.815 --> 00:04:42.399
+it a long lasting device.
+
+NOTE Confidence: 0.7556581497192383
+
+00:04:42.400 --> 00:04:44.950
+And this is that kind of innovation that we look
+
+NOTE Confidence: 0.7556581497192383
+
+00:04:45.003 --> 00:04:47.872
+into there and that we also gonna then see represented
+
+NOTE Confidence: 0.7556581497192383
+
+00:04:47.925 --> 00:04:50.263
+on the trend radar in the latest or new this
+
+NOTE Confidence: 0.7556581497192383
+
+00:04:50.316 --> 00:04:52.919
+edition coming out somewhere in autumn this year.
+
+NOTE Confidence: 0.8500467538833618
+
+00:04:53.120 --> 00:04:56.603
+When I think about satellite communications, one of the key
+
+NOTE Confidence: 0.8500467538833618
+
+00:04:56.662 --> 00:05:00.560
+challenges I understand is the power necessary for the transmitter
+
+NOTE Confidence: 0.8500467538833618
+
+00:05:00.619 --> 00:05:01.800
+to send a signal up.
+
+NOTE Confidence: 0.9044413566589355
+
+00:05:02.200 --> 00:05:03.280
+How is that being overcome?
+
+NOTE Confidence: 0.9386566281318665
+
+00:05:03.280 --> 00:05:04.360
+How is that being addressed?
+
+NOTE Confidence: 0.8287196755409241
+
+00:05:04.880 --> 00:05:07.160
+It's a miracle and the technology, I must say, Yeah.
+
+NOTE Confidence: 0.8797757625579834
+
+00:05:07.760 --> 00:05:10.729
+But The thing is we do see that many, many,
+
+NOTE Confidence: 0.8797757625579834
+
+00:05:10.798 --> 00:05:14.458
+many assets can already tracked today, but it will be
+
+NOTE Confidence: 0.8797757625579834
+
+00:05:14.527 --> 00:05:15.839
+more in the future.
+
+NOTE Confidence: 0.861219048500061
+
+00:05:15.839 --> 00:05:18.841
+So a little bit as this digital backbone of many,
+
+NOTE Confidence: 0.861219048500061
+
+00:05:18.902 --> 00:05:22.209
+many of our processes, IoT will play a role regardless
+
+NOTE Confidence: 0.861219048500061
+
+00:05:22.271 --> 00:05:24.966
+of the size of the track of the battery life
+
+NOTE Confidence: 0.861219048500061
+
+00:05:25.027 --> 00:05:25.639
+and so on.
+
+NOTE Confidence: 0.8685385584831238
+
+00:05:25.960 --> 00:05:28.333
+So let's take this a little bit as a given
+
+NOTE Confidence: 0.8685385584831238
+
+00:05:28.390 --> 00:05:31.160
+because technology is quite mature on that level.
+
+NOTE Confidence: 0.8904604315757751
+
+00:05:32.040 --> 00:05:35.439
+But we see that we now talk about really millions
+
+NOTE Confidence: 0.8904604315757751
+
+00:05:35.508 --> 00:05:39.948
+of connected devices and shipments already today and the numbers
+
+NOTE Confidence: 0.8904604315757751
+
+00:05:40.018 --> 00:05:40.919
+just growing.
+
+NOTE Confidence: 0.8049632906913757
+
+00:05:41.400 --> 00:05:43.342
+Well, you and your team have a long and extensive
+
+NOTE Confidence: 0.8049632906913757
+
+00:05:43.382 --> 00:05:45.483
+background in this topic and been working with us for
+
+NOTE Confidence: 0.8049632906913757
+
+00:05:45.522 --> 00:05:45.839
+a while.
+
+NOTE Confidence: 0.7945141196250916
+
+00:05:46.040 --> 00:05:48.101
+Can you talk to us a little bit about areas
+
+NOTE Confidence: 0.7945141196250916
+
+00:05:48.149 --> 00:05:51.218
+with DHL's network where you've seen particularly good use cases
+
+NOTE Confidence: 0.7945141196250916
+
+00:05:51.266 --> 00:05:54.000
+and how this is emerging within the logistics networks of
+
+NOTE Confidence: 0.7945141196250916
+
+00:05:54.048 --> 00:05:54.239
+DHL?
+
+NOTE Confidence: 0.804557204246521
+
+00:05:55.839 --> 00:05:59.356
+It started with asset tracking as one of the major
+
+NOTE Confidence: 0.804557204246521
+
+00:05:59.427 --> 00:06:03.155
+use cases to understand where the assets that we used
+
+NOTE Confidence: 0.804557204246521
+
+00:06:03.225 --> 00:06:07.094
+to move stuff and coming to these things, the shipments
+
+NOTE Confidence: 0.804557204246521
+
+00:06:07.164 --> 00:06:10.962
+in our network is definitely a yeah, never ending flow
+
+NOTE Confidence: 0.804557204246521
+
+00:06:11.033 --> 00:06:12.440
+that comes in there.
+
+NOTE Confidence: 0.8673846125602722
+
+00:06:12.960 --> 00:06:15.643
+But starting with the assets, I think more than 1,000,000
+
+NOTE Confidence: 0.8673846125602722
+
+00:06:15.690 --> 00:06:18.280
+assets for example, are not tracked within our network.
+
+NOTE Confidence: 0.2662622332572937
+
+00:06:18.280 --> 00:06:18.320
+I.
+
+NOTE Confidence: 0.694772481918335
+
+00:06:18.680 --> 00:06:20.997
+Can give this example a few assets you're referring to,
+
+NOTE Confidence: 0.694772481918335
+
+00:06:21.039 --> 00:06:22.640
+because assets is a broad term, right?
+
+NOTE Confidence: 0.8568548560142517
+
+00:06:22.640 --> 00:06:25.617
+This could be everything from tools to equipment to to
+
+NOTE Confidence: 0.8568548560142517
+
+00:06:25.672 --> 00:06:26.719
+aircraft to trucks.
+
+NOTE Confidence: 0.6614288091659546
+
+00:06:26.720 --> 00:06:28.960
+Everything could possibly imagine, or even.
+
+NOTE Confidence: 0.7092052698135376
+
+00:06:29.080 --> 00:06:32.574
+Everything that you mentioned plus roller cages, ULD, so air
+
+NOTE Confidence: 0.7092052698135376
+
+00:06:32.632 --> 00:06:35.720
+freight containers who could be C freight containers.
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:35.720 --> 00:06:38.860
+It could be different conditions, not only the location, even
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:38.911 --> 00:06:42.052
+though it's important to understand where things, but also in
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:42.103 --> 00:06:45.398
+which condition they are and looking, for example, into specific
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:45.450 --> 00:06:48.230
+logistical trends that we see and that we also covered
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:48.281 --> 00:06:51.113
+in the last episode, for example, where it's about data
+
+NOTE Confidence: 0.8628932237625122
+
+00:06:51.164 --> 00:06:52.040
+center logistics.
+
+NOTE Confidence: 0.8057341575622559
+
+00:06:52.320 --> 00:06:56.680
+Suddenly other conditions are important than maybe before in the
+
+NOTE Confidence: 0.8057341575622559
+
+00:06:56.748 --> 00:06:58.519
+majority of our shipments.
+
+NOTE Confidence: 0.9001498222351074
+
+00:06:58.520 --> 00:07:00.788
+Yeah, we had a huge focus on life science and
+
+NOTE Confidence: 0.9001498222351074
+
+00:07:00.838 --> 00:07:03.560
+healthcare years ago during the pandemic, for example.
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:03.560 --> 00:07:07.066
+It's still ongoing, but we see other industries emerging as
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:07.125 --> 00:07:11.166
+well where this condition monitoring of shipments is quite important
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:11.225 --> 00:07:14.791
+when it comes to sensitivity to shock acceleration and stuff
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:14.850 --> 00:07:18.416
+like that, where we use IoT devices to transform information
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:18.475 --> 00:07:21.803
+into data that we then subsequently can analyze and work
+
+NOTE Confidence: 0.8949323296546936
+
+00:07:21.862 --> 00:07:22.160
+with.
+
+NOTE Confidence: 0.8276757597923279
+
+00:07:22.320 --> 00:07:26.044
+So Grace, when we think about the sensors right themselves
+
+NOTE Confidence: 0.8276757597923279
+
+00:07:26.108 --> 00:07:28.805
+and we as DHL must have one of the largest
+
+NOTE Confidence: 0.8276757597923279
+
+00:07:28.870 --> 00:07:31.759
+deployments of logistic sensors in the world.
+
+NOTE Confidence: 0.7956616282463074
+
+00:07:32.680 --> 00:07:34.320
+I assume yes, we have, yeah.
+
+NOTE Confidence: 0.926562488079071
+
+00:07:34.920 --> 00:07:36.965
+What are you seeing in terms of some of the
+
+NOTE Confidence: 0.926562488079071
+
+00:07:37.012 --> 00:07:40.056
+benefits and the challenges associated with a deployment of that
+
+NOTE Confidence: 0.926562488079071
+
+00:07:40.103 --> 00:07:40.959
+size specifically?
+
+NOTE Confidence: 0.9472055435180664
+
+00:07:42.440 --> 00:07:43.880
+It is a global topic.
+
+NOTE Confidence: 0.9369373321533203
+
+00:07:44.160 --> 00:07:46.320
+That's one thing, and this is already challenging.
+
+NOTE Confidence: 0.9224919676780701
+
+00:07:47.200 --> 00:07:51.109
+It's not only that it's different connectivity providers and you
+
+NOTE Confidence: 0.9224919676780701
+
+00:07:51.170 --> 00:07:53.920
+need to consider roaming and stuff like that.
+
+NOTE Confidence: 0.8701911568641663
+
+00:07:54.560 --> 00:07:57.679
+There are also a lot of different regulations, what type
+
+NOTE Confidence: 0.8701911568641663
+
+00:07:57.735 --> 00:08:01.189
+of technology and hardware you're allowed to import into which
+
+NOTE Confidence: 0.8701911568641663
+
+00:08:01.244 --> 00:08:04.197
+country, but also you use it for example for shipment
+
+NOTE Confidence: 0.8701911568641663
+
+00:08:04.253 --> 00:08:06.759
+tracking and getting visibility on shipments.
+
+NOTE Confidence: 0.6902144551277161
+
+00:08:07.600 --> 00:08:10.880
+If you export it again, who's the support of record?
+
+NOTE Confidence: 0.9249551892280579
+
+00:08:10.880 --> 00:08:13.144
+There are a lot of small things to consider as
+
+NOTE Confidence: 0.9249551892280579
+
+00:08:13.193 --> 00:08:13.439
+well.
+
+NOTE Confidence: 0.8959600329399109
+
+00:08:13.720 --> 00:08:16.642
+The usage of SIM cards, as an example, in some
+
+NOTE Confidence: 0.8959600329399109
+
+00:08:16.705 --> 00:08:20.581
+countries, in some regions, it's simply not allowed to import
+
+NOTE Confidence: 0.8959600329399109
+
+00:08:20.644 --> 00:08:21.279
+SIM cards.
+
+NOTE Confidence: 0.9057861566543579
+
+00:08:21.280 --> 00:08:23.499
+But what if you bring in as a logistics provider
+
+NOTE Confidence: 0.9057861566543579
+
+00:08:23.545 --> 00:08:24.839
+something into that country?
+
+NOTE Confidence: 0.938923716545105
+
+00:08:25.000 --> 00:08:28.111
+So a lot of things just to consider from a
+
+NOTE Confidence: 0.938923716545105
+
+00:08:28.185 --> 00:08:33.519
+customs perspective and whether the technology works or not perspective.
+
+NOTE Confidence: 0.9163058400154114
+
+00:08:33.920 --> 00:08:36.425
+But on the other side, also the maintenance of the
+
+NOTE Confidence: 0.9163058400154114
+
+00:08:36.475 --> 00:08:38.879
+devices is something else like battery lifetime.
+
+NOTE Confidence: 0.7879195809364319
+
+00:08:38.880 --> 00:08:43.305
+Who is responsible or who can actually operationally take care
+
+NOTE Confidence: 0.7879195809364319
+
+00:08:43.376 --> 00:08:47.159
+in charge of recharging devices if they're depleting?
+
+NOTE Confidence: 0.9444527626037598
+
+00:08:48.280 --> 00:08:50.280
+What is the lifetime of the devices?
+
+NOTE Confidence: 0.9068345427513123
+
+00:08:50.600 --> 00:08:53.727
+What is actually the set of information that we want
+
+NOTE Confidence: 0.9068345427513123
+
+00:08:53.787 --> 00:08:56.855
+to get and how might, for example, use cases change
+
+NOTE Confidence: 0.9068345427513123
+
+00:08:56.915 --> 00:08:58.600
+over the course of the time?
+
+NOTE Confidence: 0.853530764579773
+
+00:08:58.960 --> 00:09:02.663
+So sometimes we see deployments that are getting into age,
+
+NOTE Confidence: 0.853530764579773
+
+00:09:02.726 --> 00:09:05.663
+so to say, where we are not only unhappy about
+
+NOTE Confidence: 0.853530764579773
+
+00:09:05.727 --> 00:09:08.983
+it because we see that the devices and the hardware
+
+NOTE Confidence: 0.853530764579773
+
+00:09:09.047 --> 00:09:12.240
+we deployed in the past is not longer suitable for
+
+NOTE Confidence: 0.853530764579773
+
+00:09:12.303 --> 00:09:15.560
+the use cases and the enhancement of the use cases.
+
+NOTE Confidence: 0.7482739686965942
+
+00:09:15.680 --> 00:09:16.760
+They're doing vision today O it.
+
+NOTE Confidence: 0.7854925990104675
+
+00:09:17.440 --> 00:09:20.915
+Sounds to me like getting really clear what your Business
+
+NOTE Confidence: 0.7854925990104675
+
+00:09:20.976 --> 00:09:22.439
+School requirements are.
+
+NOTE Confidence: 0.7538511157035828
+
+00:09:22.440 --> 00:09:26.480
+Your business needs are first and most is absolutely critical.
+
+NOTE Confidence: 0.9338241219520569
+
+00:09:26.679 --> 00:09:29.301
+What do you need to what are you trying to
+
+NOTE Confidence: 0.9338241219520569
+
+00:09:29.364 --> 00:09:32.985
+achieve with this in your in your logistics operations and
+
+NOTE Confidence: 0.9338241219520569
+
+00:09:33.047 --> 00:09:36.606
+how does that translate into your business goals for your
+
+NOTE Confidence: 0.9338241219520569
+
+00:09:36.668 --> 00:09:37.480
+organization?
+
+NOTE Confidence: 0.8808587193489075
+
+00:09:38.640 --> 00:09:40.000
+I would echo what you said.
+
+NOTE Confidence: 0.9240646958351135
+
+00:09:40.000 --> 00:09:43.080
+That is really important to understand the business needs.
+
+NOTE Confidence: 0.7773681879043579
+
+00:09:43.520 --> 00:09:46.099
+Yes, we need to understand where our white spots in
+
+NOTE Confidence: 0.7773681879043579
+
+00:09:46.149 --> 00:09:47.919
+our data says that we already have.
+
+NOTE Confidence: 0.8830000758171082
+
+00:09:47.920 --> 00:09:50.563
+Because often so many of our kind of deployments start
+
+NOTE Confidence: 0.8830000758171082
+
+00:09:50.612 --> 00:09:52.913
+with the question, what do you want to know and
+
+NOTE Confidence: 0.8830000758171082
+
+00:09:52.961 --> 00:09:54.919
+what do you have already as information?
+
+NOTE Confidence: 0.9443765878677368
+
+00:09:54.920 --> 00:09:58.301
+Because most of the time many of the information already
+
+NOTE Confidence: 0.9443765878677368
+
+00:09:58.361 --> 00:10:01.199
+are available, but people don't aggregate them.
+
+NOTE Confidence: 0.7337733507156372
+
+00:10:01.600 --> 00:10:04.612
+And this, for example, having an aggregation layer is super
+
+NOTE Confidence: 0.7337733507156372
+
+00:10:04.663 --> 00:10:07.879
+important to see where there's actually necessarily deploy IoT.
+
+NOTE Confidence: 0.8932817578315735
+
+00:10:08.160 --> 00:10:11.680
+I would always argue and encourage people to think about
+
+NOTE Confidence: 0.8932817578315735
+
+00:10:11.742 --> 00:10:13.880
+the next step, the next iteration.
+
+NOTE Confidence: 0.7941981554031372
+
+00:10:14.280 --> 00:10:17.354
+What other use cases could I cover with this technology
+
+NOTE Confidence: 0.7941981554031372
+
+00:10:17.410 --> 00:10:19.199
+and with that, with this set up?
+
+NOTE Confidence: 0.9449586272239685
+
+00:10:19.760 --> 00:10:22.715
+Because if you just see them isolated, it would sum
+
+NOTE Confidence: 0.9449586272239685
+
+00:10:22.773 --> 00:10:25.033
+up and it would be a mess of, let's say
+
+NOTE Confidence: 0.9449586272239685
+
+00:10:25.091 --> 00:10:28.278
+hardware that you have to install, for example within a
+
+NOTE Confidence: 0.9449586272239685
+
+00:10:28.336 --> 00:10:32.218
+warehouse to detect different conditions, even though you could put
+
+NOTE Confidence: 0.9449586272239685
+
+00:10:32.276 --> 00:10:33.320
+that all into one.
+
+NOTE Confidence: 0.8491446375846863
+
+00:10:34.720 --> 00:10:35.160
+Interesting.
+
+NOTE Confidence: 0.8034637570381165
+
+00:10:35.559 --> 00:10:39.350
+Most of the times I'm thinking about about IoT around
+
+NOTE Confidence: 0.8034637570381165
+
+00:10:39.421 --> 00:10:45.000
+is about containers around about transport, specifically ocean containers, Rd.
+
+NOTE Confidence: 0.8157081007957458
+
+00:10:45.000 --> 00:10:48.844
+transport, air transport, that kind of thing and understanding using
+
+NOTE Confidence: 0.8157081007957458
+
+00:10:48.901 --> 00:10:51.558
+tags and train to make sure you know where that
+
+NOTE Confidence: 0.8157081007957458
+
+00:10:51.615 --> 00:10:52.519
+could air is at.
+
+NOTE Confidence: 0.8501540422439575
+
+00:10:52.720 --> 00:10:56.369
+Getting that level of of information now is really helpful,
+
+NOTE Confidence: 0.8501540422439575
+
+00:10:56.431 --> 00:10:59.400
+but it gives you saying how do you integrate it?
+
+NOTE Confidence: 0.937367856502533
+
+00:10:59.400 --> 00:11:00.600
+What do you do with that data?
+
+NOTE Confidence: 0.9344107508659363
+
+00:11:01.600 --> 00:11:05.139
+So we integrate and I can only promote this from
+
+NOTE Confidence: 0.9344107508659363
+
+00:11:05.213 --> 00:11:07.719
+many, many different data sources.
+
+NOTE Confidence: 0.8774121403694153
+
+00:11:07.720 --> 00:11:10.699
+So which are not our own data sources, Yeah, to
+
+NOTE Confidence: 0.8774121403694153
+
+00:11:10.763 --> 00:11:14.566
+collect this information by API into any kind of aggregation
+
+NOTE Confidence: 0.8774121403694153
+
+00:11:14.630 --> 00:11:17.609
+layer and then feed it into other use cases and
+
+NOTE Confidence: 0.8774121403694153
+
+00:11:17.673 --> 00:11:21.159
+other visibility tools, for example, for our customers.
+
+NOTE Confidence: 0.8093507289886475
+
+00:11:21.440 --> 00:11:25.215
+And you mentioned already F freight containers, it could be
+
+NOTE Confidence: 0.8093507289886475
+
+00:11:25.279 --> 00:11:27.519
+as well from FC freight containers.
+
+NOTE Confidence: 0.832990825176239
+
+00:11:28.040 --> 00:11:30.334
+It could be from our own devices, it could come
+
+NOTE Confidence: 0.832990825176239
+
+00:11:30.383 --> 00:11:32.774
+from our spot bodies, for example, that we use in
+
+NOTE Confidence: 0.832990825176239
+
+00:11:32.823 --> 00:11:33.800
+our network as well.
+
+NOTE Confidence: 0.7044018507003784
+
+00:11:34.160 --> 00:11:36.480
+And this aggregation layer is super important.
+
+NOTE Confidence: 0.8066452741622925
+
+00:11:36.480 --> 00:11:39.694
+There are many, many of these cloud providers offering IoT
+
+NOTE Confidence: 0.8066452741622925
+
+00:11:39.749 --> 00:11:41.800
+platforms or IoT platform technology.
+
+NOTE Confidence: 0.9045203924179077
+
+00:11:42.000 --> 00:11:45.581
+This is how we do it, where thousands, millions of
+
+NOTE Confidence: 0.9045203924179077
+
+00:11:45.653 --> 00:11:48.160
+data points and sets are processed.
+
+NOTE Confidence: 0.9301793575286865
+
+00:11:48.520 --> 00:11:52.004
+And this is also the layer where at the end
+
+NOTE Confidence: 0.9301793575286865
+
+00:11:52.085 --> 00:11:56.704
+of the day, the sortation and filtering happens from what
+
+NOTE Confidence: 0.9301793575286865
+
+00:11:56.785 --> 00:11:57.919
+we don't need.
+
+NOTE Confidence: 0.9663124084472656
+
+00:11:58.600 --> 00:12:00.480
+And what really is of interest?
+
+NOTE Confidence: 0.8083160519599915
+
+00:12:01.000 --> 00:12:04.410
+What do customers think about and ask for when talking
+
+NOTE Confidence: 0.8083160519599915
+
+00:12:04.473 --> 00:12:06.999
+about IoT here in the Innovation Center?
+
+NOTE Confidence: 0.674471378326416
+
+00:12:07.320 --> 00:12:07.520
+Sure.
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:07.520 --> 00:12:10.642
+What they're really interested in is had a platform in
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:10.699 --> 00:12:13.590
+a way to see what the overall performance of their
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:13.648 --> 00:12:17.291
+other shipments are, how many shipments are being delayed, What
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:17.348 --> 00:12:20.124
+are the cause of those delays, How so the system
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:20.181 --> 00:12:23.997
+enabled that enables them to make management decisions on changing
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:24.055 --> 00:12:26.657
+things to get better to in order to make that
+
+NOTE Confidence: 0.8103835582733154
+
+00:12:26.715 --> 00:12:27.120
+happen.
+
+NOTE Confidence: 0.7846633791923523
+
+00:12:27.360 --> 00:12:29.579
+So really what they're looking is that that bird's eye
+
+NOTE Confidence: 0.7846633791923523
+
+00:12:29.620 --> 00:12:31.388
+view, if you think about the World Cup in a
+
+NOTE Confidence: 0.7846633791923523
+
+00:12:31.429 --> 00:12:33.320
+sense, what the what the spectator is getting.
+
+NOTE Confidence: 0.8340634703636169
+
+00:12:33.320 --> 00:12:36.021
+So looking at the the game and understanding where is
+
+NOTE Confidence: 0.8340634703636169
+
+00:12:36.072 --> 00:12:38.519
+the game at, where do they make the right calls?
+
+NOTE Confidence: 0.8853088617324829
+
+00:12:39.080 --> 00:12:42.458
+And having that perspective, having that level of intelligence that
+
+NOTE Confidence: 0.8853088617324829
+
+00:12:42.509 --> 00:12:45.433
+they wouldn't otherwise have had, that they now have, that
+
+NOTE Confidence: 0.8853088617324829
+
+00:12:45.484 --> 00:12:48.408
+could help them make a increase their understanding of the
+
+NOTE Confidence: 0.8853088617324829
+
+00:12:48.459 --> 00:12:49.719
+game and their logistics.
+
+NOTE Confidence: 0.6627184748649597
+
+00:12:50.360 --> 00:12:50.520
+Yeah.
+
+NOTE Confidence: 0.8377689123153687
+
+00:12:50.600 --> 00:12:55.135
+I mean, this enhanced visibility, enhanced experience, what is important
+
+NOTE Confidence: 0.8377689123153687
+
+00:12:55.198 --> 00:12:56.080
+is that right?
+
+NOTE Confidence: 0.6671158075332642
+
+00:12:56.160 --> 00:12:58.200
+Yeah, it's driving towards those business goals for them.
+
+NOTE Confidence: 0.7602805495262146
+
+00:12:58.520 --> 00:13:01.594
+They, they, you know, they're, they're, they're logistics managers are
+
+NOTE Confidence: 0.7602805495262146
+
+00:13:01.638 --> 00:13:04.230
+required to make sure this, their products are delivered on
+
+NOTE Confidence: 0.7602805495262146
+
+00:13:04.274 --> 00:13:05.680
+time and in the right condition.
+
+NOTE Confidence: 0.9070159196853638
+
+00:13:06.240 --> 00:13:08.883
+And to the extent that they can have some concrete
+
+NOTE Confidence: 0.9070159196853638
+
+00:13:08.936 --> 00:13:12.372
+evidence, ongoing basis to diagnose problems as early as possible
+
+NOTE Confidence: 0.9070159196853638
+
+00:13:12.425 --> 00:13:15.386
+if there's anything going on, or even better, to confirm
+
+NOTE Confidence: 0.9070159196853638
+
+00:13:15.439 --> 00:13:18.716
+that things are delivering exactly when they should deliver in
+
+NOTE Confidence: 0.9070159196853638
+
+00:13:18.769 --> 00:13:19.880
+the right conditions.
+
+NOTE Confidence: 0.8746152520179749
+
+00:13:20.280 --> 00:13:23.440
+Concrete evidence, it's also given by this ball.
+
+NOTE Confidence: 0.9126937985420227
+
+00:13:23.760 --> 00:13:27.799
+And yeah, we also invited somebody who would actually explain
+
+NOTE Confidence: 0.9126937985420227
+
+00:13:27.865 --> 00:13:30.911
+us quite in detail how this works and how this
+
+NOTE Confidence: 0.9126937985420227
+
+00:13:30.977 --> 00:13:33.559
+could also be transformed to logistics.
+
+NOTE Confidence: 0.8861105442047119
+
+00:13:33.800 --> 00:13:36.273
+And yeah, we're going to squeeze that in before we
+
+NOTE Confidence: 0.8861105442047119
+
+00:13:36.323 --> 00:13:37.559
+come back again together.
+
+NOTE Confidence: 0.5213568210601807
+
+00:13:37.560 --> 00:13:38.280
+OK, Jonas.
+
+NOTE Confidence: 0.5779272317886353
+
+00:13:38.360 --> 00:13:38.960
+Look forward to it.
+
+NOTE Confidence: 0.8192911148071289
+
+00:13:39.280 --> 00:13:39.560
+Thank you.
+
+NOTE Confidence: 0.8220350742340088
+
+00:13:45.640 --> 00:13:46.960
+Hey, welcome, Steve.
+
+NOTE Confidence: 0.8590936064720154
+
+00:13:46.960 --> 00:13:51.920
+So Steve Beck, Senior Manager, Intelligent automation, correct?
+
+NOTE Confidence: 0.841918408870697
+
+00:13:51.920 --> 00:13:53.520
+Intelligent automation for Zebra?
+
+NOTE Confidence: 0.3947606682777405
+
+00:13:53.520 --> 00:13:53.720
+Yep.
+
+NOTE Confidence: 0.3901684284210205
+
+00:13:53.960 --> 00:13:54.520
+Zebra, right?
+
+NOTE Confidence: 0.7212096452713013
+
+00:13:54.520 --> 00:13:54.920
+It's our new.
+
+NOTE Confidence: 0.4973595440387726
+
+00:13:54.920 --> 00:13:55.440
+Tag alive.
+
+NOTE Confidence: 0.8927491903305054
+
+00:13:56.040 --> 00:13:56.440
+Perfect.
+
+NOTE Confidence: 0.9691057205200195
+
+00:13:56.440 --> 00:13:57.840
+Thanks for coming in here.
+
+NOTE Confidence: 0.9222143292427063
+
+00:13:57.840 --> 00:14:00.600
+So it was not too far for you that.
+
+NOTE Confidence: 0.9325627088546753
+
+00:14:00.600 --> 00:14:01.200
+No, not at all.
+
+NOTE Confidence: 0.8561578989028931
+
+00:14:01.200 --> 00:14:04.873
+Our corporate headquarters are in Lincolnshire, which is about 20
+
+NOTE Confidence: 0.8561578989028931
+
+00:14:04.929 --> 00:14:08.093
+miles north of your facility here and in Ohare, Chicago,
+
+NOTE Confidence: 0.8561578989028931
+
+00:14:08.150 --> 00:14:08.320
+IL.
+
+NOTE Confidence: 0.8455026149749756
+
+00:14:08.679 --> 00:14:11.489
+So we've got our big executive briefing center, our corporate
+
+NOTE Confidence: 0.8455026149749756
+
+00:14:11.535 --> 00:14:14.299
+headquarters, and then we've got a large RFID innovation lab
+
+NOTE Confidence: 0.8455026149749756
+
+00:14:14.345 --> 00:14:16.279
+similar closer to what you guys have here.
+
+NOTE Confidence: 0.8922746777534485
+
+00:14:16.560 --> 00:14:18.960
+Ours is more of a logistics warehouse based.
+
+NOTE Confidence: 0.8402441740036011
+
+00:14:19.000 --> 00:14:22.027
+We got docked doors, you know, conveyors, racking shelves, you
+
+NOTE Confidence: 0.8402441740036011
+
+00:14:22.076 --> 00:14:25.396
+know everything of a traditional, you know, warehouse facility might
+
+NOTE Confidence: 0.8402441740036011
+
+00:14:25.445 --> 00:14:28.130
+have real logistics to be able to show RFID technology,
+
+NOTE Confidence: 0.8402441740036011
+
+00:14:28.179 --> 00:14:29.840
+you know it in a real environment.
+
+NOTE Confidence: 0.834588348865509
+
+00:14:30.120 --> 00:14:30.960
+Yeah, Yeah, cool.
+
+NOTE Confidence: 0.8550755381584167
+
+00:14:31.000 --> 00:14:34.259
+I've been there, really cool place a little bit even
+
+NOTE Confidence: 0.8550755381584167
+
+00:14:34.322 --> 00:14:37.519
+more tech with regards to IoT than we display here.
+
+NOTE Confidence: 0.7948108911514282
+
+00:14:37.520 --> 00:14:40.020
+But yeah, I mean, this year is also the display
+
+NOTE Confidence: 0.7948108911514282
+
+00:14:40.073 --> 00:14:42.839
+of our ecosystem approach in the innovation centers.
+
+NOTE Confidence: 0.8989705443382263
+
+00:14:42.840 --> 00:14:46.542
+And yeah, you as a partner of this ecosystem that
+
+NOTE Confidence: 0.8989705443382263
+
+00:14:46.617 --> 00:14:49.639
+we work with to yeah, develop solutions.
+
+NOTE Confidence: 0.9113574624061584
+
+00:14:49.640 --> 00:14:50.640
+It's great to have you here.
+
+NOTE Confidence: 0.9111524820327759
+
+00:14:51.080 --> 00:14:51.800
+Thank you very much.
+
+NOTE Confidence: 0.8344818949699402
+
+00:14:52.120 --> 00:14:54.980
+Why do you think next to the proximity of your
+
+NOTE Confidence: 0.8344818949699402
+
+00:14:55.042 --> 00:14:58.525
+headquarters to this Innovation Center of DHL was one of
+
+NOTE Confidence: 0.8344818949699402
+
+00:14:58.587 --> 00:15:00.639
+or was another reason for you to.
+
+NOTE Confidence: 0.5835769176483154
+
+00:15:00.640 --> 00:15:00.840
+Yeah.
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:00.840 --> 00:15:02.880
+Well, I, I think we, you know, you guys had
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:02.928 --> 00:15:05.064
+reached out and, and talk to us that you know
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:05.111 --> 00:15:07.247
+that with the US having the World Cup now and
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:07.294 --> 00:15:09.715
+you guys were seeing all of the IoT technology that
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:09.762 --> 00:15:11.851
+is being used at the World Cup on using, you
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:11.898 --> 00:15:15.031
+know, multiple different technologies to be able to facilitate and
+
+NOTE Confidence: 0.8238075375556946
+
+00:15:15.078 --> 00:15:16.360
+show that out to the world.
+
+NOTE Confidence: 0.7859514355659485
+
+00:15:17.080 --> 00:15:17.840
+True, that's true.
+
+NOTE Confidence: 0.9456581473350525
+
+00:15:17.840 --> 00:15:20.682
+I brought one of these kind of soccer balls from
+
+NOTE Confidence: 0.9456581473350525
+
+00:15:20.741 --> 00:15:22.400
+Germany from Adidas with me.
+
+NOTE Confidence: 0.8818754553794861
+
+00:15:23.200 --> 00:15:26.347
+Since this is apparently a smart ball, you do this
+
+NOTE Confidence: 0.8818754553794861
+
+00:15:26.410 --> 00:15:27.480
+as well, correct?
+
+NOTE Confidence: 0.8720788359642029
+
+00:15:27.480 --> 00:15:29.699
+Yes, we do that as well for not not for
+
+NOTE Confidence: 0.8720788359642029
+
+00:15:29.756 --> 00:15:32.146
+soccer or as you guys you know you call it
+
+NOTE Confidence: 0.8720788359642029
+
+00:15:32.203 --> 00:15:34.878
+football, but we call it soccer and for but for
+
+NOTE Confidence: 0.8720788359642029
+
+00:15:34.935 --> 00:15:35.959
+American football.
+
+NOTE Confidence: 0.9760484099388123
+
+00:15:35.960 --> 00:15:37.600
+We do the same thing for the NFL.
+
+NOTE Confidence: 0.9510113000869751
+
+00:15:37.960 --> 00:15:39.280
+So we do it a little bit differently.
+
+NOTE Confidence: 0.844642162322998
+
+00:15:39.480 --> 00:15:42.613
+So we've got a couple different technology error to different
+
+NOTE Confidence: 0.844642162322998
+
+00:15:42.665 --> 00:15:45.080
+devices that I brought today on our technology.
+
+NOTE Confidence: 0.916878879070282
+
+00:15:45.080 --> 00:15:47.908
+So we use ultra wide band technology which is an
+
+NOTE Confidence: 0.916878879070282
+
+00:15:47.967 --> 00:15:50.559
+RFID technology, but it has a battery in it.
+
+NOTE Confidence: 0.9044520854949951
+
+00:15:50.560 --> 00:15:52.686
+So those that device right there we put one of
+
+NOTE Confidence: 0.9044520854949951
+
+00:15:52.732 --> 00:15:54.720
+those on each of the players shoulder pads.
+
+NOTE Confidence: 0.872516930103302
+
+00:15:54.720 --> 00:15:56.773
+Those have a battery in it and they have a
+
+NOTE Confidence: 0.872516930103302
+
+00:15:56.822 --> 00:15:57.359
+blink rate.
+
+NOTE Confidence: 0.8815573453903198
+
+00:15:57.360 --> 00:15:59.762
+So we actually blink those 20 times a second and
+
+NOTE Confidence: 0.8815573453903198
+
+00:15:59.812 --> 00:16:02.615
+then we have sensors that are installed around the arena
+
+NOTE Confidence: 0.8815573453903198
+
+00:16:02.665 --> 00:16:04.967
+that allow us to hear that blink rate and then
+
+NOTE Confidence: 0.8815573453903198
+
+00:16:05.017 --> 00:16:07.419
+we do a time difference of arrival for the blink
+
+NOTE Confidence: 0.8815573453903198
+
+00:16:07.469 --> 00:16:07.719
+rate.
+
+NOTE Confidence: 0.8617162704467773
+
+00:16:07.720 --> 00:16:10.591
+When it hits a sensor, we triangulate that and that
+
+NOTE Confidence: 0.8617162704467773
+
+00:16:10.647 --> 00:16:13.293
+allows us to get a 2cm accuracy for NFL players
+
+NOTE Confidence: 0.8617162704467773
+
+00:16:13.349 --> 00:16:15.320
+while they're on the field playing.
+
+NOTE Confidence: 0.6557368040084839
+
+00:16:15.760 --> 00:16:16.560
+2cm.
+
+NOTE Confidence: 0.8827382326126099
+
+00:16:16.560 --> 00:16:19.235
+2cm is our accuracy that we provide back to the
+
+NOTE Confidence: 0.8827382326126099
+
+00:16:19.292 --> 00:16:19.520
+NFL.
+
+NOTE Confidence: 0.8453264236450195
+
+00:16:19.720 --> 00:16:22.018
+Well, then we we do the same thing with this
+
+NOTE Confidence: 0.8453264236450195
+
+00:16:22.071 --> 00:16:22.280
+tag.
+
+NOTE Confidence: 0.9699633717536926
+
+00:16:22.280 --> 00:16:23.920
+This one is actually for the ball.
+
+NOTE Confidence: 0.9000905156135559
+
+00:16:24.240 --> 00:16:26.548
+So we put that in the in the actual football,
+
+NOTE Confidence: 0.9000905156135559
+
+00:16:26.599 --> 00:16:29.113
+it goes underneath one side of the laces and that
+
+NOTE Confidence: 0.9000905156135559
+
+00:16:29.164 --> 00:16:32.088
+allows us to track the football, its height, its velocity
+
+NOTE Confidence: 0.9000905156135559
+
+00:16:32.140 --> 00:16:33.319
+and its spin rate also.
+
+NOTE Confidence: 0.9677984714508057
+
+00:16:33.320 --> 00:16:34.440
+With the same kind of.
+
+NOTE Confidence: 0.7793768048286438
+
+00:16:34.920 --> 00:16:37.197
+Like same technology, so that has a very small battery
+
+NOTE Confidence: 0.7793768048286438
+
+00:16:37.239 --> 00:16:38.800
+in it and then it's blinking as well.
+
+NOTE Confidence: 0.810389518737793
+
+00:16:39.160 --> 00:16:39.520
+It's like.
+
+NOTE Confidence: 0.8720067739486694
+
+00:16:39.520 --> 00:16:40.800
+50 times per second.
+
+NOTE Confidence: 0.1682024449110031
+
+00:16:40.880 --> 00:16:41.520
+Exactly.
+
+NOTE Confidence: 0.5351468324661255
+
+00:16:42.240 --> 00:16:44.878
+And it's our idea that gives us that, that you
+
+NOTE Confidence: 0.5351468324661255
+
+00:16:44.936 --> 00:16:46.600
+know, the, the speed as well.
+
+NOTE Confidence: 0.5684856176376343
+
+00:16:47.000 --> 00:16:47.360
+Yeah, OK.
+
+NOTE Confidence: 0.71233069896698
+
+00:16:47.520 --> 00:16:51.102
+What is actually needed additionally to these kind of tags
+
+NOTE Confidence: 0.71233069896698
+
+00:16:51.164 --> 00:16:52.399
+to detect or to get?
+
+NOTE Confidence: 0.2845446467399597
+
+00:16:52.400 --> 00:16:52.560
+Yeah.
+
+NOTE Confidence: 0.7724026441574097
+
+00:16:52.560 --> 00:16:54.164
+So what we got is, like I said, we have
+
+NOTE Confidence: 0.7724026441574097
+
+00:16:54.205 --> 00:16:56.549
+sensors that are listening for those tag links around the
+
+NOTE Confidence: 0.7724026441574097
+
+00:16:56.590 --> 00:16:56.920
+stadium.
+
+NOTE Confidence: 0.8950020670890808
+
+00:16:56.920 --> 00:16:59.553
+So in a traditional NFL stadium, you've seen how big
+
+NOTE Confidence: 0.8950020670890808
+
+00:16:59.603 --> 00:17:02.641
+these stadiums are where they're playing the world come now,
+
+NOTE Confidence: 0.8950020670890808
+
+00:17:02.692 --> 00:17:05.781
+we've got somewhere between 20 and 30 sensors, normally right
+
+NOTE Confidence: 0.8950020670890808
+
+00:17:05.832 --> 00:17:08.566
+around the mid level of the stadium that are basically
+
+NOTE Confidence: 0.8950020670890808
+
+00:17:08.617 --> 00:17:10.439
+broadcasting on an RF signal, right?
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:10.440 --> 00:17:13.390
+A bumble where they're capturing those tag blinks and that
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:13.441 --> 00:17:15.883
+we consume those back and then we push them back
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:15.934 --> 00:17:18.833
+to a, you know, to the infrastructure inside the stadium,
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:18.884 --> 00:17:21.021
+which we you get all of this data back and
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:21.072 --> 00:17:23.972
+then it's provided back to our user interface company for
+
+NOTE Confidence: 0.8698639273643494
+
+00:17:24.022 --> 00:17:25.599
+the NFL, who happens to be AWS.
+
+NOTE Confidence: 0.8480129837989807
+
+00:17:25.600 --> 00:17:28.400
+And they're the ones if you see the next Gen.
+
+NOTE Confidence: 0.8736976385116577
+
+00:17:28.400 --> 00:17:31.439
+stats on television that they're presenting that the visual user
+
+NOTE Confidence: 0.8736976385116577
+
+00:17:31.487 --> 00:17:33.719
+interface on TV of the player on the field, you
+
+NOTE Confidence: 0.8736976385116577
+
+00:17:33.767 --> 00:17:35.999
+know how fast they're running their separation.
+
+NOTE Confidence: 0.8475692272186279
+
+00:17:36.000 --> 00:17:37.240
+Stuff in real time.
+
+NOTE Confidence: 0.8903666734695435
+
+00:17:37.240 --> 00:17:37.920
+In real time.
+
+NOTE Confidence: 0.5833345651626587
+
+00:17:38.000 --> 00:17:39.480
+Yes, company in all real time.
+
+NOTE Confidence: 0.8437849283218384
+
+00:17:39.520 --> 00:17:42.615
+You mentioned already some of the kind of use cases
+
+NOTE Confidence: 0.8437849283218384
+
+00:17:42.676 --> 00:17:45.650
+relevant for us as a logistics player and also to
+
+NOTE Confidence: 0.8437849283218384
+
+00:17:45.711 --> 00:17:48.199
+the to the audience of this podcast here.
+
+NOTE Confidence: 0.834854006767273
+
+00:17:48.440 --> 00:17:51.103
+So what are the major use cases you see when
+
+NOTE Confidence: 0.834854006767273
+
+00:17:51.164 --> 00:17:54.736
+it comes to deployment or RFID or other tracking technology
+
+NOTE Confidence: 0.834854006767273
+
+00:17:54.796 --> 00:17:55.160
+today?
+
+NOTE Confidence: 0.6318453550338745
+
+00:17:55.160 --> 00:17:55.440
+Sure.
+
+NOTE Confidence: 0.860667884349823
+
+00:17:56.000 --> 00:17:58.887
+Well, I would say the biggest ones around RFID are
+
+NOTE Confidence: 0.860667884349823
+
+00:17:58.944 --> 00:18:02.178
+really in the logistics area are knowing that a shipment
+
+NOTE Confidence: 0.860667884349823
+
+00:18:02.236 --> 00:18:03.159
+showed up right.
+
+NOTE Confidence: 0.8597199320793152
+
+00:18:03.240 --> 00:18:05.477
+So now you can put something at a dock door
+
+NOTE Confidence: 0.8597199320793152
+
+00:18:05.529 --> 00:18:08.026
+and if the items are tagged, if their source tag
+
+NOTE Confidence: 0.8597199320793152
+
+00:18:08.078 --> 00:18:10.679
+coming in, you have an advanced ship notification.
+
+NOTE Confidence: 0.8767117261886597
+
+00:18:10.840 --> 00:18:13.021
+So when that hits the doctor, it will go, OK,
+
+NOTE Confidence: 0.8767117261886597
+
+00:18:13.069 --> 00:18:15.638
+I got 100 items versus my shipping manifest that said
+
+NOTE Confidence: 0.8767117261886597
+
+00:18:15.686 --> 00:18:17.480
+I had 100 and no one had to touch it.
+
+NOTE Confidence: 0.8660780787467957
+
+00:18:17.480 --> 00:18:20.441
+It was done automated and boom, it drops into my
+
+NOTE Confidence: 0.8660780787467957
+
+00:18:20.503 --> 00:18:21.120
+inventory.
+
+NOTE Confidence: 0.8604803085327148
+
+00:18:21.119 --> 00:18:23.677
+And then then they're allowed to also go put that
+
+NOTE Confidence: 0.8604803085327148
+
+00:18:23.729 --> 00:18:26.652
+away inside the facility and know exactly where they put
+
+NOTE Confidence: 0.8604803085327148
+
+00:18:26.705 --> 00:18:29.732
+it away inside the facility with no one scanning anything,
+
+NOTE Confidence: 0.8604803085327148
+
+00:18:29.784 --> 00:18:32.760
+no one doing anything very automated, very user friendly.
+
+NOTE Confidence: 0.8636022210121155
+
+00:18:32.960 --> 00:18:35.562
+And that really cuts down on the labor costs, the
+
+NOTE Confidence: 0.8636022210121155
+
+00:18:35.615 --> 00:18:36.199
+time costs.
+
+NOTE Confidence: 0.7360470294952393
+
+00:18:36.880 --> 00:18:39.132
+O Now when you someone goes to pick it, they're
+
+NOTE Confidence: 0.7360470294952393
+
+00:18:39.180 --> 00:18:41.384
+not going to hey, where did I put that Alette,
+
+NOTE Confidence: 0.7360470294952393
+
+00:18:41.432 --> 00:18:41.719
+right?
+
+NOTE Confidence: 0.7777535319328308
+
+00:18:41.720 --> 00:18:43.658
+And that, you know, you got somebody looking for it,
+
+NOTE Confidence: 0.7777535319328308
+
+00:18:43.696 --> 00:18:43.919
+right?
+
+NOTE Confidence: 0.7384780049324036
+
+00:18:44.360 --> 00:18:47.920
+O the really it really increases that level of automation.
+
+NOTE Confidence: 0.8755596280097961
+
+00:18:48.240 --> 00:18:48.600
+I see.
+
+NOTE Confidence: 0.8810451030731201
+
+00:18:48.720 --> 00:18:51.080
+I mean, you're talking a lot about RFID.
+
+NOTE Confidence: 0.7855613231658936
+
+00:18:51.840 --> 00:18:52.800
+I mean, that's your job.
+
+NOTE Confidence: 0.6810133457183838
+
+00:18:53.840 --> 00:18:55.240
+What about sense of fusion?
+
+NOTE Confidence: 0.8681511282920837
+
+00:18:55.240 --> 00:18:58.400
+What do you see there from this keyword coming out
+
+NOTE Confidence: 0.8681511282920837
+
+00:18:58.463 --> 00:19:01.560
+also in the field with other customers and so on?
+
+NOTE Confidence: 0.9170989990234375
+
+00:19:01.680 --> 00:19:05.360
+What about computer vision, for example, in combination with IoT?
+
+NOTE Confidence: 0.5461755990982056
+
+00:19:05.480 --> 00:19:06.080
+Yeah, so.
+
+NOTE Confidence: 0.8051332831382751
+
+00:19:06.080 --> 00:19:08.929
+There is, there is a, you know, fixed industrial scanning
+
+NOTE Confidence: 0.8051332831382751
+
+00:19:08.979 --> 00:19:11.479
+or machine vision as well as camera vision, right?
+
+NOTE Confidence: 0.9167059659957886
+
+00:19:11.480 --> 00:19:13.883
+There's a lot of different vision tools out there that
+
+NOTE Confidence: 0.9167059659957886
+
+00:19:13.927 --> 00:19:14.640
+you can use now.
+
+NOTE Confidence: 0.8661398887634277
+
+00:19:15.000 --> 00:19:17.656
+So the traditional, you know, barcode that you still have
+
+NOTE Confidence: 0.8661398887634277
+
+00:19:17.703 --> 00:19:19.894
+if you don't want to leverage and look at RFID,
+
+NOTE Confidence: 0.8661398887634277
+
+00:19:19.940 --> 00:19:22.317
+if you've just got a barcode, you've now got vision
+
+NOTE Confidence: 0.8661398887634277
+
+00:19:22.364 --> 00:19:24.974
+based systems that can read that barcode going through a
+
+NOTE Confidence: 0.8661398887634277
+
+00:19:25.021 --> 00:19:25.999
+control point, right?
+
+NOTE Confidence: 0.7473317980766296
+
+00:19:26.160 --> 00:19:27.838
+So if I know I went through, I want to
+
+NOTE Confidence: 0.7473317980766296
+
+00:19:27.882 --> 00:19:30.399
+know, went through a doctor area, just read the barcodes.
+
+NOTE Confidence: 0.7302387356758118
+
+00:19:30.400 --> 00:19:31.320
+I can do it visually.
+
+NOTE Confidence: 0.9190215468406677
+
+00:19:31.520 --> 00:19:33.501
+Or if I want to know, I'll move from one
+
+NOTE Confidence: 0.9190215468406677
+
+00:19:33.551 --> 00:19:35.830
+spot on my building to another spot or one one
+
+NOTE Confidence: 0.9190215468406677
+
+00:19:35.879 --> 00:19:36.919
+area to another area.
+
+NOTE Confidence: 0.9217424392700195
+
+00:19:37.080 --> 00:19:40.043
+You can use that visually with vision based camera systems
+
+NOTE Confidence: 0.9217424392700195
+
+00:19:40.094 --> 00:19:42.547
+to read the barcodes on those and know that hey,
+
+NOTE Confidence: 0.9217424392700195
+
+00:19:42.598 --> 00:19:45.051
+these items move from this spot to this spot and
+
+NOTE Confidence: 0.9217424392700195
+
+00:19:45.102 --> 00:19:47.760
+all they're doing is visually scanning that barcode.
+
+NOTE Confidence: 0.8853182196617126
+
+00:19:48.480 --> 00:19:50.480
+Yeah, I mean, you described it quite well.
+
+NOTE Confidence: 0.8573150038719177
+
+00:19:50.480 --> 00:19:53.302
+The camera vision piece brings in a little bit more
+
+NOTE Confidence: 0.8573150038719177
+
+00:19:53.358 --> 00:19:57.398
+understanding of what actually happened, whereas IoT often just displays,
+
+NOTE Confidence: 0.8573150038719177
+
+00:19:57.454 --> 00:20:00.720
+yeah, some information or transforms information into data.
+
+NOTE Confidence: 0.6704356670379639
+
+00:20:01.560 --> 00:20:02.760
+Here I am but.
+
+NOTE Confidence: 0.6347516775131226
+
+00:20:02.920 --> 00:20:04.040
+No idea what it means.
+
+NOTE Confidence: 0.8819747567176819
+
+00:20:04.359 --> 00:20:06.358
+That's why as Zebra, you know, as I said, we've
+
+NOTE Confidence: 0.8819747567176819
+
+00:20:06.401 --> 00:20:09.038
+we've started with this new intelligent automation and that is
+
+NOTE Confidence: 0.8819747567176819
+
+00:20:09.080 --> 00:20:11.462
+because we are trying to pull all those things together,
+
+NOTE Confidence: 0.8819747567176819
+
+00:20:11.504 --> 00:20:11.760
+right.
+
+NOTE Confidence: 0.9558560252189636
+
+00:20:11.760 --> 00:20:15.191
+We know that there are multiple different technologies that are
+
+NOTE Confidence: 0.9558560252189636
+
+00:20:15.246 --> 00:20:17.479
+needed in today's logistics world, right?
+
+NOTE Confidence: 0.8953088521957397
+
+00:20:17.480 --> 00:20:19.410
+I mean, you just can't get by with, you know,
+
+NOTE Confidence: 0.8953088521957397
+
+00:20:19.453 --> 00:20:20.440
+as we're seeing, right?
+
+NOTE Confidence: 0.5622515678405762
+
+00:20:20.440 --> 00:20:21.680
+Barcodes work great, right?
+
+NOTE Confidence: 0.9679708480834961
+
+00:20:21.680 --> 00:20:22.200
+For how long?
+
+NOTE Confidence: 0.6624568700790405
+
+00:20:22.200 --> 00:20:23.920
+I mean, it's been long forever, never.
+
+NOTE Confidence: 0.863131582736969
+
+00:20:24.200 --> 00:20:26.880
+Then, then it was RFID and now it's machine vision.
+
+NOTE Confidence: 0.9117749929428101
+
+00:20:26.880 --> 00:20:27.920
+Now it's computer vision.
+
+NOTE Confidence: 0.9003480076789856
+
+00:20:28.200 --> 00:20:30.261
+But you've got to be able to tie all those
+
+NOTE Confidence: 0.9003480076789856
+
+00:20:30.310 --> 00:20:32.519
+technologies together as a true IoT platform.
+
+NOTE Confidence: 0.9501931071281433
+
+00:20:32.960 --> 00:20:33.640
+Absolutely.
+
+NOTE Confidence: 0.9590415954589844
+
+00:20:33.800 --> 00:20:35.400
+Steve, one last question to you.
+
+NOTE Confidence: 0.9097664952278137
+
+00:20:37.240 --> 00:20:40.705
+One decision currently made by human that will be fully
+
+NOTE Confidence: 0.9097664952278137
+
+00:20:40.768 --> 00:20:42.280
+automated in the future.
+
+NOTE Confidence: 0.8809117078781128
+
+00:20:42.600 --> 00:20:45.400
+Which one would you consider there in logistics?
+
+NOTE Confidence: 0.8951371908187866
+
+00:20:45.640 --> 00:20:48.110
+I think the first one that's going to happen, it's
+
+NOTE Confidence: 0.8951371908187866
+
+00:20:48.159 --> 00:20:50.975
+going to be receiving especially at the dock door because
+
+NOTE Confidence: 0.8951371908187866
+
+00:20:51.024 --> 00:20:53.297
+right now that is a big process that takes him
+
+NOTE Confidence: 0.8951371908187866
+
+00:20:53.346 --> 00:20:55.816
+a long time to receive something in to verify that
+
+NOTE Confidence: 0.8951371908187866
+
+00:20:55.866 --> 00:20:58.039
+it's all there and to get it into inventory.
+
+NOTE Confidence: 0.917563259601593
+
+00:20:58.320 --> 00:21:01.485
+And I think between the technologies, between RFID, computer vision,
+
+NOTE Confidence: 0.917563259601593
+
+00:21:01.531 --> 00:21:04.278
+machine vision, that is going to be something where they're
+
+NOTE Confidence: 0.917563259601593
+
+00:21:04.325 --> 00:21:06.326
+going to be able to pull something off of a
+
+NOTE Confidence: 0.917563259601593
+
+00:21:06.373 --> 00:21:08.654
+back of a trailer, drive it into the facility and
+
+NOTE Confidence: 0.917563259601593
+
+00:21:08.700 --> 00:21:11.167
+go put it away and it's going to automatically update
+
+NOTE Confidence: 0.917563259601593
+
+00:21:11.214 --> 00:21:11.679
+inventory.
+
+NOTE Confidence: 0.9227977991104126
+
+00:21:11.680 --> 00:21:14.052
+And that's going to be a huge cost savings for
+
+NOTE Confidence: 0.9227977991104126
+
+00:21:14.103 --> 00:21:15.960
+for companies at the end of the day.
+
+NOTE Confidence: 0.721956193447113
+
+00:21:17.000 --> 00:21:20.080
+Do you feel comfortable replacing humans in that decision?
+
+NOTE Confidence: 0.8935089707374573
+
+00:21:20.840 --> 00:21:21.560
+Absolutely.
+
+NOTE Confidence: 0.8491805195808411
+
+00:21:21.560 --> 00:21:23.620
+I, I think that is an easy one that can
+
+NOTE Confidence: 0.8491805195808411
+
+00:21:23.673 --> 00:21:26.368
+be done and be done very effectively and being done
+
+NOTE Confidence: 0.8491805195808411
+
+00:21:26.421 --> 00:21:27.320
+very efficiently.
+
+NOTE Confidence: 0.8695108294487
+
+00:21:27.360 --> 00:21:29.600
+And, and, and the biggest thing is the accuracy piece.
+
+NOTE Confidence: 0.8518518805503845
+
+00:21:29.760 --> 00:21:32.024
+I think that's where we're already in the probably in
+
+NOTE Confidence: 0.8518518805503845
+
+00:21:32.066 --> 00:21:33.989
+the high 90s and I think getting that to 100%
+
+NOTE Confidence: 0.8518518805503845
+
+00:21:34.032 --> 00:21:36.040
+is going to happen here in the very new future.
+
+NOTE Confidence: 0.7143083214759827
+
+00:21:36.400 --> 00:21:36.840
+OK.
+
+NOTE Confidence: 0.8314791321754456
+
+00:21:36.840 --> 00:21:39.046
+Thank you very much, Steve, for coming in, for being
+
+NOTE Confidence: 0.8314791321754456
+
+00:21:39.088 --> 00:21:39.640
+here with us.
+
+NOTE Confidence: 0.8103883266448975
+
+00:21:39.640 --> 00:21:41.940
+And yeah, looking forward to to see more of this
+
+NOTE Confidence: 0.8103883266448975
+
+00:21:41.988 --> 00:21:44.479
+technology coming out or maybe also in other sports.
+
+NOTE Confidence: 0.6896966099739075
+
+00:21:44.480 --> 00:21:44.680
+Yeah.
+
+NOTE Confidence: 0.9446668028831482
+
+00:21:44.800 --> 00:21:45.320
+Absolutely.
+
+NOTE Confidence: 0.970033586025238
+
+00:21:45.320 --> 00:21:46.040
+Thank you so much.
+
+NOTE Confidence: 0.9710091352462769
+
+00:21:46.280 --> 00:21:46.600
+Thank you.
+
+NOTE Confidence: 0.7794409990310669
+
+00:21:52.800 --> 00:21:55.840
+All right back here, Jonathan, great.
+
+NOTE Confidence: 0.9091776013374329
+
+00:21:56.280 --> 00:22:00.157
+We just spoke with Steve about sensor fusion and also
+
+NOTE Confidence: 0.9091776013374329
+
+00:22:00.230 --> 00:22:05.350
+the combination of different technologies to really enhance and create
+
+NOTE Confidence: 0.9091776013374329
+
+00:22:05.424 --> 00:22:09.154
+a holistic view while we see that IoT is displaying
+
+NOTE Confidence: 0.9091776013374329
+
+00:22:09.228 --> 00:22:12.519
+or giving us information about what happened.
+
+NOTE Confidence: 0.872677206993103
+
+00:22:13.760 --> 00:22:18.387
+Now computer vision, some called camera vision, machine vision, it's
+
+NOTE Confidence: 0.872677206993103
+
+00:22:18.455 --> 00:22:22.947
+actually computer vision actually brings us more insight about the
+
+NOTE Confidence: 0.872677206993103
+
+00:22:23.015 --> 00:22:23.559
+context.
+
+NOTE Confidence: 0.6770557165145874
+
+00:22:23.560 --> 00:22:27.280
+So to it's contextualizing this information and data.
+
+NOTE Confidence: 0.8533953428268433
+
+00:22:27.600 --> 00:22:31.115
+What type of use cases on computer vision do you
+
+NOTE Confidence: 0.8533953428268433
+
+00:22:31.188 --> 00:22:32.800
+see out on the fields?
+
+NOTE Confidence: 0.9022782444953918
+
+00:22:33.040 --> 00:22:36.240
+We're seeing a lot of applications beyond just warehouses.
+
+NOTE Confidence: 0.8306761980056763
+
+00:22:36.240 --> 00:22:38.480
+It's across the entire logistics supply chain.
+
+NOTE Confidence: 0.8958977460861206
+
+00:22:39.240 --> 00:22:42.408
+I'll start with the warehouse example though, when one of
+
+NOTE Confidence: 0.8958977460861206
+
+00:22:42.464 --> 00:22:45.410
+them is using computer vision to monitor a shop floor
+
+NOTE Confidence: 0.8958977460861206
+
+00:22:45.466 --> 00:22:49.080
+and operations, an operation environment to make sure that you're
+
+NOTE Confidence: 0.8958977460861206
+
+00:22:49.135 --> 00:22:52.360
+identifying safety issues before they result in accidents.
+
+NOTE Confidence: 0.9509276151657104
+
+00:22:52.640 --> 00:22:56.160
+So you can't be everywhere at all times seeing everything.
+
+NOTE Confidence: 0.6684931516647339
+
+00:22:56.400 --> 00:22:58.599
+And this isn't really to it to an effort to
+
+NOTE Confidence: 0.6684931516647339
+
+00:22:58.650 --> 00:22:59.519
+police employees.
+
+NOTE Confidence: 0.8364591598510742
+
+00:22:59.520 --> 00:23:03.065
+It's actually an effort to protect employees and to help
+
+NOTE Confidence: 0.8364591598510742
+
+00:23:03.128 --> 00:23:06.611
+them become safer and make sure you can eliminate those
+
+NOTE Confidence: 0.8364591598510742
+
+00:23:06.674 --> 00:23:09.840
+things in your design of a facility that air risk.
+
+NOTE Confidence: 0.8472232818603516
+
+00:23:10.400 --> 00:23:12.931
+So if someone, if there's an area where people are
+
+NOTE Confidence: 0.8472232818603516
+
+00:23:12.982 --> 00:23:16.222
+speeding quite regularly with forklifts, making sure that you do
+
+NOTE Confidence: 0.8472232818603516
+
+00:23:16.273 --> 00:23:18.399
+a bit of corrective education around that.
+
+NOTE Confidence: 0.7548313736915588
+
+00:23:18.400 --> 00:23:21.250
+Or people are cutting across a narrow area with where
+
+NOTE Confidence: 0.7548313736915588
+
+00:23:21.304 --> 00:23:24.531
+where traffic is moving where you can identify, hey, there's
+
+NOTE Confidence: 0.7548313736915588
+
+00:23:24.585 --> 00:23:27.059
+been two or three near misses and in a little,
+
+NOTE Confidence: 0.7548313736915588
+
+00:23:27.113 --> 00:23:27.919
+that's a while.
+
+NOTE Confidence: 0.9006642699241638
+
+00:23:27.920 --> 00:23:30.418
+No accidents may have happened, but you know that it's
+
+NOTE Confidence: 0.9006642699241638
+
+00:23:30.464 --> 00:23:31.760
+a potential for an accident.
+
+NOTE Confidence: 0.8934460878372192
+
+00:23:32.119 --> 00:23:34.493
+And then the computer vision and AI will help you
+
+NOTE Confidence: 0.8934460878372192
+
+00:23:34.541 --> 00:23:37.157
+identify, hey, look at that situation and you can take
+
+NOTE Confidence: 0.8934460878372192
+
+00:23:37.205 --> 00:23:39.240
+corrective action before anyone gets hurt.
+
+NOTE Confidence: 0.8427950739860535
+
+00:23:39.560 --> 00:23:43.186
+Sounds like an ongoing gamba Walker and making the invisible
+
+NOTE Confidence: 0.8427950739860535
+
+00:23:43.246 --> 00:23:45.120
+visible to some extent is that?
+
+NOTE Confidence: 0.6897276639938354
+
+00:23:45.120 --> 00:23:47.480
+Right, Yeah, actually Gamba walks a great connection to that.
+
+NOTE Confidence: 0.7970365285873413
+
+00:23:47.480 --> 00:23:50.871
+It's it's really is like that and helping to to
+
+NOTE Confidence: 0.7970365285873413
+
+00:23:50.943 --> 00:23:54.767
+drive though do gemba all the time during your entire
+
+NOTE Confidence: 0.7970365285873413
+
+00:23:54.839 --> 00:23:55.199
+time.
+
+NOTE Confidence: 0.688167154788971
+
+00:23:55.280 --> 00:23:57.400
+It's like I was been doing gemba all the time.
+
+NOTE Confidence: 0.6739820241928101
+
+00:23:57.680 --> 00:23:57.960
+Yeah.
+
+NOTE Confidence: 0.9001242518424988
+
+00:23:58.320 --> 00:24:00.916
+And I also see the benefit of this because I
+
+NOTE Confidence: 0.9001242518424988
+
+00:24:00.975 --> 00:24:04.102
+mean, for the first time we talk about workforce here
+
+NOTE Confidence: 0.9001242518424988
+
+00:24:04.161 --> 00:24:06.639
+as well, but it's not about tracking them.
+
+NOTE Confidence: 0.7521088719367981
+
+00:24:06.640 --> 00:24:06.880
+Yeah.
+
+NOTE Confidence: 0.8752055168151855
+
+00:24:06.880 --> 00:24:09.847
+So it's not about like with the players, like Steve
+
+NOTE Confidence: 0.8752055168151855
+
+00:24:09.905 --> 00:24:12.930
+said, OK, we are not tracking workforce and how many
+
+NOTE Confidence: 0.8752055168151855
+
+00:24:12.989 --> 00:24:14.559
+metres they walk, whatever.
+
+NOTE Confidence: 0.8603068590164185
+
+00:24:14.800 --> 00:24:17.800
+But it's more about incidence and prevention, correct?
+
+NOTE Confidence: 0.8021582365036011
+
+00:24:18.320 --> 00:24:22.640
+Taking all the GDPR regulations also into consideration.
+
+NOTE Confidence: 0.6388346552848816
+
+00:24:23.000 --> 00:24:23.200
+Yeah.
+
+NOTE Confidence: 0.8504162430763245
+
+00:24:23.200 --> 00:24:25.989
+If you think about in terms of when customers are
+
+NOTE Confidence: 0.8504162430763245
+
+00:24:26.046 --> 00:24:29.518
+tendering shipments to us and using computer vision to assess
+
+NOTE Confidence: 0.8504162430763245
+
+00:24:29.575 --> 00:24:32.364
+is that properly, is it sealed properly, is it in
+
+NOTE Confidence: 0.8504162430763245
+
+00:24:32.421 --> 00:24:33.560
+the right condition?
+
+NOTE Confidence: 0.8123015761375427
+
+00:24:33.600 --> 00:24:37.581
+You're measuring those types of things, having that, that data
+
+NOTE Confidence: 0.8123015761375427
+
+00:24:37.646 --> 00:24:38.160
+to show.
+
+NOTE Confidence: 0.790342390537262
+
+00:24:38.240 --> 00:24:40.857
+You know, it's almost like a before and after photo
+
+NOTE Confidence: 0.790342390537262
+
+00:24:40.908 --> 00:24:43.063
+as you go into to it, but it's more active
+
+NOTE Confidence: 0.790342390537262
+
+00:24:43.115 --> 00:24:45.373
+than a iPhoto where it can, if it can assess
+
+NOTE Confidence: 0.790342390537262
+
+00:24:45.424 --> 00:24:47.887
+that that shipment and say is it a good shipment
+
+NOTE Confidence: 0.790342390537262
+
+00:24:47.939 --> 00:24:50.402
+for this type of Tran, Is it appropriate for the
+
+NOTE Confidence: 0.790342390537262
+
+00:24:50.453 --> 00:24:51.479
+transport necessary?
+
+NOTE Confidence: 0.8133746385574341
+
+00:24:51.680 --> 00:24:54.657
+So that could be seal integrity, it could be container
+
+NOTE Confidence: 0.8133746385574341
+
+00:24:54.713 --> 00:24:57.359
+loaded properly the actual shape of the palette.
+
+NOTE Confidence: 0.8377013802528381
+
+00:24:57.720 --> 00:25:00.705
+But it even goes beyond because I think we are
+
+NOTE Confidence: 0.8377013802528381
+
+00:25:00.770 --> 00:25:04.145
+also using computer vision and we'll use more in the
+
+NOTE Confidence: 0.8377013802528381
+
+00:25:04.209 --> 00:25:08.233
+future for example, to measure utilization of our assets, load
+
+NOTE Confidence: 0.8377013802528381
+
+00:25:08.298 --> 00:25:12.841
+fill levels of containers, C freight containers, F freight containers,
+
+NOTE Confidence: 0.8377013802528381
+
+00:25:12.906 --> 00:25:13.880
+track sense on.
+
+NOTE Confidence: 0.8487775325775146
+
+00:25:14.240 --> 00:25:18.537
+And you already mentioned, I think, yeah, the shipment detection
+
+NOTE Confidence: 0.8487775325775146
+
+00:25:18.604 --> 00:25:22.298
+and kind of visual inspection, you know, integrity of a
+
+NOTE Confidence: 0.8487775325775146
+
+00:25:22.365 --> 00:25:23.440
+shipment or not.
+
+NOTE Confidence: 0.9136689305305481
+
+00:25:23.720 --> 00:25:27.034
+So Steve just also mentioned that one of the biggest
+
+NOTE Confidence: 0.9136689305305481
+
+00:25:27.098 --> 00:25:29.966
+use cases that he sees for the future will be
+
+NOTE Confidence: 0.9136689305305481
+
+00:25:30.030 --> 00:25:31.559
+bound the inbound check.
+
+NOTE Confidence: 0.9661779403686523
+
+00:25:31.840 --> 00:25:34.000
+How would that work from your point of view?
+
+NOTE Confidence: 0.7931666970252991
+
+00:25:34.760 --> 00:25:37.622
+Well, certainly when you, when you receive the package, the
+
+NOTE Confidence: 0.7931666970252991
+
+00:25:37.670 --> 00:25:40.144
+shipment in you can, you can assess what whether or
+
+NOTE Confidence: 0.7931666970252991
+
+00:25:40.193 --> 00:25:42.133
+not it is in the right is, is it matches
+
+NOTE Confidence: 0.7931666970252991
+
+00:25:42.182 --> 00:25:43.879
+what it's supposed to match, right.
+
+NOTE Confidence: 0.8489688634872437
+
+00:25:44.600 --> 00:25:46.000
+I actually want to take a step back.
+
+NOTE Confidence: 0.8180041909217834
+
+00:25:46.000 --> 00:25:48.261
+I, one of the projects I used to do in
+
+NOTE Confidence: 0.8180041909217834
+
+00:25:48.320 --> 00:25:50.641
+my in a prior role within DHL is I used
+
+NOTE Confidence: 0.8180041909217834
+
+00:25:50.700 --> 00:25:53.616
+to run solution design for America for CSI of the
+
+NOTE Confidence: 0.8180041909217834
+
+00:25:53.675 --> 00:25:57.364
+Americas and we used to do sometimes do container optimization
+
+NOTE Confidence: 0.8180041909217834
+
+00:25:57.424 --> 00:25:57.960
+projects.
+
+NOTE Confidence: 0.8348103165626526
+
+00:25:57.960 --> 00:26:00.207
+We look at that and it wasn't that we would
+
+NOTE Confidence: 0.8348103165626526
+
+00:26:00.260 --> 00:26:02.560
+if we were doing something in Latin America.
+
+NOTE Confidence: 0.8967970609664917
+
+00:26:02.560 --> 00:26:05.706
+For example, had a project in Latin America one time
+
+NOTE Confidence: 0.8967970609664917
+
+00:26:05.766 --> 00:26:08.852
+where it was for a major consumer goods company and
+
+NOTE Confidence: 0.8967970609664917
+
+00:26:08.912 --> 00:26:12.240
+they were seeing container utilization that was subpar.
+
+NOTE Confidence: 0.6755852103233337
+
+00:26:12.760 --> 00:26:13.640
+It was varying.
+
+NOTE Confidence: 0.8944393396377563
+
+00:26:13.680 --> 00:26:16.095
+The data was all over the map and there was
+
+NOTE Confidence: 0.8944393396377563
+
+00:26:16.151 --> 00:26:18.454
+really no way to go down and look at that
+
+NOTE Confidence: 0.8944393396377563
+
+00:26:18.510 --> 00:26:22.104
+last year of shipments to understand what's in those containers,
+
+NOTE Confidence: 0.8944393396377563
+
+00:26:22.161 --> 00:26:24.519
+were they properly filled, What's the pro?
+
+NOTE Confidence: 0.8925738334655762
+
+00:26:24.520 --> 00:26:27.659
+You can understand the process of how they were deciding
+
+NOTE Confidence: 0.8925738334655762
+
+00:26:27.715 --> 00:26:30.742
+it and you can understand what the the containers look
+
+NOTE Confidence: 0.8925738334655762
+
+00:26:30.798 --> 00:26:31.919
+like after the fact.
+
+NOTE Confidence: 0.9181503653526306
+
+00:26:32.480 --> 00:26:34.865
+But there was no way to go down and monitor
+
+NOTE Confidence: 0.9181503653526306
+
+00:26:34.920 --> 00:26:36.640
+those during that fill process.
+
+NOTE Confidence: 0.8676039576530457
+
+00:26:37.160 --> 00:26:40.459
+And that would be an interesting area for computer vision
+
+NOTE Confidence: 0.8676039576530457
+
+00:26:40.517 --> 00:26:44.163
+because now you have that optimization occurring real life time
+
+NOTE Confidence: 0.8676039576530457
+
+00:26:44.221 --> 00:26:47.347
+and you can actually see what happened during that and
+
+NOTE Confidence: 0.8676039576530457
+
+00:26:47.405 --> 00:26:50.473
+then use that to figure out operationally what may be
+
+NOTE Confidence: 0.8676039576530457
+
+00:26:50.531 --> 00:26:54.120
+necessary to change to to you better utilize those containers.
+
+NOTE Confidence: 0.7589603662490845
+
+00:26:54.840 --> 00:26:55.360
+I understand.
+
+NOTE Confidence: 0.855806827545166
+
+00:26:55.560 --> 00:26:58.160
+Do you already see a portion of AI in this?
+
+NOTE Confidence: 0.8306902050971985
+
+00:26:58.880 --> 00:27:01.855
+So would you already call this as one of many
+
+NOTE Confidence: 0.8306902050971985
+
+00:27:01.921 --> 00:27:05.359
+different data sources to the computer vision piece?
+
+NOTE Confidence: 0.786796510219574
+
+00:27:06.160 --> 00:27:11.280
+Doesn't necessarily in at any time include an AI aspect?
+
+NOTE Confidence: 0.9146328568458557
+
+00:27:11.520 --> 00:27:13.160
+Or would that come on top?
+
+NOTE Confidence: 0.8632274270057678
+
+00:27:13.760 --> 00:27:15.779
+I think I would add it definitely would be part
+
+NOTE Confidence: 0.8632274270057678
+
+00:27:15.822 --> 00:27:16.080
+of it.
+
+NOTE Confidence: 0.8182085752487183
+
+00:27:16.400 --> 00:27:18.394
+I haven't seen it yet used, but I think in
+
+NOTE Confidence: 0.8182085752487183
+
+00:27:18.442 --> 00:27:19.439
+the future we'll see.
+
+NOTE Confidence: 0.7170825004577637
+
+00:27:19.440 --> 00:27:20.600
+We'll see that coming.
+
+NOTE Confidence: 0.8506948947906494
+
+00:27:20.800 --> 00:27:23.208
+So first of all, you might have, you might have,
+
+NOTE Confidence: 0.8506948947906494
+
+00:27:23.258 --> 00:27:26.218
+you don't necessarily you don't need to sample every single
+
+NOTE Confidence: 0.8506948947906494
+
+00:27:26.269 --> 00:27:26.519
+item.
+
+NOTE Confidence: 0.8547850847244263
+
+00:27:27.119 --> 00:27:30.355
+You know, AI would enable us to, to identify which
+
+NOTE Confidence: 0.8547850847244263
+
+00:27:30.419 --> 00:27:33.461
+ones are a high potential or need for, for, for
+
+NOTE Confidence: 0.8547850847244263
+
+00:27:33.525 --> 00:27:37.472
+computer vision and checking and which ones are less critical
+
+NOTE Confidence: 0.8547850847244263
+
+00:27:37.537 --> 00:27:38.119
+for that.
+
+NOTE Confidence: 0.8520901203155518
+
+00:27:38.359 --> 00:27:42.420
+And overall learning that over over time on a customer
+
+NOTE Confidence: 0.8520901203155518
+
+00:27:42.495 --> 00:27:46.331
+basis, I think could help AI could help us optimize
+
+NOTE Confidence: 0.8520901203155518
+
+00:27:46.406 --> 00:27:49.639
+that customer engagement process with them.
+
+NOTE Confidence: 0.7884743213653564
+
+00:27:49.960 --> 00:27:52.794
+So that we're only, we're, we're putting the resources in
+
+NOTE Confidence: 0.7884743213653564
+
+00:27:52.844 --> 00:27:55.679
+the spots where they're most effective, not just DHL, but
+
+NOTE Confidence: 0.7884743213653564
+
+00:27:55.729 --> 00:27:58.613
+the customer can also understand where to deploy the right
+
+NOTE Confidence: 0.7884743213653564
+
+00:27:58.663 --> 00:28:01.200
+resources to make sure that they didn't make sense.
+
+NOTE Confidence: 0.7941573262214661
+
+00:28:01.720 --> 00:28:05.183
+And you know what, I actually invited somebody else to
+
+NOTE Confidence: 0.7941573262214661
+
+00:28:05.247 --> 00:28:08.454
+talk about what we can do towards customers on the
+
+NOTE Confidence: 0.7941573262214661
+
+00:28:08.518 --> 00:28:11.020
+AI site and to present and to give us a
+
+NOTE Confidence: 0.7941573262214661
+
+00:28:11.084 --> 00:28:14.868
+little bit insights on today's cast here and great keywords
+
+NOTE Confidence: 0.7941573262214661
+
+00:28:14.932 --> 00:28:16.600
+and great segue into this.
+
+NOTE Confidence: 0.9051165580749512
+
+00:28:16.840 --> 00:28:20.776
+So to sum it up, we spoke about IoT giving
+
+NOTE Confidence: 0.9051165580749512
+
+00:28:20.870 --> 00:28:24.713
+us a lot of information, a lot of data on
+
+NOTE Confidence: 0.9051165580749512
+
+00:28:24.807 --> 00:28:26.120
+what happened.
+
+NOTE Confidence: 0.8897922039031982
+
+00:28:28.320 --> 00:28:31.055
+We see how the sense of fusion topic becomes more
+
+NOTE Confidence: 0.8897922039031982
+
+00:28:31.111 --> 00:28:34.292
+and more relevant so that we are combining different data
+
+NOTE Confidence: 0.8897922039031982
+
+00:28:34.348 --> 00:28:38.256
+sources, including cameras and camera vision to contextualise stuff to
+
+NOTE Confidence: 0.8897922039031982
+
+00:28:38.312 --> 00:28:40.880
+really better understand what really happened.
+
+NOTE Confidence: 0.9629785418510437
+
+00:28:41.160 --> 00:28:42.400
+Is it on the shop floor?
+
+NOTE Confidence: 0.7982944846153259
+
+00:28:43.120 --> 00:28:46.440
+Is it in transit even there?
+
+NOTE Confidence: 0.7299249172210693
+
+00:28:46.440 --> 00:28:49.209
+I mean, all our trucks and so on potentially could
+
+NOTE Confidence: 0.7299249172210693
+
+00:28:49.264 --> 00:28:50.039
+carry cameras.
+
+NOTE Confidence: 0.8551396727561951
+
+00:28:50.040 --> 00:28:53.210
+So that give us insights not only on our shipments,
+
+NOTE Confidence: 0.8551396727561951
+
+00:28:53.272 --> 00:28:57.498
+but also on the operational processes, taking into consideration all
+
+NOTE Confidence: 0.8551396727561951
+
+00:28:57.561 --> 00:28:58.680
+GDPR requirements.
+
+NOTE Confidence: 0.9366042017936707
+
+00:28:58.680 --> 00:29:02.775
+We have to protect our workforce, but also to make
+
+NOTE Confidence: 0.9366042017936707
+
+00:29:02.857 --> 00:29:07.363
+use of this information to create safer processes if we
+
+NOTE Confidence: 0.9366042017936707
+
+00:29:07.445 --> 00:29:10.640
+detect any incidents or any risk there.
+
+NOTE Confidence: 0.8968074917793274
+
+00:29:11.240 --> 00:29:14.041
+But lastly, we also need to look into what AI
+
+NOTE Confidence: 0.8968074917793274
+
+00:29:14.104 --> 00:29:17.154
+can do with all this information and data that we
+
+NOTE Confidence: 0.8968074917793274
+
+00:29:17.217 --> 00:29:18.400
+collected, correct?
+
+NOTE Confidence: 0.6427619457244873
+
+00:29:18.520 --> 00:29:18.880
+Correct.
+
+NOTE Confidence: 0.7962165474891663
+
+00:29:18.880 --> 00:29:21.792
+Yeah, I think that's it takes us from the, from
+
+NOTE Confidence: 0.7962165474891663
+
+00:29:21.854 --> 00:29:24.829
+the level of information to, I mean from data to
+
+NOTE Confidence: 0.7962165474891663
+
+00:29:24.891 --> 00:29:28.919
+information and really getting to that decision layer above that.
+
+NOTE Confidence: 0.8832746148109436
+
+00:29:30.120 --> 00:29:33.359
+And let's see whether we come from information even to
+
+NOTE Confidence: 0.8832746148109436
+
+00:29:33.419 --> 00:29:34.679
+action and learnings.
+
+NOTE Confidence: 0.9305066466331482
+
+00:29:41.320 --> 00:29:44.319
+Now, it's my pleasure to welcome a second guest to
+
+NOTE Confidence: 0.9305066466331482
+
+00:29:44.379 --> 00:29:47.319
+this podcast episode of Innovation Insights Life.
+
+NOTE Confidence: 0.8109851479530334
+
+00:29:47.560 --> 00:29:51.951
+It is Nadia Rodriguez, our CIO for the LATAM region
+
+NOTE Confidence: 0.8109851479530334
+
+00:29:52.037 --> 00:29:53.760
+of DHL supply chain.
+
+NOTE Confidence: 0.9639145135879517
+
+00:29:54.200 --> 00:29:56.080
+Nadia, thanks for taking the time.
+
+NOTE Confidence: 0.9423630833625793
+
+00:29:56.080 --> 00:29:59.121
+I know that you are in a completely different time
+
+NOTE Confidence: 0.9423630833625793
+
+00:29:59.181 --> 00:30:01.736
+zone at the other side of the world of the
+
+NOTE Confidence: 0.9423630833625793
+
+00:30:01.797 --> 00:30:04.655
+globe, 12 hours ahead of me, so pretty late for
+
+NOTE Confidence: 0.9423630833625793
+
+00:30:04.716 --> 00:30:04.959
+you.
+
+NOTE Confidence: 0.9536155462265015
+
+00:30:05.040 --> 00:30:07.480
+Thanks for still taking the time to talk with me.
+
+NOTE Confidence: 0.9610140919685364
+
+00:30:07.680 --> 00:30:10.133
+I do thank you very much, Christopher, and thank you
+
+NOTE Confidence: 0.9610140919685364
+
+00:30:10.180 --> 00:30:11.359
+for inviting me for this.
+
+NOTE Confidence: 0.8837738037109375
+
+00:30:11.880 --> 00:30:17.058
+So yeah, even though it's late here, really excited to
+
+NOTE Confidence: 0.8837738037109375
+
+00:30:17.154 --> 00:30:19.840
+talk about this topic today.
+
+NOTE Confidence: 0.8401269912719727
+
+00:30:20.480 --> 00:30:22.800
+All right, so let's jump into it right away.
+
+NOTE Confidence: 0.8813006281852722
+
+00:30:22.800 --> 00:30:26.695
+We already touched based on IoT computer vision and yeah,
+
+NOTE Confidence: 0.8813006281852722
+
+00:30:26.763 --> 00:30:29.360
+let's see what's next in this journey.
+
+NOTE Confidence: 0.8990033864974976
+
+00:30:30.040 --> 00:30:33.080
+Nadia, before we give it a start, one question.
+
+NOTE Confidence: 0.9642907381057739
+
+00:30:33.920 --> 00:30:39.662
+As a logistics company today, we are capturing and collecting
+
+NOTE Confidence: 0.9642907381057739
+
+00:30:39.757 --> 00:30:41.639
+so much information.
+
+NOTE Confidence: 0.9264357089996338
+
+00:30:41.640 --> 00:30:48.455
+We are acquiring information and data of Everything, Everywhere, every
+
+NOTE Confidence: 0.9264357089996338
+
+00:30:48.553 --> 00:30:49.039
+time.
+
+NOTE Confidence: 0.9646105766296387
+
+00:30:49.600 --> 00:30:53.040
+Do you think we do have too much?
+
+NOTE Confidence: 0.7774775624275208
+
+00:30:53.400 --> 00:30:53.920
+Data.
+
+NOTE Confidence: 0.8139591217041016
+
+00:30:55.400 --> 00:30:59.076
+That's interesting because when we talk about too much data
+
+NOTE Confidence: 0.8139591217041016
+
+00:30:59.139 --> 00:31:02.317
+or all the different data points that we record, we
+
+NOTE Confidence: 0.8139591217041016
+
+00:31:02.379 --> 00:31:05.682
+can think that our biggest challenge is not really to
+
+NOTE Confidence: 0.8139591217041016
+
+00:31:05.744 --> 00:31:08.922
+get more data or collecting more data is really how
+
+NOTE Confidence: 0.8139591217041016
+
+00:31:08.985 --> 00:31:09.920
+we treat those.
+
+NOTE Confidence: 0.7898746728897095
+
+00:31:10.200 --> 00:31:13.360
+So I don't think it's never enough.
+
+NOTE Confidence: 0.8330856561660767
+
+00:31:13.680 --> 00:31:16.696
+So it's always good to have have data points, but
+
+NOTE Confidence: 0.8330856561660767
+
+00:31:16.757 --> 00:31:19.712
+it's more about what do you really what is about
+
+NOTE Confidence: 0.8330856561660767
+
+00:31:19.774 --> 00:31:23.159
+that you create with this data that you collect, right.
+
+NOTE Confidence: 0.886576771736145
+
+00:31:23.160 --> 00:31:26.571
+So right now we have data from our handhelds, from
+
+NOTE Confidence: 0.886576771736145
+
+00:31:26.639 --> 00:31:30.461
+our robots in operations, from our devices in trucks, in
+
+NOTE Confidence: 0.886576771736145
+
+00:31:30.529 --> 00:31:31.279
+warehouses.
+
+NOTE Confidence: 0.8884586095809937
+
+00:31:31.600 --> 00:31:34.556
+We have signals, we have cameras, we have, you know,
+
+NOTE Confidence: 0.8884586095809937
+
+00:31:34.613 --> 00:31:37.740
+we are full of technology that give us information plus
+
+NOTE Confidence: 0.8884586095809937
+
+00:31:37.797 --> 00:31:38.480
+our systems.
+
+NOTE Confidence: 0.9356622695922852
+
+00:31:38.880 --> 00:31:41.000
+And this is great for visibility.
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:41.000 --> 00:31:44.103
+But the, the real question nowadays is what do we
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:44.167 --> 00:31:47.714
+do with this data, how we create value Because otherwise
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:47.777 --> 00:31:51.261
+if, if we don't transform this data in something really
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:51.325 --> 00:31:54.555
+meaningful for our customers and for us and to take
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:54.619 --> 00:31:57.976
+decisions, really what we are doing is creating a lot
+
+NOTE Confidence: 0.8761597275733948
+
+00:31:58.039 --> 00:31:59.559
+of digital noise, right.
+
+NOTE Confidence: 0.8845967054367065
+
+00:31:59.560 --> 00:32:02.132
+So we need to see how we transform this digital
+
+NOTE Confidence: 0.8845967054367065
+
+00:32:02.187 --> 00:32:03.720
+noise in something valuable.
+
+NOTE Confidence: 0.8652394413948059
+
+00:32:03.960 --> 00:32:04.640
+I like that you.
+
+NOTE Confidence: 0.8860921859741211
+
+00:32:04.720 --> 00:32:07.040
+Use the term noise for this as well.
+
+NOTE Confidence: 0.9434813857078552
+
+00:32:08.640 --> 00:32:08.960
+Yeah.
+
+NOTE Confidence: 0.9311951398849487
+
+00:32:09.000 --> 00:32:12.317
+What are the steps that you see that we have
+
+NOTE Confidence: 0.9311951398849487
+
+00:32:12.392 --> 00:32:16.463
+to follow in logistics, but also elsewhere, I guess to
+
+NOTE Confidence: 0.9311951398849487
+
+00:32:16.539 --> 00:32:21.515
+transform this huge amount of information and data into meaningful
+
+NOTE Confidence: 0.9311951398849487
+
+00:32:21.590 --> 00:32:23.399
+and actionable insights?
+
+NOTE Confidence: 0.9214938879013062
+
+00:32:23.560 --> 00:32:25.000
+What are the steps that you see?
+
+NOTE Confidence: 0.812636137008667
+
+00:32:27.040 --> 00:32:29.920
+We normally what, what we do is, is we, we
+
+NOTE Confidence: 0.812636137008667
+
+00:32:29.988 --> 00:32:31.840
+have mainly 5 steps, right?
+
+NOTE Confidence: 0.7804687023162842
+
+00:32:31.840 --> 00:32:33.800
+So we, we first sense the data.
+
+NOTE Confidence: 0.876248836517334
+
+00:32:33.920 --> 00:32:36.720
+We, we get it from our devices, from our systems.
+
+NOTE Confidence: 0.6621730327606201
+
+00:32:36.720 --> 00:32:38.720
+We, we, we got those other points.
+
+NOTE Confidence: 0.9519615173339844
+
+00:32:38.720 --> 00:32:41.024
+Then the first thing that we need to do is
+
+NOTE Confidence: 0.9519615173339844
+
+00:32:41.078 --> 00:32:42.560
+to filter this information.
+
+NOTE Confidence: 0.8012221455574036
+
+00:32:42.560 --> 00:32:45.932
+Sometimes we can have information that has some meaning, some
+
+NOTE Confidence: 0.8012221455574036
+
+00:32:45.988 --> 00:32:46.319
+value.
+
+NOTE Confidence: 0.8146643042564392
+
+00:32:46.560 --> 00:32:50.840
+Sometimes it's just and and you know, sense that give
+
+NOTE Confidence: 0.8146643042564392
+
+00:32:50.921 --> 00:32:54.960
+a device, but probably you don't do much for that.
+
+NOTE Confidence: 0.8993654251098633
+
+00:32:54.960 --> 00:32:57.069
+So you need to filter, you need to clean up
+
+NOTE Confidence: 0.8993654251098633
+
+00:32:57.118 --> 00:32:59.079
+this noise that we talked before, right?
+
+NOTE Confidence: 0.8240668177604675
+
+00:32:59.400 --> 00:33:01.118
+And then when you put me to put it in
+
+NOTE Confidence: 0.8240668177604675
+
+00:33:01.165 --> 00:33:02.279
+a context in a use case.
+
+NOTE Confidence: 0.8595237731933594
+
+00:33:02.280 --> 00:33:05.506
+So you need to understand for what this data is,
+
+NOTE Confidence: 0.8595237731933594
+
+00:33:05.573 --> 00:33:08.531
+is really good for and and what is the value
+
+NOTE Confidence: 0.8595237731933594
+
+00:33:08.598 --> 00:33:11.959
+that you can create to then make decisions, right?
+
+NOTE Confidence: 0.8713908195495605
+
+00:33:12.360 --> 00:33:15.738
+So once you have the data points, filters and cleaned,
+
+NOTE Confidence: 0.8713908195495605
+
+00:33:15.801 --> 00:33:17.239
+you can make decisions.
+
+NOTE Confidence: 0.7992020845413208
+
+00:33:17.480 --> 00:33:20.896
+And finally you can continue learning from these decisions or
+
+NOTE Confidence: 0.7992020845413208
+
+00:33:20.952 --> 00:33:22.240
+from these information.
+
+NOTE Confidence: 0.86780846118927
+
+00:33:22.240 --> 00:33:25.276
+So in the world that we are moving, you really
+
+NOTE Confidence: 0.86780846118927
+
+00:33:25.342 --> 00:33:28.444
+need to learn from the data, from the past that
+
+NOTE Confidence: 0.86780846118927
+
+00:33:28.510 --> 00:33:31.480
+what's happening to them predict more things.
+
+NOTE Confidence: 0.8870344758033752
+
+00:33:31.800 --> 00:33:35.586
+So basically you have the information you need to filter
+
+NOTE Confidence: 0.8870344758033752
+
+00:33:35.654 --> 00:33:38.155
+clean it, you need to put it in a use
+
+NOTE Confidence: 0.8870344758033752
+
+00:33:38.223 --> 00:33:41.739
+case, then you need to make decisions with that data
+
+NOTE Confidence: 0.8870344758033752
+
+00:33:41.806 --> 00:33:45.119
+and learn from that and continue the cycle again.
+
+NOTE Confidence: 0.8647270798683167
+
+00:33:45.600 --> 00:33:49.301
+So what is the next technological step as well that
+
+NOTE Confidence: 0.8647270798683167
+
+00:33:49.374 --> 00:33:52.568
+we as a group and you in particular chose to
+
+NOTE Confidence: 0.8647270798683167
+
+00:33:52.640 --> 00:33:56.415
+take at supply chain in Mexico with the customer set
+
+NOTE Confidence: 0.8647270798683167
+
+00:33:56.487 --> 00:34:00.552
+up there to kind of come from the data contextualization
+
+NOTE Confidence: 0.8647270798683167
+
+00:34:00.625 --> 00:34:02.440
+into the decision making.
+
+NOTE Confidence: 0.915062427520752
+
+00:34:02.440 --> 00:34:05.276
+So maybe you can elaborate a little bit on that
+
+NOTE Confidence: 0.915062427520752
+
+00:34:05.336 --> 00:34:05.880
+use case.
+
+NOTE Confidence: 0.9076193571090698
+
+00:34:05.880 --> 00:34:08.862
+And I'm looking for this particular keyword as you can
+
+NOTE Confidence: 0.9076193571090698
+
+00:34:08.918 --> 00:34:09.360
+imagine.
+
+NOTE Confidence: 0.7473424673080444
+
+00:34:09.360 --> 00:34:11.823
+I think the term that you are looking is what
+
+NOTE Confidence: 0.7473424673080444
+
+00:34:11.878 --> 00:34:14.780
+we are all talking nowadays, which is really the next
+
+NOTE Confidence: 0.7473424673080444
+
+00:34:14.835 --> 00:34:17.080
+evolution which is the agentic AI, right.
+
+NOTE Confidence: 0.7458076477050781
+
+00:34:17.080 --> 00:34:20.768
+So what what we need in Mexico and and before
+
+NOTE Confidence: 0.7458076477050781
+
+00:34:20.850 --> 00:34:24.702
+going to that use case and how we apply identic
+
+NOTE Confidence: 0.7458076477050781
+
+00:34:24.784 --> 00:34:29.210
+AI is that once identity AI is really transforming the
+
+NOTE Confidence: 0.7458076477050781
+
+00:34:29.292 --> 00:34:30.440
+action, right?
+
+NOTE Confidence: 0.9338788390159607
+
+00:34:30.440 --> 00:34:33.602
+So we have the data, but how we can create
+
+NOTE Confidence: 0.9338788390159607
+
+00:34:33.677 --> 00:34:34.279
+actions?
+
+NOTE Confidence: 0.8233175277709961
+
+00:34:35.040 --> 00:34:38.045
+So a great example is the solution that we create
+
+NOTE Confidence: 0.8233175277709961
+
+00:34:38.106 --> 00:34:41.480
+in Mexico for that we call a smart temperature control.
+
+NOTE Confidence: 0.8100542426109314
+
+00:34:41.480 --> 00:34:45.024
+You know, so basically what we do is across our
+
+NOTE Confidence: 0.8100542426109314
+
+00:34:45.099 --> 00:34:50.831
+life science and Pharmaceutical industry network, we monitor the temperature
+
+NOTE Confidence: 0.8100542426109314
+
+00:34:50.907 --> 00:34:54.451
+in our trucks, in our warehouses and we need to
+
+NOTE Confidence: 0.8100542426109314
+
+00:34:54.527 --> 00:34:58.222
+keep this cold chain a resilient and and you know
+
+NOTE Confidence: 0.8100542426109314
+
+00:34:58.297 --> 00:35:02.144
+in a certain partners that we don't create risk for
+
+NOTE Confidence: 0.8100542426109314
+
+00:35:02.219 --> 00:35:03.199
+our products.
+
+NOTE Confidence: 0.8919519186019897
+
+00:35:03.200 --> 00:35:06.327
+So we have a lot of sensors in our trucks,
+
+NOTE Confidence: 0.8919519186019897
+
+00:35:06.401 --> 00:35:10.869
+in our warehouses and we continually are recording this data
+
+NOTE Confidence: 0.8919519186019897
+
+00:35:10.943 --> 00:35:12.879
+and visualizing this data.
+
+NOTE Confidence: 0.8928230404853821
+
+00:35:12.880 --> 00:35:17.430
+And what we did is traditionally operators will receive alerts
+
+NOTE Confidence: 0.8928230404853821
+
+00:35:17.504 --> 00:35:22.055
+and after a deviation occur, then they will manually intervene
+
+NOTE Confidence: 0.8928230404853821
+
+00:35:22.128 --> 00:35:25.945
+and and investigate what was the issue and you know,
+
+NOTE Confidence: 0.8928230404853821
+
+00:35:26.018 --> 00:35:27.119
+create reports.
+
+NOTE Confidence: 0.796583890914917
+
+00:35:27.120 --> 00:35:30.314
+But today, with agentic AI, what we can really is
+
+NOTE Confidence: 0.796583890914917
+
+00:35:30.379 --> 00:35:30.640
+act.
+
+NOTE Confidence: 0.827446460723877
+
+00:35:31.200 --> 00:35:34.771
+Nadia, if I interrupt you here, you already explained the
+
+NOTE Confidence: 0.827446460723877
+
+00:35:34.834 --> 00:35:39.095
+entire flow from sensing, filtering, contextualizing and now I guess
+
+NOTE Confidence: 0.827446460723877
+
+00:35:39.157 --> 00:35:42.353
+the new part and the real innovation comes now with
+
+NOTE Confidence: 0.827446460723877
+
+00:35:42.416 --> 00:35:45.800
+this agentic AI driven decision making, Is that right?
+
+NOTE Confidence: 0.512842059135437
+
+00:35:46.080 --> 00:35:50.202
+Deciding an acting the agentic, I already tried this really
+
+NOTE Confidence: 0.512842059135437
+
+00:35:50.272 --> 00:35:51.600
+to make the action.
+
+NOTE Confidence: 0.9132653474807739
+
+00:35:51.960 --> 00:35:55.191
+So what we do is with this information that we
+
+NOTE Confidence: 0.9132653474807739
+
+00:35:55.261 --> 00:35:58.843
+have, we can really start to move from the reactive
+
+NOTE Confidence: 0.9132653474807739
+
+00:35:58.914 --> 00:36:03.058
+management over the data to the proactive management of the
+
+NOTE Confidence: 0.9132653474807739
+
+00:36:03.128 --> 00:36:03.479
+data.
+
+NOTE Confidence: 0.8365182280540466
+
+00:36:03.960 --> 00:36:08.231
+So what the platform does is continuously analyze the temperature
+
+NOTE Confidence: 0.8365182280540466
+
+00:36:08.297 --> 00:36:13.028
+trend, the equipment performance, the different ranges and conditions of
+
+NOTE Confidence: 0.8365182280540466
+
+00:36:13.094 --> 00:36:16.840
+the route and all the environmental factors that we have.
+
+NOTE Confidence: 0.8631018400192261
+
+00:36:16.840 --> 00:36:21.848
+And based on that, rather than waiting that something happened
+
+NOTE Confidence: 0.8631018400192261
+
+00:36:21.929 --> 00:36:26.211
+to then create make an action, it's really alerting a
+
+NOTE Confidence: 0.8631018400192261
+
+00:36:26.292 --> 00:36:31.058
+potential risks based on the temperature that all track and
+
+NOTE Confidence: 0.8631018400192261
+
+00:36:31.139 --> 00:36:33.239
+start to act like a human.
+
+NOTE Confidence: 0.9046566486358643
+
+00:36:33.239 --> 00:36:37.965
+So call our drivers, call our customers, call our operations
+
+NOTE Confidence: 0.9046566486358643
+
+00:36:38.044 --> 00:36:42.218
+and indicate which actions can they do at that moment
+
+NOTE Confidence: 0.9046566486358643
+
+00:36:42.297 --> 00:36:45.920
+in order to prevent something that can happen.
+
+NOTE Confidence: 0.797329843044281
+
+00:36:45.920 --> 00:36:47.600
+And that's what we call identic AI.
+
+NOTE Confidence: 0.7460065484046936
+
+00:36:48.600 --> 00:36:48.960
+Awesome.
+
+NOTE Confidence: 0.8748144507408142
+
+00:36:49.520 --> 00:36:52.204
+This would now lead me directly to the question of
+
+NOTE Confidence: 0.8748144507408142
+
+00:36:52.258 --> 00:36:53.440
+the human in the loop.
+
+NOTE Confidence: 0.8916076421737671
+
+00:36:53.760 --> 00:36:57.642
+So to what extent do you still consider it's necessary
+
+NOTE Confidence: 0.8916076421737671
+
+00:36:57.714 --> 00:37:00.950
+that a human stays in the loop of this entire
+
+NOTE Confidence: 0.8916076421737671
+
+00:37:01.022 --> 00:37:04.473
+data value chain, where at the end a decision is
+
+NOTE Confidence: 0.8916076421737671
+
+00:37:04.545 --> 00:37:05.840
+taken by an agent?
+
+NOTE Confidence: 0.7668845653533936
+
+00:37:05.840 --> 00:37:09.961
+Maybe the learning might also be taken over already by
+
+NOTE Confidence: 0.7668845653533936
+
+00:37:10.037 --> 00:37:11.639
+an identic AI system?
+
+NOTE Confidence: 0.9274629950523376
+
+00:37:11.760 --> 00:37:14.447
+Where do you consider a human in the loop be
+
+NOTE Confidence: 0.9274629950523376
+
+00:37:14.508 --> 00:37:16.280
+still required in the future?
+
+NOTE Confidence: 0.7757413387298584
+
+00:37:16.280 --> 00:37:19.744
+Yeah, well, I think our philosophy is really not replacing
+
+NOTE Confidence: 0.7757413387298584
+
+00:37:19.803 --> 00:37:20.639
+the the human.
+
+NOTE Confidence: 0.7415331602096558
+
+00:37:20.640 --> 00:37:25.479
+So IA should not replace the experts, but should enhance
+
+NOTE Confidence: 0.7415331602096558
+
+00:37:25.565 --> 00:37:27.639
+and augment the experts.
+
+NOTE Confidence: 0.9068257808685303
+
+00:37:28.040 --> 00:37:29.160
+And why did I say that?
+
+NOTE Confidence: 0.8213960528373718
+
+00:37:29.160 --> 00:37:33.098
+There are certain actions that agentic AI can do based
+
+NOTE Confidence: 0.8213960528373718
+
+00:37:33.171 --> 00:37:37.109
+on rules, based on parameters and, and, and, you know,
+
+NOTE Confidence: 0.8213960528373718
+
+00:37:37.182 --> 00:37:41.047
+indicating how can need prevent an action, but at the
+
+NOTE Confidence: 0.8213960528373718
+
+00:37:41.120 --> 00:37:44.839
+end, the human physically need to make that action.
+
+NOTE Confidence: 0.9203689098358154
+
+00:37:45.200 --> 00:37:47.640
+So I think need to work together hand by hand.
+
+NOTE Confidence: 0.7354618906974792
+
+00:37:48.120 --> 00:37:51.504
+And especially when when we talk about really so low
+
+NOTE Confidence: 0.7354618906974792
+
+00:37:51.569 --> 00:37:55.280
+risk decisions, the machine and the identity can help us.
+
+NOTE Confidence: 0.8871251344680786
+
+00:37:55.760 --> 00:38:00.353
+But really when it makes critical decision, they should still
+
+NOTE Confidence: 0.8871251344680786
+
+00:38:00.428 --> 00:38:03.892
+need to be done by the experience of the human
+
+NOTE Confidence: 0.8871251344680786
+
+00:38:03.968 --> 00:38:08.486
+and the operations and the quality of the professionals that
+
+NOTE Confidence: 0.8871251344680786
+
+00:38:08.561 --> 00:38:12.326
+we that's how we are looking at the technology and
+
+NOTE Confidence: 0.8871251344680786
+
+00:38:12.402 --> 00:38:14.359
+the human living together.
+
+NOTE Confidence: 0.9465292096138
+
+00:38:14.600 --> 00:38:16.120
+Thank you for taking the time, Nadia.
+
+NOTE Confidence: 0.8473629951477051
+
+00:38:16.240 --> 00:38:18.520
+And with that, we end this session.
+
+NOTE Confidence: 0.9711416959762573
+
+00:38:18.520 --> 00:38:18.920
+Thank you.
+
+NOTE Confidence: 0.7898868918418884
+
+00:38:19.840 --> 00:38:20.120
+Thank you.
+
+NOTE Confidence: 0.9519482254981995
+
+00:38:20.240 --> 00:38:20.800
+Thanks a lot.
+
+NOTE Confidence: 0.7280591726303101
+
+00:38:21.400 --> 00:38:21.760
+Bye bye.
+
+NOTE Confidence: 0.7497435808181763
+
+00:38:28.640 --> 00:38:30.720
+OK, we are back now after this.
+
+NOTE Confidence: 0.6380804777145386
+
+00:38:31.400 --> 00:38:31.720
+Yeah.
+
+NOTE Confidence: 0.7648878693580627
+
+00:38:31.719 --> 00:38:34.795
+Insights from Nadia Now we have a new kit on
+
+NOTE Confidence: 0.7648878693580627
+
+00:38:34.865 --> 00:38:38.431
+the block, not only IoT computer vision, but also a
+
+NOTE Confidence: 0.7648878693580627
+
+00:38:38.500 --> 00:38:39.200
+gentic AI.
+
+NOTE Confidence: 0.6914699673652649
+
+00:38:39.520 --> 00:38:42.386
+So coming to this a IoT piece a little bit,
+
+NOTE Confidence: 0.6914699673652649
+
+00:38:42.453 --> 00:38:45.519
+I was pretty much looking for forward to that.
+
+NOTE Confidence: 0.8400179743766785
+
+00:38:46.080 --> 00:38:48.390
+Yeah, we are coming to an end of this session
+
+NOTE Confidence: 0.8400179743766785
+
+00:38:48.441 --> 00:38:49.519
+now and this episode.
+
+NOTE Confidence: 0.7966755032539368
+
+00:38:49.520 --> 00:38:51.880
+Jonathan, we learned a lot here.
+
+NOTE Confidence: 0.813814103603363
+
+00:38:52.600 --> 00:38:55.560
+We started with the logistics trend.
+
+NOTE Confidence: 0.7717724442481995
+
+00:38:55.560 --> 00:38:57.520
+Radar IoT is not on it.
+
+NOTE Confidence: 0.9025956392288208
+
+00:38:58.360 --> 00:39:02.440
+What about the newest version of the LTR 8.0?
+
+NOTE Confidence: 0.863493025302887
+
+00:39:02.680 --> 00:39:05.103
+When will we see it and will all these topics
+
+NOTE Confidence: 0.863493025302887
+
+00:39:05.157 --> 00:39:06.719
+be covered on that, you know?
+
+NOTE Confidence: 0.7955115437507629
+
+00:39:07.080 --> 00:39:09.623
+So we're expecting to see it late September and we'll
+
+NOTE Confidence: 0.7955115437507629
+
+00:39:09.671 --> 00:39:12.215
+be doing some launch events around the around the LTR
+
+NOTE Confidence: 0.7955115437507629
+
+00:39:12.263 --> 00:39:14.519
+into the fall and it's winter and of this year.
+
+NOTE Confidence: 0.9171829223632812
+
+00:39:15.240 --> 00:39:17.120
+We're very excited for that to come.
+
+NOTE Confidence: 0.8146987557411194
+
+00:39:17.480 --> 00:39:20.130
+We also think that it's going to be it has
+
+NOTE Confidence: 0.8146987557411194
+
+00:39:20.193 --> 00:39:23.539
+some great new insights around AIAIOT and a number of
+
+NOTE Confidence: 0.8146987557411194
+
+00:39:23.602 --> 00:39:26.947
+and of course it continued development of many of the
+
+NOTE Confidence: 0.8146987557411194
+
+00:39:27.010 --> 00:39:30.039
+other trends We've been watching very carefully.
+
+NOTE Confidence: 0.8370131254196167
+
+00:39:30.760 --> 00:39:33.000
+Our customers routinely ask us about AI.
+
+NOTE Confidence: 0.67644864320755
+
+00:39:33.000 --> 00:39:36.688
+It's one probably the most asked question about where is
+
+NOTE Confidence: 0.67644864320755
+
+00:39:36.753 --> 00:39:39.520
+AI being placed in the logistics industry.
+
+NOTE Confidence: 0.7670849561691284
+
+00:39:39.520 --> 00:39:42.328
+So I'm looking forward to being able to release that
+
+NOTE Confidence: 0.7670849561691284
+
+00:39:42.382 --> 00:39:45.406
+and showcase all the great thoughts that's been in going
+
+NOTE Confidence: 0.7670849561691284
+
+00:39:45.460 --> 00:39:46.000
+into that.
+
+NOTE Confidence: 0.7562000751495361
+
+00:39:46.560 --> 00:39:49.733
+Yeah, I can imagine many, many good discussions Start with
+
+NOTE Confidence: 0.7562000751495361
+
+00:39:49.788 --> 00:39:51.319
+a logistics strength trader.
+
+NOTE Confidence: 0.6933808326721191
+
+00:39:51.320 --> 00:39:51.840
+Absolutely.
+
+NOTE Confidence: 0.4642091989517212
+
+00:39:52.400 --> 00:39:52.720
+Cool.
+
+NOTE Confidence: 0.8507381677627563
+
+00:39:53.040 --> 00:39:53.600
+Thank you very much.
+
+NOTE Confidence: 0.9141507148742676
+
+00:39:53.680 --> 00:39:55.702
+Are you open to show me around a little bit
+
+NOTE Confidence: 0.9141507148742676
+
+00:39:55.749 --> 00:39:58.476
+here the latest and greatest technology that we touched on
+
+NOTE Confidence: 0.9141507148742676
+
+00:39:58.523 --> 00:40:00.640
+that you are displaying here in the showroom?
+
+NOTE Confidence: 0.9159952998161316
+
+00:40:00.640 --> 00:40:01.360
+I'd love that.
+
+NOTE Confidence: 0.7163843512535095
+
+00:40:01.360 --> 00:40:02.520
+As long as you bring the ball with you.
+
+NOTE Confidence: 0.6358243823051453
+
+00:40:03.040 --> 00:40:04.000
+I'm gonna do that.
+
+NOTE Confidence: 0.8314407467842102
+
+00:40:04.000 --> 00:40:04.360
+OK.
+
+NOTE Confidence: 0.271955281496048
+
+00:40:05.160 --> 00:40:05.800
+Thanks you Osta.
+
+NOTE Confidence: 0.8407491445541382
+
+00:40:06.600 --> 00:40:10.066
+So, yeah, thank you for listening in to this episode
+
+NOTE Confidence: 0.8407491445541382
+
+00:40:10.133 --> 00:40:14.266
+of Innovation Insights Life, hopefully with a few insights for
+
+NOTE Confidence: 0.8407491445541382
+
+00:40:14.333 --> 00:40:14.999
+everybody.
+
+NOTE Confidence: 0.9165754318237305
+
+00:40:15.280 --> 00:40:18.607
+And yeah, looking back to see you and hear you
+
+NOTE Confidence: 0.9165754318237305
+
+00:40:18.680 --> 00:40:22.079
+in the next episode coming out somewhere in Q3.
+

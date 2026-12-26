@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="14px" height="13px" viewBox="0 0 14 13" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 3.8.1 (29687) - http://www.bohemiancoding.com/sketch -->
+    <title>DOC Icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="2" y="1" width="12" height="12"></rect>
+        <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="12" height="12" fill="white">
+            <use xlink:href="#path-1"></use>
+        </mask>
+    </defs>
+    <g id="Old" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DOC-Icon">
+            <use id="Rectangle-1" stroke="#CCCCCC" mask="url(#mask-2)" stroke-width="2" fill="#FFFFFF" xlink:href="#path-1"></use>
+            <rect id="Rectangle-1" fill="#4A97CF" x="0" y="0" width="12" height="11"></rect>
+            <text id="W" font-family="Arial-BoldItalicMT, Arial" font-size="8" font-style="italic" font-weight="bold" fill="#FFFFFF">
+                <tspan x="2" y="8">W</tspan>
+            </text>
+        </g>
+    </g>
+</svg>
