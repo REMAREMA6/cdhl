@@ -1,0 +1,67 @@
+{
+  "global": {
+    "credits": {
+      "footnotes": {
+        "col1": [
+          {
+            "label": "Core DHL Research Team",
+            "text": "<p>Till Buettner, Benjamin Dippolito, Lívia Fabrin Pereira, Abdulla Fayis, Sarah Funderburg, Christopher Fuss, Obie George, Cedric Grosch, Inga Lena Hemmert, YingChuan Huang, Pradeep Koppal, Jordan Racek, Simran Rohra, Akihiro Tan</p>"
+          },
+          {
+            "label": "DHL Innovation Marketing Team",
+            "text": "<p>Fnan Berhe, Zineb Darkouch, Philip Jensen, Susanne Lauer</p>"
+          },
+          {
+            "label": "Other Contributors",
+            "text": "<p>Hayley Absolom, Markus Doehn, Inka Goethe, Hendrik Guhlich, Emily Jaworski, Peer Labonte, Michael Lohmeier, Dr. Christina Pakusch, Lars Pappe, Niklas Ring, Teuta Saka, Maheen Saleh, Florian Schneider, Dr. Paul Schlinkert, Florian Schwarz, Gagendeep Seth, Daniel Siebeck, Bastiaan Snaterse, Tim Tetzlaff, Noah Tombs, Dr. Jessica Voss</p>"
+          },
+          {
+            "label": "Steering Committee",
+            "text": "<p>Irina Albanese, Vice President Global Head of CSI Innovation Centers, DHL Customer Solutions &amp; Innovation</p>\r\n<p>Thomas Dammann, Vice President Sector Development, DHL Customer Solutions &amp; Innovation</p>\r\n<p>Klaus Dohrmann, Vice President Innovation &amp; Trend Research, DHL Customer Solutions &amp; Innovation&nbsp;</p>\r\n<p>Stefan Fuehner, Vice President Strategy &amp; Commercial Development, DHL Customer Solutions &amp; Innovation</p>\r\n<p>Homeira Kohlert, Vice President Marketing, DHL Customer Solutions &amp; Innovation</p>"
+          }
+        ],
+        "col2": [
+          {
+            "label": "Special Thanks",
+            "text": "<p>Special thanks go to all our colleagues from the various DHL teams and divisions – Supply Chain, Express, Global Forwarding, Freight, eCommerce Solutions, and Post &amp; Parcel Germany – who supported us with invaluable input and expertise. We additionally would like to thank our external partners, including consultancies and academia, for providing further valuable insights that shaped this edition of the Logistics Trend Radar. Furthermore, we would like to express our sincere thanks to all our customers, partners, and colleagues who visit our DHL Innovation Centers every year and share their knowledge in workshops, tours, events, and trend insights sessions.</p>"
+          },
+          {
+            "label": "Brand Design & Marketing Agency",
+            "text": "<p>THE STUDIOS excellence in brand design GmbH</p>"
+          },
+          {
+            "label": "Frontend & Backend Development",
+            "text": "<p>dacoco GmbH – driven by data, moved by people</p>"
+          },
+          {
+            "label": "Editorial Support",
+            "text": "<p>Matt Baird, Rheindigital GmbH</p>"
+          }
+        ]
+      }
+    },
+    "ctaTwin": {
+      "cards": [
+        {
+          "key": "newsletter",
+          "heading": "Discover more insights",
+          "text": "<p>Get the latest updates on logistics trends, technologies and innovative ideas from the DHL Innovation Insights video newsletter delivered straight to your inbox.</p>",
+          "buttonLabel": "Yes, sign me up!",
+          "url": "https://dpdhlcsiace.my.salesforce-sites.com/DHLPageCampaignRegistration?FormId=142"
+        },
+        {
+          "key": "session",
+          "heading": "Which trends will shape your business next?",
+          "text": "<p>Request a complimentary Logistics Trend Radar Mapping session with your regional DHL Innovation Center to identify the trends and opportunities relevant to your business needs.</p>",
+          "buttonLabel": "Request a Session",
+          "url": "https://cloud.csi.dhl.com/innovation-request-workshop"
+        }
+      ]
+    },
+    "ctaLinks": {
+      "newsletter": "https://dpdhlcsiace.my.salesforce-sites.com/DHLPageCampaignRegistration?FormId=142",
+      "session": "https://cloud.csi.dhl.com/innovation-request-workshop",
+      "pdfDownload": "https://www.dhl.com/geolocate/home/innovation-in-logistics/logistics-trend-radar/pdf-download-form.html"
+    }
+  }
+}

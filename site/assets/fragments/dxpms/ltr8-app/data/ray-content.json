@@ -1,0 +1,69 @@
+{
+  "suggestions": [
+    {
+      "label": "What is the Logistics Trend Radar?",
+      "prompt": "What is the Logistics Trend Radar?"
+    },
+    {
+      "label": "What changed from 7.0 to 8.0?",
+      "prompt": "What changed from 7.0 to 8.0?"
+    },
+    {
+      "label": "What Trends are impacting my industry?",
+      "prompt": "What Trends are impacting my industry?"
+    }
+  ],
+  "initialMessages": [
+    {
+      "role": "bot",
+      "text": "Hey, I'm Ray!",
+      "expression": "default"
+    },
+    {
+      "role": "bot",
+      "text": "How can I help you?",
+      "expression": "default",
+      "showAvatar": false
+    }
+  ],
+  "welcome": {
+    "title": "Welcome to the Logistics Trend Radar 8.0!",
+    "body": "I'm Ray, your AI chatbot assistant, here to guide you through the key trends shaping the future of logistics."
+  },
+  "welcomeTouch": {
+    "title": "Welcome to the Logistics Trend Radar 8.0!",
+    "body": "I'm Ray, your AI chatbot assistant, here to guide you through the key trends shaping the future of logistics.",
+    "hintLabel": "How to interact with the Radar:",
+    "hintItems": [
+      {
+        "icon": "/fragments/icons-touchscreen/pinch.svg",
+        "iconHeight": "28px",
+        "text": "Pinch to zoom"
+      },
+      {
+        "icon": "/fragments/icons-touchscreen/tap.svg",
+        "iconHeight": "23px",
+        "text": "Tap a trend"
+      },
+      {
+        "icon": "/fragments/icons-touchscreen/ask.svg",
+        "iconHeight": "18px",
+        "text": "Ask me a question"
+      }
+    ]
+  },
+  "thinkingLabels": [
+    "Connecting the dots across trends",
+    "Highlighting key opportunities",
+    "Preparing your insights"
+  ],
+  "ui": {
+    "chatTitle": "Chat with Ray",
+    "inputPlaceholder": "Write…",
+    "inputAriaLabel": "Message",
+    "fallbackReply": "Great question! I'm analysing the Radar data and will get back to you shortly.",
+    "disclaimer": "AI can make mistakes, please double-check it.",
+    "disclaimerLinkLabel": "Learn more",
+    "disclaimerLinkUrl": "https://www.dhl.com/geolocate/home/innovation-in-logistics/logistics-trend-radar/chatbot-legal.html"
+  }
+}

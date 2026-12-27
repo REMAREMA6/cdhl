@@ -1,0 +1,38 @@
+{
+  "pages": [
+    {
+      "id": "landing",
+      "path": "/",
+      "renderer": "landing",
+      "jsonFile": "pages/landing.json",
+      "nav": {
+        "show": true,
+        "order": 0,
+        "labelKey": "nav.brand",
+        "label": "LTR 8.0",
+        "icon": "radar",
+        "activeMatch": "prefix"
+      },
+      "radar": {
+        "mode": "embedded"
+      }
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "renderer": "generic",
+      "jsonFile": "pages/about.json",
+      "nav": {
+        "show": true,
+        "order": 1,
+        "labelKey": "nav.about",
+        "label": "About This Edition",
+        "icon": "about",
+        "activeMatch": "exact"
+      },
+      "radar": {
+        "mode": "collapsible"
+      }
+    }
+  ]
+}
