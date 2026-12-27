@@ -40,5 +40,122 @@
       "source": "/logos/:path*",
       "destination": "/api/worker"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/fr-en/home/about-us/sustainability.html",
+      "destination": "/fr-en/home/sustainability.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/careers.html",
+      "destination": "https://careers.dhl.com/eu/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/dhl-for-business.html",
+      "destination": "/fr-en/home/request-a-business-account.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/freight/european-rail-freight.html",
+      "destination": "/fr-en/home/global-forwarding/products-and-solutions/rail-freight.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/freight/tools/european-road-freight-quote-tool.html",
+      "destination": "/fr-en/home/freight/tools/request-european-road-freight-quote.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/global-forwarding/mydhli.html",
+      "destination": "/fr-en/home/global-forwarding/mydhli/explore-mydhli.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/csi/reverse-logistics/connect-with-a-dfn-expert.html",
+      "destination": "/fr-en/microsites/supply-chain/fulfillment-network/get-a-quote.html?cid=organic-referrer_fLGY13&utm_source=dhlcom-global&utm_medium=Website&utm_campaign=ReverseLogistics&utm_term=FR-RL&utm_content=CTA&sfid=7012S000001NRhhQAG&nu_ref=FR-RL",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/csi/reverse-logistics/connect-with-a-supply-chain-expert.html",
+      "destination": "/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses/contact-our-supply-chain-experts.html?cid=organic-referrer_ZsYRY9",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/csi/reverse-logistics/connect-with-an-ecommerce-expert.html",
+      "destination": "/fr-en/home/ecommerce/contact-dhl-cross-border-solutions-experts.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/create-new-shipment.html",
+      "destination": "https://mydhl.express.dhl/fr/en/home.html#/createNewShipmentTab",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/exp-customs-services.html",
+      "destination": "https://mydhl.express.dhl/fr/en/ship/customs-services.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/get-a-quote.html",
+      "destination": "https://mydhl.express.dhl/fr/en/home.html#/getQuoteTab",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/mydhl-privacy-and-cookies.html",
+      "destination": "https://mydhl.express.dhl/fr/en/footer/privacy-and-cookies.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/portal.html",
+      "destination": "https://mydhl.express.dhl/fr/en/home.html?cid=xbu_1.0_portal_login_exp#/createNewShipmentTab",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/schedule-on-demand-delivery.html",
+      "destination": "https://delivery.dhl.com/prg/on-demand-delivery.xhtml?ctrycode=FR",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/rate-and-quote.html",
+      "destination": "https://mydhl.express.dhl/fr/en/shipment.html#/rate-and-quote#address-details",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/express/terms-and-conditions.html",
+      "destination": "https://mydhl.express.dhl/fr/en/legal/terms-and-conditions.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/redirect/sme-hub/get-a-fulfillment-quote.html",
+      "destination": "/fr-en/microsites/supply-chain/fulfillment-network/get-a-quote.html?cid=organic-referrer_BnfAhw&utm_source=dhlcom-sme&utm_medium=Website&utm_campaign=DFN-SME-FR&utm_term=FR-SME-Hub&utm_content=CTA&sfid=7012S000001NRhhQAG&nu_ref=FR-SME-Hub",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/retail-and-fashion-logistics/fashion-logistics.html",
+      "destination": "/fr-en/home/retail-and-fashion-logistics/fashion-and-athletics.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/ship/direct-mail-for-business.html",
+      "destination": "https://www.deutschepost.com/en/business-customers.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/technology-logistics/circular-economy.html",
+      "destination": "/fr-en/home/technology-logistics.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/fr-en/home/tracking/tracking-freight.html",
+      "destination": "/fr-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/fr-en/home/tracking/tracking-parcel.html",
+      "destination": "/fr-en/home/tracking.html",
+      "statusCode": 302
+    }
   ]
 }
