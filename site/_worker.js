@@ -68,6 +68,10 @@ export default{async fetch(req,env){
     if(hit)return new Response(hit,{headers:{'content-type':'application/json','cache-control':'no-store'}});
     return json({results:[],resultCountEstimate:'0',resultCounts:{sourceResultCounts:[]}});
   }
+  if(p==='/global/dhl/news-alerts.gnf.json'){
+    u.pathname='/assets/global/dhl/news-alerts.gnf.json';
+    return env.ASSETS.fetch(new Request(u,req));
+  }
   // missing fragments must 404; otherwise Pages answers with the homepage and the tracking app pastes it into the page
   if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
