@@ -38,9 +38,13 @@ async function capture(url) {
     await page.locator("body").waitFor({ timeout: 10000 });
     await page.waitForTimeout(900);
     // consent banner can appear slightly after load (OneTrust injects it); click if visible
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 10; i++) {
       const consent = page.getByRole("button", { name: /strictly necessary only/i }).first();
-      if (await consent.isVisible().catch(() => false)) { await consent.click().catch(() => {}); break; }
+      if (await consent.isVisible().catch(() => false)) {
+        try { await consent.click({ timeout: 2500 }); } catch {}
+        await page.waitForTimeout(400);
+        if (!(await consent.isVisible().catch(() => false))) break;
+      }
       await page.waitForTimeout(400);
     }
     await page.waitForTimeout(900);
