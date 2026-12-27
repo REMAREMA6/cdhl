@@ -125,5 +125,4 @@ const summary = [
 ].join("\n");
 await fs.writeFile(path.join(output, "summary.md"), summary);
 await fs.appendFile(process.env.GITHUB_STEP_SUMMARY || path.join(output, "summary.md"), summary + "\n");
-await Promise.all(contexts.map(c => c.close()));
 await browser.close();
