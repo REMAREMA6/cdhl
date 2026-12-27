@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/global/dhl/news-alerts.gnf.json",
+      "destination": "/api/worker"
+    },
+    {
       "source": "/api/search",
       "destination": "/api/worker"
     },
