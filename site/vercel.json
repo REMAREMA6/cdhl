@@ -218,22 +218,22 @@
     },
     {
       "source": "/global-en/home/our-divisions/express.html",
-      "destination": "/geolocate/home/express.html",
+      "destination": "/fr-fr/home/express.html?locale=true",
       "statusCode": 301
     },
     {
       "source": "/global-en/home/our-divisions/freight.html",
-      "destination": "/geolocate/home/freight.html?default=DE-EN",
+      "destination": "/fr-fr/home/freight.html?locale=true&default=DE-EN",
       "statusCode": 301
     },
     {
       "source": "/global-en/home/our-divisions/global-forwarding.html",
-      "destination": "/geolocate/home/global-forwarding.html",
+      "destination": "/fr-fr/home/global-forwarding.html?locale=true",
       "statusCode": 301
     },
     {
       "source": "/global-en/home/our-divisions/supply-chain.html",
-      "destination": "/geolocate/home/supply-chain.html",
+      "destination": "/fr-fr/home/supply-chain.html?locale=true",
       "statusCode": 301
     },
     {
