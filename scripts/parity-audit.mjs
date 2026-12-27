@@ -36,23 +36,40 @@ async function capture(context, url) {
   page.on("pageerror", e => errors.push(e.message));
   let status = null, screenshot = null, info = null;
   try {
-    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 20000 });
+    const response = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
     status = response ? response.status() : null;
-    await page.locator("body").waitFor({ timeout: 8000 });
-    await page.waitForTimeout(300);
-    const consent = page.getByRole("button", { name: /strictly necessary only/i }).first();
-    if (await consent.isVisible().catch(() => false)) await consent.click().catch(() => {});
+    await page.locator("body").waitFor({ timeout: 10000 });
+    await page.waitForTimeout(900);
+    // consent banner can appear slightly after load (OneTrust injects it); click if visible
+    for (let i = 0; i < 4; i++) {
+      const consent = page.getByRole("button", { name: /strictly necessary only/i }).first();
+      if (await consent.isVisible().catch(() => false)) { await consent.click().catch(() => {}); break; }
+      await page.waitForTimeout(400);
+    }
+    await page.waitForTimeout(900);
     await Promise.race([page.evaluate(() => document.fonts.ready), page.waitForTimeout(1500)]);
-    await page.evaluate(() => { window.scrollTo(0, document.body.scrollHeight); });
-    await page.waitForTimeout(120);
-    await page.evaluate(() => { window.scrollTo(0, 0); });
+    // slow scroll so lazy images and IntersectionObserver content load, then back to top
+    await page.evaluate(async () => {
+      const step = 600;
+      const h = document.body.scrollHeight;
+      for (let y = 0; y <= h; y += step) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 120)); }
+      window.scrollTo(0, document.body.scrollHeight);
+      await new Promise(r => setTimeout(r, 200));
+      window.scrollTo(0, 0);
+    });
+    await page.waitForTimeout(700);
+    await Promise.race([
+      page.evaluate(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 4000); })))),
+      page.waitForTimeout(5000)
+    ]);
+    await page.waitForTimeout(600);
     info = await page.evaluate(() => ({
       title: document.title,
       height: document.documentElement.scrollHeight,
       brokenImages: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).length,
       brokenImageUrls: [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.currentSrc || i.src).slice(0, 30)
     }));
-    screenshot = await page.screenshot({ fullPage: true, animations: "disabled", timeout: 20000 });
+    screenshot = await page.screenshot({ fullPage: true, animations: "disabled", timeout: 30000 });
   } catch (e) {
     errors.push(e.message);
   }
