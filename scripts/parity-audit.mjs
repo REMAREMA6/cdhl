@@ -24,13 +24,10 @@ routes.sort();
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
 const browser = await chromium.launch({ headless: true, executablePath: "/usr/bin/chromium", args: ["--no-sandbox", "--disable-http2"] });
-const contexts = await Promise.all([
-  browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 }),
-  browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 })
-]);
 const results = [];
 let saved = 0;
-async function capture(context, url) {
+async function capture(url) {
+  const context = await browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 });
   const page = await context.newPage();
   const errors = [];
   page.on("pageerror", e => errors.push(e.message));
@@ -74,13 +71,14 @@ async function capture(context, url) {
     errors.push(e.message);
   }
   await page.close();
+  await context.close();
   return { status, screenshot, info, errors };
 }
 async function compareRoute(i) {
   const route = routes[i];
   const pair = await Promise.all([
-    capture(contexts[0], "https://www.dhl.com" + route),
-    capture(contexts[1], "https://cdhl.vercel.app" + route)
+    capture("https://www.dhl.com" + route),
+    capture("https://cdhl.vercel.app" + route)
   ]);
   const dhl = pair[0], cdhl = pair[1];
   let diff = null, sameSize = false;
