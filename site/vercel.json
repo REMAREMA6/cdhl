@@ -301,5 +301,34 @@
       "destination": "/fr-fr/home.html?locale=true",
       "statusCode": 302
     }
+  ],
+  "headers": [
+    {
+      "source": "/XeHlw8oyoo0PSjJYmA/0G/VFJV/FlQVPR0/TDFNX",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/css; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/XeHlw8oyoo0PSjJYmA/0G/VFJV/ClNfbVp/0BQkp",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/XeHlw8oyoo0PSjJYmA/EOiYwcbDLQwwfc/bXBh/Vy15PQo/Sei0",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        }
+      ]
+    }
   ]
 }
