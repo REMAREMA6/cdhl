@@ -221,6 +221,7 @@ export default{async fetch(req,env){
     if(r.ok)return r;
   }
   if(p.startsWith('/bLFIq/')){
+    if(req.method!=='GET'&&req.method!=='HEAD')return new Response(null,{status:204});
     const target=new URL('/assets'+p,req.url);
     const as=await env.ASSETS.fetch(new Request(target,req));
     if(as.ok){
