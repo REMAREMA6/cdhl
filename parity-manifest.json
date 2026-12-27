@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-27T19:07:05.554Z",
+ "generatedAt": "2026-12-27T20:24:18.444Z",
  "referenceHost": "https://www.dhl.com",
  "pagesScanned": 1152,
- "uniqueResources": 8093,
- "fetched": 5580,
- "mapped": 4,
+ "uniqueResources": 8092,
+ "fetched": 5584,
+ "mapped": 3,
  "templates": 2481,
- "unresolved": 28,
- "fetchedBytes": 1033655388,
+ "unresolved": 24,
+ "fetchedBytes": 1033987287,
  "byType": {
-  "image": 7931,
+  "image": 7930,
   "other": 4,
   "script": 76,
   "style": 62,
@@ -9099,7 +9099,7 @@
     "/fr-en/home/retail-and-fashion-logistics/fashion-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -9579,7 +9579,7 @@
     "/fr-en/home/technology-logistics/supply-chain-resilience.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -9593,7 +9593,7 @@
     "/fr-en/home/technology-logistics/supply-chain-resilience.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -21193,7 +21193,7 @@
     "/fr-en/microsites/csi/computer-vision/understanding-computer-vision.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -31083,7 +31083,7 @@
     "/global-en/delivered/responsibility/cutting-carbon-not-corners-the-journey-of-gogreen-plus.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -31236,7 +31236,7 @@
     "/global-en/delivered/global-trade/what-is-reverse-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -44078,7 +44078,7 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/success-stories/asos-case-study.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -44245,7 +44245,7 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/success-stories/asos-case-study.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45815,7 +45815,7 @@
     "/fr-en/home/redirect/express/get-a-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45829,7 +45829,7 @@
     "/fr-en/home/redirect/express/get-a-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45846,7 +45846,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45859,7 +45859,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45872,7 +45872,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45885,7 +45885,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45898,7 +45898,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45911,7 +45911,7 @@
     "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -45924,7 +45924,7 @@
     "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -51213,24 +51213,10 @@
    "referrers": [
     "/fr-en/home/sustainability/sustainable-product-portfolio.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 500 for this URL (parity-consistent); not present in site assets",
-   "originStatus": 500
-  },
-  {
-   "path": "/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.80.1197.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
-   "sourceUrl": "https://www.dhl.com/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.80.1197.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
-   "destination": "assets/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.80.1197.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
-   "type": "image",
-   "referrerCount": 2,
-   "referrers": [
-    "/fr-en/home/freight/tools/request-european-road-freight-quote.html",
-    "/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses/contact-our-supply-chain-experts.html"
-   ],
-   "result": "mapped",
-   "mappedTo": "assets/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
-   "bytes": 429465,
-   "sha256": "75bb88c1ee869255703cd514b0cc3392398ae46ecb43b8344588db1b7080d8de"
+   "result": "fetched",
+   "httpStatus": 200,
+   "bytes": 192030,
+   "sha256": "70ec17462834ff604b2151b4ce3f5c9aaefc95c4a60bba2bb9aaff0d69de8cc2"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.80{.width}.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
@@ -51268,7 +51254,7 @@
    "sourceUrl": "https://www.dhl.com/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
    "destination": "assets/content/experience-fragments/dhl/en/core/primary_navigation/flyouts/enterprise_logistics_1871926873/standard_enterprise_desktop/master/_jcr_content/root/container/container_copy/image.coreimg.jpeg/1651242589022/workers-in-warehouse-0001.jpeg",
    "type": "image",
-   "referrerCount": 153,
+   "referrerCount": 155,
    "referrers": [
     "/assets/cdhl-404.html",
     "/au-en/home.html",
@@ -53120,9 +53106,10 @@
    "referrers": [
     "/us-en/home/sustainability.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 500 for this URL (parity-consistent); not present in site assets",
-   "originStatus": 500
+   "result": "fetched",
+   "httpStatus": 200,
+   "bytes": 189778,
+   "sha256": "07636ddf054bdbc330eafd804e353fa44da9b51a9e35cf3d9c6a79418a711fae"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/sub_page_teaser/image_right_2_greycolumns/xbu_my_spt_dhl_home_document_and_package_shipping/_jcr_content/root/container_copy_copy/container_copy/image.coreimg.80{.width}.jpeg/1694684775800/woman-signs-for-package-0002.jpeg",
@@ -95880,9 +95867,10 @@
    "referrers": [
     "/fr-fr/home/sustainability.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 500 for this URL (parity-consistent); not present in site assets",
-   "originStatus": 500
+   "result": "fetched",
+   "httpStatus": 200,
+   "bytes": 189778,
+   "sha256": "07636ddf054bdbc330eafd804e353fa44da9b51a9e35cf3d9c6a79418a711fae"
   },
   {
    "path": "/content/experience-fragments/dhl/fr/core/sub_page_teaser/image_right_3_columns/xbu_master_spt_sustainability_knowledge_hub/_jcr_content/root/container/container_copy/image.coreimg.80{.width}.png/1730375874456/man-using-laptop-sustainability.png",
@@ -99133,9 +99121,10 @@
    "referrers": [
     "/fr-fr/home/competences-sectorielles-specialisees/solutions-logistiques-de-retours.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 500 for this URL (parity-consistent); not present in site assets",
-   "originStatus": 500
+   "result": "fetched",
+   "httpStatus": 200,
+   "bytes": 189778,
+   "sha256": "07636ddf054bdbc330eafd804e353fa44da9b51a9e35cf3d9c6a79418a711fae"
   },
   {
    "path": "/content/experience-fragments/dhl/fr/dgf/full_width_teaser/image_carousel_rightbutton/mydhli_countries_dgf_hp_mydhli/_jcr_content/root/container_copy_copy/container_97279225/container/carousel/image.coreimg.80{.width}.jpeg/1687948879895/mydhl-pickup-notification-on-smartphone-0001.jpeg",
@@ -112785,7 +112774,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -112803,7 +112792,7 @@
     "/fr-en/home/redirect/express/rate-and-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -112821,7 +112810,7 @@
     "/fr-en/home/redirect/express/rate-and-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -113047,7 +113036,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20csi/images/%20aspect-ratio/%2021_4/%20battery-logistics-solutions.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -113061,7 +113050,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20csi/images/%20aspect-ratio/%2021_4/%20csi-energy-power-our-world-together-banner-image.png.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -113075,7 +113064,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   },
   {
@@ -113177,7 +113166,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent); not present in site assets",
+   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
    "originStatus": 404
   }
  ]
