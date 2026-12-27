@@ -57,6 +57,17 @@ export default{async fetch(req,env){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
     return json({shipments:/^[A-Z0-9]{8,20}$/.test(id)?[shipment(id)]:[]});
   }
+  if(p==='/api/search'){
+    if(req.method!=='POST')return json({results:[]},405);
+    const body=await req.text();
+    const norm=body.replace(/\d{4}-\d{2}-\d{2}/g,'<DATE>');
+    if(!globalThis.__searchFx){
+      try{const fr=await env.ASSETS.fetch(new Request(new URL('/assets/api/search-fixtures.json',req.url)));globalThis.__searchFx=fr.ok?await fr.json():{};}catch{globalThis.__searchFx={};}
+    }
+    const hit=globalThis.__searchFx[norm];
+    if(hit)return new Response(hit,{headers:{'content-type':'application/json','cache-control':'no-store'}});
+    return json({results:[],resultCountEstimate:'0',resultCounts:{sourceResultCounts:[]}});
+  }
   // missing fragments must 404; otherwise Pages answers with the homepage and the tracking app pastes it into the page
   if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
   if(p.startsWith('/api/i18n/tracktrace-config-general/'))return json(UI);
