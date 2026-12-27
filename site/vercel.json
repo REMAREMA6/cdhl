@@ -1,6 +1,30 @@
 {
   "rewrites": [
     {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally",
+      "destination": "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping",
+      "destination": "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs.html"
+    },
+    {
       "source": "/global/dhl/news-alerts.gnf.json",
       "destination": "/api/worker"
     },
@@ -155,6 +179,126 @@
     {
       "source": "/fr-en/home/tracking/tracking-parcel.html",
       "destination": "/fr-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs.html",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs",
+      "statusCode": 301
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide.html",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar",
+      "statusCode": 301
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping.html",
+      "destination": "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping",
+      "statusCode": 301
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally.html",
+      "destination": "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/delivered/insights/over-the-horizon.html",
+      "destination": "/global-en/delivered/innovation/over-the-horizon.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/our-divisions/ecommerce-solutions.html",
+      "destination": "/global-en/microsites/ec/ecommerce-insights/about-dhl-ecommerce.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/our-divisions/express.html",
+      "destination": "/geolocate/home/express.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/our-divisions/freight.html",
+      "destination": "/geolocate/home/freight.html?default=DE-EN",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/our-divisions/global-forwarding.html",
+      "destination": "/geolocate/home/global-forwarding.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/our-divisions/supply-chain.html",
+      "destination": "/geolocate/home/supply-chain.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/tracking/tracking-express.html",
+      "destination": "/global-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/global-en/home/tracking/tracking-freight.html",
+      "destination": "/global-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/global-en/home/tracking/tracking-ecommerce.html",
+      "destination": "/global-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/global-en/home/tracking/tracking-global-forwarding.html",
+      "destination": "/global-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/global-en/home/tracking/tracking-supply-chain.html",
+      "destination": "/global-en/home/tracking.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/global-en/microsites/ec/ecommerce-insights/insights/e-commerce-logistics/2025-delivery-and-returns-trends.html",
+      "destination": "/global-en/microsites/ec/ecommerce-insights/insights/e-commerce-logistics/delivery-and-returns-trends.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process",
+      "statusCode": 301
+    },
+    {
+      "source": "/global-en/home/tracking.html",
+      "destination": "/fr-en/home/tracking.html?locale=true",
+      "statusCode": 302
+    },
+    {
+      "source": "/mn-en.html",
+      "destination": "/mn-en/home.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/id-en.html",
+      "destination": "/id-en/home.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/al-en.html",
+      "destination": "/al-en/home.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/ba-en.html",
+      "destination": "/ba-en/home.html",
+      "statusCode": 302
+    },
+    {
+      "source": "/en.html",
+      "destination": "/fr-fr/home.html?locale=true",
       "statusCode": 302
     }
   ]
