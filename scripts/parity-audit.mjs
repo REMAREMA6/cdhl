@@ -23,7 +23,7 @@ if (await fs.stat(path.join(root, "site/fr-en/home.html")).then(() => true).catc
 routes.sort();
 await fs.rm(output, { recursive: true, force: true });
 await fs.mkdir(output, { recursive: true });
-const browser = await chromium.launch({ headless: true, args: ["--disable-http2"] });
+const browser = await chromium.launch({ headless: true, executablePath: "/usr/bin/chromium", args: ["--no-sandbox", "--disable-http2"] });
 const contexts = await Promise.all([
   browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 }),
   browser.newContext({ viewport: { width: 1365, height: 900 }, deviceScaleFactor: 1 })
@@ -63,7 +63,7 @@ async function compareRoute(i) {
   const route = routes[i];
   const pair = await Promise.all([
     capture(contexts[0], "https://www.dhl.com" + route),
-    capture(contexts[1], "https://cdhl.pages.dev" + route)
+    capture(contexts[1], "https://cdhl.vercel.app" + route)
   ]);
   const dhl = pair[0], cdhl = pair[1];
   let diff = null, sameSize = false;
