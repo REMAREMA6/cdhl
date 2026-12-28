@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-28T08:03:01.089Z",
+ "generatedAt": "2026-12-28T08:03:58.237Z",
  "referenceHost": "https://www.dhl.com",
  "pagesScanned": 1152,
  "uniqueResources": 8174,
  "fetched": 5617,
- "mapped": 3,
+ "mapped": 52,
  "templates": 2481,
- "unresolved": 73,
- "fetchedBytes": 1034040903,
+ "unresolved": 24,
+ "fetchedBytes": 1053796506,
  "byType": {
   "image": 8012,
   "other": 4,
@@ -49442,9 +49442,10 @@
    "referrers": [
     "/fr-en/home/press.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/core/full_width_teaser/image_right_teaser/xbu_master_fwt_press_about_the_group/_jcr_content/root/container/container_1001396443/container_copy/image.coreimg.jpeg/1714741741388/glo-about-us-dhl-group-headquarter.jpeg",
+   "bytes": 239138,
+   "sha256": "0780783d5d4e96f07f8ce98be212696ebc18c499d65552673aa0e688c92133a0"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/full_width_teaser/image_right_teaser/xbu_master_fwt_press_about_the_group/_jcr_content/root/container/container_1001396443/container_copy/image.coreimg.80{.width}.jpeg/1714741741388/glo-about-us-dhl-group-headquarter.jpeg",
@@ -50599,9 +50600,10 @@
    "referrers": [
     "/fr-en/home/press.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser_copy_1573314453.coreimg.jpeg/1746431249422/media-subscriptions.jpeg",
+   "bytes": 149643,
+   "sha256": "2ca760de63644d49429bc92d93e670ce2cee89c36ed22913cfeae70300c74484"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser_copy_1573314453.coreimg.80{.width}.jpeg/1746431249422/media-subscriptions.jpeg",
@@ -50625,9 +50627,10 @@
    "referrers": [
     "/fr-en/home/press.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser_copy.coreimg.jpeg/1745422006258/glo-press-group-media-relations.jpeg",
+   "bytes": 27871,
+   "sha256": "8f97dfe7ab0706107967bd5de1dc87ef02a46a7cbad4ac3bbd75635f3c0428dc"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser_copy.coreimg.80{.width}.jpeg/1745422006258/glo-press-group-media-relations.jpeg",
@@ -50651,9 +50654,10 @@
    "referrers": [
     "/fr-en/home/press.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser.coreimg.jpeg/1746431479254/sustainability-media-center-collage.jpeg",
+   "bytes": 66813,
+   "sha256": "476206e57faac54ed38fb4604c860151e8562c1258cf7fe45b005b18b1dcb53a"
   },
   {
    "path": "/content/experience-fragments/dhl/en/core/help_and_related_tea/3_columns/xbu_master_hrt_press_media_center/_jcr_content/root/container/teaser.coreimg.80{.width}.jpeg/1746431479254/sustainability-media-center-collage.jpeg",
@@ -59192,9 +59196,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwt/image_right_with_button/csi_master_fwt_technology_logistics_get_in_touch/_jcr_content/root/container_copy/container_1838958143/container/image.coreimg.jpeg/1736432339653/csi-technology-connect-with-us.jpeg",
+   "bytes": 172947,
+   "sha256": "ccaa6341ef5978ec9eea85972f9ef75456caa91c4abf3fad7477ba20c3491f5f"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwt/image_right_with_button/csi_master_fwt_technology_logistics_get_in_touch/_jcr_content/root/container_copy/container_1838958143/container/image.coreimg.80{.width}.jpeg/1736432339653/csi-technology-connect-with-us.jpeg",
@@ -59708,9 +59713,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/container/teaser_copy.coreimg.png/1749222144870/glo-csi-unstructured-data-icon.png",
+   "bytes": 18575,
+   "sha256": "fab306d8d8a8ca824fb44880c925f5a462332ec6f5ae4419f7c408938df95eb9"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/container/teaser_copy.coreimg.80{.width}.png/1749222144870/glo-csi-unstructured-data-icon.png",
@@ -59749,9 +59755,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/container/teaser.coreimg.png/1749216798925/csi-technology-icon-0001.png",
+   "bytes": 5975,
+   "sha256": "af7bed0a64c5a765ea20541600ab86df4b37d9096684547814c1f1fe61247554"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/container/teaser.coreimg.80{.width}.png/1749216798925/csi-technology-icon-0001.png",
@@ -59790,9 +59797,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/teaser_copy_copy_cop.coreimg.png/1749216799035/csi-return-solutions.png",
+   "bytes": 1161,
+   "sha256": "76f3e42750b961524017ef949b48cd6f739d0a6e3209d060947990cc48a58188"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/teaser_copy_copy_cop.coreimg.80{.width}.png/1749216799035/csi-return-solutions.png",
@@ -59831,9 +59839,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/teaser_copy_copy.coreimg.png/1749216798966/csi-intergrated-solutions.png",
+   "bytes": 6689,
+   "sha256": "9d13c927477a7a5a3001c8ce9271fb243a2b845599edafc550d6d51373190df2"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/image_background_1row/csi_master_fwtl_technology_logistics_focus_topics_new/_jcr_content/root/container_copy/container/container_2095376493/teaser_copy_copy.coreimg.80{.width}.png/1749216798966/csi-intergrated-solutions.png",
@@ -60464,9 +60473,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy_1793645918/teaser.coreimg.png/1780918163067/csi-truck-road-freight.png",
+   "bytes": 668,
+   "sha256": "14285f349ff5cefbb198ca711def32171b5c0382161030bab13aea96959b8eb0"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy_1793645918/teaser.coreimg.80{.width}.png/1780918163067/csi-truck-road-freight.png",
@@ -60507,9 +60517,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy/teaser_copy.coreimg.png/1754395109936/csi-omnichannel-sales-markets.png",
+   "bytes": 1616,
+   "sha256": "e7acd1f190074e2c35c83f5313edeedcb4e50057427358e4b5a8470ef3c50f05"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy/teaser_copy.coreimg.80{.width}.png/1754395109936/csi-omnichannel-sales-markets.png",
@@ -60550,9 +60561,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy/teaser.coreimg.png/1754395104486/csi-doorstep-delivery-red.png",
+   "bytes": 808,
+   "sha256": "71bc4836a66726f6a8ffc14309befa1426198e18340aff8ff932cd330075e342"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container_copy/teaser.coreimg.80{.width}.png/1754395104486/csi-doorstep-delivery-red.png",
@@ -60593,9 +60605,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container/teaser_copy.coreimg.png/1780918079981/csi-warehouse-icon-0001.png",
+   "bytes": 5583,
+   "sha256": "70775256505366bf952e9b662b498c2d6ba4295506c72f819f5eb4415bd0bc35"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container/teaser_copy.coreimg.80{.width}.png/1780918079981/csi-warehouse-icon-0001.png",
@@ -60636,9 +60649,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container/teaser.coreimg.png/1754395092733/csi-global-forwarding-freight-icon-0001.png",
+   "bytes": 5772,
+   "sha256": "462c938cc466d9bb892399f97c72e5a22e363bc3c31ddcaeffd06e50ada24228"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/fwtl/yellow_bckg_3rows/csi_master_fwtl_technology_logistics_dgf_dsc_dsc_exp_frt/_jcr_content/root/container_copy/container_33776415/container/teaser.coreimg.80{.width}.png/1754395092733/csi-global-forwarding-freight-icon-0001.png",
@@ -61895,9 +61909,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy_67646132.coreimg.jpeg/1743499001130/sme-dropshipping-kbt.jpeg",
+   "bytes": 373873,
+   "sha256": "c300d2d0cfed9c4a520b6cb43c95894a3147b2a00679029d13388d31cd953092"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy_67646132.coreimg.80{.width}.jpeg/1743499001130/sme-dropshipping-kbt.jpeg",
@@ -61941,9 +61956,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy_676461320.coreimg.jpeg/1743498992305/glo-csi-sme-hub-navigating-international-expansion-related---3-across.jpeg",
+   "bytes": 215288,
+   "sha256": "5efaf593c07833fcbd23734374c70f3ee4cf4df46c881671194e7174394bff51"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy_676461320.coreimg.80{.width}.jpeg/1743498992305/glo-csi-sme-hub-navigating-international-expansion-related---3-across.jpeg",
@@ -61987,9 +62003,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy.coreimg.jpeg/1743498983227/glo-csi-sme-hub-large-heavy-and-specialty.jpeg",
+   "bytes": 155537,
+   "sha256": "a8b5356f1a7da85bcc6fbb6eeee1f921a6ffa07a039a70efb4fc2f26b6e52902"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser_copy.coreimg.80{.width}.jpeg/1743498983227/glo-csi-sme-hub-large-heavy-and-specialty.jpeg",
@@ -62033,9 +62050,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser.coreimg.jpeg/1743498972289/glo-csi-sme-parcel-and-document-related-tease.jpeg",
+   "bytes": 158397,
+   "sha256": "46fe9317fe909806d5225d0d6bc45368e3b20ba6fb0a031236156494e2481cef"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/help_and_related_teasers/4_column/csi_master_help_related_teasers_sme_small_or_medium_sized_business/_jcr_content/root/container/teaser.coreimg.80{.width}.jpeg/1743498972289/glo-csi-sme-parcel-and-document-related-tease.jpeg",
@@ -69549,9 +69567,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/sub_page_teaser/image_right_no_columns/csi_master_sub_page_teaser_technology_logistics_case_study_teaser/_jcr_content/root/container_copy_copy_/container/image.coreimg.png/1694186389397/csi-technology-hp-2023-two-men.png",
+   "bytes": 2309990,
+   "sha256": "da48b426ac8ea10ee0e5ea7a3a6461ad4e174facdbb49df64f07355384c05d1c"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/sub_page_teaser/image_right_no_columns/csi_master_sub_page_teaser_technology_logistics_case_study_teaser/_jcr_content/root/container_copy_copy_/container/image.coreimg.80{.width}.png/1694186389397/csi-technology-hp-2023-two-men.png",
@@ -74128,9 +74147,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_consumer_electronics/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.jpeg/1697106712673/glo-csi-technology-case-studies.jpeg",
+   "bytes": 263206,
+   "sha256": "55c76eac72547f509b79b5cca9d0df2de5bfe1206e7ad7419180bb2d146bbece"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_consumer_electronics/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.80{.width}.jpeg/1697106712673/glo-csi-technology-case-studies.jpeg",
@@ -74169,9 +74189,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_data_center_logistics/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.jpeg/1749217603343/glo-csi-data-centre-logistics-og.jpeg",
+   "bytes": 195181,
+   "sha256": "3a8f74ffc1cafc37025dab91090a57bbf4da81bba2573ee6ab1bcce78d138078"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_data_center_logistics/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.80{.width}.jpeg/1749217603343/glo-csi-data-centre-logistics-og.jpeg",
@@ -74210,9 +74231,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_network_equipment/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.jpeg/1697106674559/glo-csi-technology-case-studies.jpeg",
+   "bytes": 263206,
+   "sha256": "55c76eac72547f509b79b5cca9d0df2de5bfe1206e7ad7419180bb2d146bbece"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_network_equipment/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.80{.width}.jpeg/1697106674559/glo-csi-technology-case-studies.jpeg",
@@ -74251,9 +74273,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_semiconductors/_jcr_content/root/container_copy/container_1266967285/container_608242005_/image.coreimg.jpeg/1697033918499/csi-ltr6-sharing-economy-trend-sq.jpeg",
+   "bytes": 411170,
+   "sha256": "6bfbd615725507fc14cb46aed3f45eae00f86d849a6185024341211fbc418f17"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_semiconductors/_jcr_content/root/container_copy/container_1266967285/container_608242005_/image.coreimg.80{.width}.jpeg/1697033918499/csi-ltr6-sharing-economy-trend-sq.jpeg",
@@ -74292,9 +74315,10 @@
    "referrers": [
     "/fr-en/home/technology-logistics.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_semiconductors/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.jpeg/1697033720184/glo-core-building-the-world-smart-grid.jpeg",
+   "bytes": 267080,
+   "sha256": "54a608e73e5065bc3af32fe8d73e4a0d8e20f06d256efcf74739db07efccd332"
   },
   {
    "path": "/content/experience-fragments/dhl/en/csi/vtc/1row_2column_links/csi_master_vtc_technology_logistics_semiconductors/_jcr_content/root/container_copy/container_1266967285/container_608242005/image.coreimg.80{.width}.jpeg/1697033720184/glo-core-building-the-world-smart-grid.jpeg",
@@ -74505,9 +74529,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_left_20_with_button/dgf_fwt_global_security_report_teaser_lnw/_jcr_content/root/container_copy_copy/container_1293166577/container_166412722/image.coreimg.png/1781710216063/cargo-security-report-teaser-fwt.png",
+   "bytes": 2375384,
+   "sha256": "bd8d8a0ccb4ed6a5129b48d4ae1f70215dbdad83dd6a1fcaaca702e6adf23d3e"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_left_20_with_button/dgf_fwt_global_security_report_teaser_lnw/_jcr_content/root/container_copy_copy/container_1293166577/container_166412722/image.coreimg.80{.width}.png/1781710216063/cargo-security-report-teaser-fwt.png",
@@ -74838,9 +74863,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_left_with_button/master_dgf_fwt_latest_news_webinars_red_sea_situation1/_jcr_content/root/container/container_168243820/container/image.coreimg.jpeg/1749717366811/employee-advises-businessman-0003.jpeg",
+   "bytes": 145473,
+   "sha256": "c92ab8077937ebbbb67f27dfdcfbd403ac329a1f5a776743cb6e746cb4fece24"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_left_with_button/master_dgf_fwt_latest_news_webinars_red_sea_situation1/_jcr_content/root/container/container_168243820/container/image.coreimg.80{.width}.jpeg/1749717366811/employee-advises-businessman-0003.jpeg",
@@ -75259,9 +75285,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_right_button/dgf_master_fwt_market_update_webinar_recordings/_jcr_content/root/container/container_1838958143/container/image.coreimg.png/1759321213087/freight-market-update-webinar-series-graphic-0001.png",
+   "bytes": 1260998,
+   "sha256": "9a03b3e30a63f83bc05f2e05c30098928bbfa463f97cfe29431f6abd0aebc6ba"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_right_button/dgf_master_fwt_market_update_webinar_recordings/_jcr_content/root/container/container_1838958143/container/image.coreimg.80{.width}.png/1759321213087/freight-market-update-webinar-series-graphic-0001.png",
@@ -75504,9 +75531,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_right_button/master_dgf_fwt_latest_news_webinars_carbon_calculator/_jcr_content/root/container/container_1838958143/container/image.coreimg.png/1714730005888/carbon-calculator-infographic-icons-0001.png",
+   "bytes": 302269,
+   "sha256": "30c3e5fb95a09307f65a666acbd1028c7253dadc2560f30fb1ee5cf90c395fe2"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/full_width_teaser/image_right_button/master_dgf_fwt_latest_news_webinars_carbon_calculator/_jcr_content/root/container/container_1838958143/container/image.coreimg.80{.width}.png/1714730005888/carbon-calculator-infographic-icons-0001.png",
@@ -75869,9 +75897,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser_copy_1573314453.coreimg.jpeg/1745841167921/employees-working-in-warehouse-0003.jpeg",
+   "bytes": 165496,
+   "sha256": "0c2c4ed9df28fbe856904e8e87770b1b429cf744536a6c3075500b4da29596f7"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser_copy_1573314453.coreimg.80{.width}.jpeg/1745841167921/employees-working-in-warehouse-0003.jpeg",
@@ -75894,9 +75923,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser_copy.coreimg.jpeg/1745841176920/employee-operating-machine-0001.jpeg",
+   "bytes": 219168,
+   "sha256": "53d0a5a92633cf6b76a3720c547e044e33f90fdc8a149b8f30e4a00de2b199b8"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser_copy.coreimg.80{.width}.jpeg/1745841176920/employee-operating-machine-0001.jpeg",
@@ -75919,9 +75949,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser.coreimg.jpeg/1745841184321/employee-with-laptop-0001.jpeg",
+   "bytes": 192727,
+   "sha256": "68eaf7bcffb14f353dff1f29cea17e1b459b2ff95bc07e2bbdbc9aff28d4c319"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/3_columns/master_freight_forwarding_education_center_packaging_stackability/_jcr_content/root/container/teaser.coreimg.80{.width}.jpeg/1745841184321/employee-with-laptop-0001.jpeg",
@@ -75944,9 +75975,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy_67646132.coreimg.jpeg/1784543088742/ocean-freight-port-situation-update.jpeg",
+   "bytes": 69301,
+   "sha256": "a182af86d2790333a813424fe5993e15ce36369ab7bccf823569d35ea16536fc"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy_67646132.coreimg.80{.width}.jpeg/1784543088742/ocean-freight-port-situation-update.jpeg",
@@ -75970,9 +76002,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy_676461320.coreimg.jpeg/1784543077867/ocean-reefer-market-update.jpeg",
+   "bytes": 54887,
+   "sha256": "e0a23648b23489696335b126d2f78febdc603f095c5fcca0bdb85ced03c941cb"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy_676461320.coreimg.80{.width}.jpeg/1784543077867/ocean-reefer-market-update.jpeg",
@@ -75996,9 +76029,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy.coreimg.jpeg/1784543066897/ocean-freight-update.jpeg",
+   "bytes": 44381,
+   "sha256": "f8d47b9e97e43d24029f78f6223642d128fcee4a02a68ef13402e37ce1ac6e5c"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser_copy.coreimg.80{.width}.jpeg/1784543066897/ocean-freight-update.jpeg",
@@ -76022,9 +76056,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/latest-news-and-webinars.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser.coreimg.jpeg/1784543047674/air-freight-market-update.jpeg",
+   "bytes": 46718,
+   "sha256": "2fd7a35c054cd95c645f041f2d21c313a2e6ec4849d5bc46fb0841eb7d5f87b2"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/help_and_related_tea/4_column/dgf_master_hrt_market_updates/_jcr_content/root/container/teaser.coreimg.80{.width}.jpeg/1784543047674/air-freight-market-update.jpeg",
@@ -79528,9 +79563,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/sub_page_teaser/image_left_2_greycolumns/dgf_master_spt_freight_forwarding_education_center_focus_on_sustainability/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.jpeg/1713438254287/green-development-arrow-goes-upwards-0001.jpeg",
+   "bytes": 295400,
+   "sha256": "0c3aa1b9d8ac71838124e155b5568f2be3be1b2e92b11bb89b0c6bdf39f8f3db"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/sub_page_teaser/image_left_2_greycolumns/dgf_master_spt_freight_forwarding_education_center_focus_on_sustainability/_jcr_content/root/container_copy_copy_/container_copy/image.coreimg.80{.width}.jpeg/1713438254287/green-development-arrow-goes-upwards-0001.jpeg",
@@ -79815,9 +79851,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_left_2_row/dgf_master_tpt_freight_forwarding_education_center_ocean_freight/_jcr_content/root/container/container_copy_11469/image.coreimg.jpeg/1648824456031/employees-in-front-of-freight-containers-0001.jpeg",
+   "bytes": 337761,
+   "sha256": "842e5a13a826968ca5bf81e59095978c636df6de7ecaec59ab23ebd8a6d705ea"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_left_2_row/dgf_master_tpt_freight_forwarding_education_center_ocean_freight/_jcr_content/root/container/container_copy_11469/image.coreimg.80{.width}.jpeg/1648824456031/employees-in-front-of-freight-containers-0001.jpeg",
@@ -79944,9 +79981,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_left_2_row/master_ffec_ocean_bulk/_jcr_content/root/container/container_copy_11469/image.coreimg.jpeg/1687275388116/flexitank-up-close-0001.jpeg",
+   "bytes": 289495,
+   "sha256": "b6b21551aba3ddb80cb2fb01baaec749e86567ae797531c38dab0078ccae74f8"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_left_2_row/master_ffec_ocean_bulk/_jcr_content/root/container/container_copy_11469/image.coreimg.80{.width}.jpeg/1687275388116/flexitank-up-close-0001.jpeg",
@@ -80053,9 +80091,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_digitalization_articles_ffec/_jcr_content/root/container/container_copy/image.coreimg.png/1768486350853/man-looking-at-desktop-with-mydhli-site-0001.png",
+   "bytes": 1973132,
+   "sha256": "a740b64bf373023b8bbcc7b9d37021e2731a89b53fbe83ad2ed73bed7806740b"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_digitalization_articles_ffec/_jcr_content/root/container/container_copy/image.coreimg.80{.width}.png/1768486350853/man-looking-at-desktop-with-mydhli-site-0001.png",
@@ -80104,9 +80143,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_digitalization_articles_ffec/_jcr_content/root/container/container/container_477031319_/teaser_copy.coreimg.png/1794554901027/glo-digitalization-globe-rgb-red.png",
+   "bytes": 71032,
+   "sha256": "cd62756731409d4a41015968eb9f17f94927c30d7923d20746532cb99a83b1f6"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_digitalization_articles_ffec/_jcr_content/root/container/container/container_477031319_/teaser_copy.coreimg.80{.width}.png/1794554901027/glo-digitalization-globe-rgb-red.png",
@@ -80233,9 +80273,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_freight_forwarding_education_center_shipping_basics/_jcr_content/root/container_copy/container_copy/image.coreimg.jpeg/1648824273730/cargo-truck-drives-over-bridge-0001.jpeg",
+   "bytes": 359961,
+   "sha256": "9acffe4867e1691b7bf45e2f0dfee0e9b223f64636782beb4fec47b85c57146b"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/dgf_master_tpt_freight_forwarding_education_center_shipping_basics/_jcr_content/root/container_copy/container_copy/image.coreimg.80{.width}.jpeg/1648824273730/cargo-truck-drives-over-bridge-0001.jpeg",
@@ -80414,9 +80455,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/master_dgf_tpt_ffec_air_freight/_jcr_content/root/container_copy/container_copy/image.coreimg.jpeg/1692784439102/dgf-employees-inspecting-airfreight-0001.jpeg",
+   "bytes": 196413,
+   "sha256": "7b8a2b829785eade8993daa018e8da55679bc57cafebc36c9a77025c9601f7c5"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/master_dgf_tpt_ffec_air_freight/_jcr_content/root/container_copy/container_copy/image.coreimg.80{.width}.jpeg/1692784439102/dgf-employees-inspecting-airfreight-0001.jpeg",
@@ -80595,9 +80637,10 @@
    "referrers": [
     "/fr-en/home/global-forwarding/freight-forwarding-education-center.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/master_freight_forwarding_education_center_focus_on_lcl/_jcr_content/root/container_copy/container_copy/image.coreimg.jpeg/1669730211380/employee-operating-pallet-truck-0001.jpeg",
+   "bytes": 400971,
+   "sha256": "a2f9b53b75e1cf4bc671b8fb42d3fd1d49a6a6a7291fd9e6eac8ce331a9b189e"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dgf/top_product_teaser/image_right_3_rows/master_freight_forwarding_education_center_focus_on_lcl/_jcr_content/root/container_copy/container_copy/image.coreimg.80{.width}.jpeg/1669730211380/employee-operating-pallet-truck-0001.jpeg",
@@ -81378,9 +81421,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/full_width_teaser/image_right_button/europe_difference_makers/_jcr_content/root/container/container_1838958143/container/image.coreimg.png/1777298856179/glo-dsc-difference-makers-ai.png",
+   "bytes": 3104724,
+   "sha256": "b05c50bf023e9c82ac8a15bbc6739c2d472aaa53ff5e26a5f40abe7ebaf61422"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/full_width_teaser/image_right_button/europe_difference_makers/_jcr_content/root/container/container_1838958143/container/image.coreimg.80{.width}.png/1777298856179/glo-dsc-difference-makers-ai.png",
@@ -82210,9 +82254,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/help_and_related_tea/4_column/master_dsc_home/_jcr_content/root/container/teaser_copy.coreimg.png/1784215453105/glo-dsc-gartner.png",
+   "bytes": 123715,
+   "sha256": "6d066c4cdb050f1a66604044def29a41bc4c1a2dc0673192708dccf6f1128264"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/help_and_related_tea/4_column/master_dsc_home/_jcr_content/root/container/teaser_copy.coreimg.80{.width}.png/1784215453105/glo-dsc-gartner.png",
@@ -82236,9 +82281,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/help_and_related_tea/4_column/master_dsc_home/_jcr_content/root/container/teaser.coreimg.png/1784215428373/glo-dsc-great-place-to-work.png",
+   "bytes": 2002155,
+   "sha256": "c6b2449046ead7e65ab3c6df4c217e120b67e767f6016e8fc234f12b0bd0bd63"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/help_and_related_tea/4_column/master_dsc_home/_jcr_content/root/container/teaser.coreimg.80{.width}.png/1784215428373/glo-dsc-great-place-to-work.png",
@@ -82262,9 +82308,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_1376185078.coreimg.jpeg/1749044543270/supply-chain-male-employees-overviewing-warehouse-0001.jpeg",
+   "bytes": 114711,
+   "sha256": "ea82c00b7dbeff2301dd58ff42a06a9513f2311a23ae31ac08b8d152d708b26e"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_1376185078.coreimg.80{.width}.jpeg/1749044543270/supply-chain-male-employees-overviewing-warehouse-0001.jpeg",
@@ -82288,9 +82335,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_1846470606.coreimg.jpeg/1749044490210/innovation-staff-testing-robot-0001.jpeg",
+   "bytes": 160051,
+   "sha256": "2b3b32d7ad4448b201d3ed767bcadd34d5acd0cafe3a618a6d477a0ee0e6874c"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_1846470606.coreimg.80{.width}.jpeg/1749044490210/innovation-staff-testing-robot-0001.jpeg",
@@ -82314,9 +82362,10 @@
    "referrers": [
     "/fr-en/home/supply-chain.html"
    ],
-   "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 404 for this URL (parity-consistent)",
-   "originStatus": 404
+   "result": "mapped",
+   "mappedTo": "assets/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_34692883.coreimg.jpeg/1749044518920/innovation-center-display-with-race-car-0001.jpeg",
+   "bytes": 133093,
+   "sha256": "251943356e46e0ede84af297718cfef7201b5206ad703cbf668a6a0e3ce8c98e"
   },
   {
    "path": "/content/experience-fragments/dhl/en/dsc/help_and_related_tea/master---products-and-solutions/dsc_master_hrt_main_home_product_and_solutions/_jcr_content/root/container_copy/teaser_copy_67646132_34692883.coreimg.80{.width}.jpeg/1749044518920/innovation-center-display-with-race-car-0001.jpeg",

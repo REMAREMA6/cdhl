@@ -77,9 +77,9 @@ for (const [raw, refs] of [...resources].sort((a, b) => a[0].localeCompare(b[0])
     entry.bytes = buf.length;
     entry.sha256 = crypto.createHash("sha256").update(buf).digest("hex");
     fetched++; totalBytes += buf.length;
-  } else if (/\.coreimg\.\d+\.\d+\.(jpe?g|png)/i.test(raw)) {
+  } else if (/\.coreimg\.\d+(?:\.\d+)?\.(jpe?g|png)/i.test(raw)) {
     // sized AEM coreimg -> worker maps to the unsized copy
-    const unsized = raw.replace(/\.coreimg\.\d+\.\d+\.(jpe?g|png)/i, ".coreimg.$1");
+    const unsized = raw.replace(/\.coreimg\.\d+(?:\.\d+)?\.(jpe?g|png)/i, ".coreimg.$1");
     const udest = mapDest(unsized);
     if (existsAt(udest)) {
       entry.result = "mapped";
