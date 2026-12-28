@@ -75,5 +75,3 @@ crawl/assets/www.dhl.com/content/dam/dhl/global/csi/images/aspect-ratio/21_4/csi
 crawl/assets/mydhl.express.dhl/etc/clientlibs/dhl/global/public/img/labelless_animation.gif filter=lfs diff=lfs merge=lfs -text
 crawl/assets/mydhl.express.dhl/etc/clientlibs/dhl/global/public/img/bg-dhl.jpg filter=lfs diff=lfs merge=lfs -text
 crawl/assets/cdn.phenompeople.com/CareerConnectResources/DPDHGLOBAL/images/Header_OurValues-1685972141062.jpg filter=lfs diff=lfs merge=lfs -text
-site/assets/content/dam/dhl/global/delivered/documents/pdf/dhl-ecommerce-global-eshopper-survey.pdf filter=lfs diff=lfs merge=lfs -text
-site/assets/content/dam/dhl/global/dhl-global-forwarding/images/text-media/dgf-employees-inspecting-airfreight-0001.jpg filter=lfs diff=lfs merge=lfs -text
