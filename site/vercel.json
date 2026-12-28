@@ -1,6 +1,1158 @@
 {
   "rewrites": [
     {
+      "source": "/discover/fr-fr/ship-with-dhl/start-shipping/understanding-duties-and-taxes",
+      "destination": "/discover/fr-fr/ship-with-dhl/start-shipping/understanding-duties-and-taxes.html"
+    },
+    {
+      "source": "/discover/fr-fr/ship-with-dhl/start-shipping/ship-with-a-credit-card",
+      "destination": "/discover/fr-fr/ship-with-dhl/start-shipping/ship-with-a-credit-card.html"
+    },
+    {
+      "source": "/discover/fr-fr/ship-with-dhl/start-shipping/restricted-commodities",
+      "destination": "/discover/fr-fr/ship-with-dhl/start-shipping/restricted-commodities.html"
+    },
+    {
+      "source": "/discover/fr-fr/ship-with-dhl/start-shipping/classify-your-commodity",
+      "destination": "/discover/fr-fr/ship-with-dhl/start-shipping/classify-your-commodity.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-business-of-gifting",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-business-of-gifting.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/shatter-the-glass-ceiling",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/shatter-the-glass-ceiling.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/new-ways-to-pay",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/new-ways-to-pay.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce.html"
+    },
+    {
+      "source": "/discover/en-us/small-business-advice/starting-a-business",
+      "destination": "/discover/en-us/small-business-advice/starting-a-business.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/temporary-imports",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/temporary-imports.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/special-case-documents-for-import",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/special-case-documents-for-import.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/required-import-documents",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/required-import-documents.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/import-with-a-credit-card",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/import-with-a-credit-card.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/dhl-import-services",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/dhl-import-services.html"
+    },
+    {
+      "source": "/discover/en-us/open-an-account-usa",
+      "destination": "/discover/en-us/open-an-account-usa.html"
+    },
+    {
+      "source": "/discover/en-us/news-and-insights/success-stories/candy-funhouse-global-growth-with-dhl",
+      "destination": "/discover/en-us/news-and-insights/success-stories/candy-funhouse-global-growth-with-dhl.html"
+    },
+    {
+      "source": "/discover/en-us/global-logistics-advice/import-export-advice/what-is-import-duty",
+      "destination": "/discover/en-us/global-logistics-advice/import-export-advice/what-is-import-duty.html"
+    },
+    {
+      "source": "/discover/en-us/global-logistics-advice/import-export-advice/ddp-or-ddu-shipping-options",
+      "destination": "/discover/en-us/global-logistics-advice/import-export-advice/ddp-or-ddu-shipping-options.html"
+    },
+    {
+      "source": "/discover/en-us/global-logistics-advice/import-export-advice/commercial-invoice",
+      "destination": "/discover/en-us/global-logistics-advice/import-export-advice/commercial-invoice.html"
+    },
+    {
+      "source": "/discover/en-th/sme360-dbo-organic/calculate-now",
+      "destination": "/discover/en-th/sme360-dbo-organic/calculate-now.html"
+    },
+    {
+      "source": "/discover/en-th/ship-now",
+      "destination": "/discover/en-th/ship-now.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/what-is-logistics",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/what-is-logistics.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/what-is-import-duty",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/what-is-import-duty.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/what-is-cbam-thailand-export-guide",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/what-is-cbam-thailand-export-guide.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/vat-faq",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/vat-faq.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes-clearance",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes-clearance.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/the-importance-of-msds-compliance",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/the-importance-of-msds-compliance.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/the-complete-packing-guide-for-shipping",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/the-complete-packing-guide-for-shipping.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/supply-chain-management-tips",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/supply-chain-management-tips.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/shipping-large-items-internationally",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/shipping-large-items-internationally.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/shipping-evs-battery-regulations-2026",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/shipping-evs-battery-regulations-2026.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/ship-perfume-internationally",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/ship-perfume-internationally.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/safeguarding-high-value-items-international-shipping",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/safeguarding-high-value-items-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/managing-port-congestion-air-express",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/managing-port-congestion-air-express.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/licence-per-invoice-explained-for-thai-importers",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/licence-per-invoice-explained-for-thai-importers.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/last-mile-solutions",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/last-mile-solutions.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/import-to-thailand-business-opportunities",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/import-to-thailand-business-opportunities.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/import-duty-faq",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/import-duty-faq.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/import-duty-changes",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/import-duty-changes.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/how-to-ship-batteries",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/how-to-ship-batteries.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/how-smes-can-reduce-shipping-costs",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/how-smes-can-reduce-shipping-costs.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/guide-to-shipping-from-thailand-to-bahrain",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/guide-to-shipping-from-thailand-to-bahrain.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/guide-to-international-shipping-from-thailand",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/guide-to-international-shipping-from-thailand.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-uae",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-uae.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-kuwait",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-kuwait.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/going-global",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/going-global.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/free-trade-agreements-lower-export-costs-thailand",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/free-trade-agreements-lower-export-costs-thailand.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/eu-ppwr-2026",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/eu-ppwr-2026.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/eu-customs-changes-2026",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/eu-customs-changes-2026.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/dual-use-items",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/dual-use-items.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/de-minimis-thresholds-guide",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/de-minimis-thresholds-guide.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/ddp-vs-dap-shipping-terms-thailand",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/ddp-vs-dap-shipping-terms-thailand.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/commercial-invoice",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/commercial-invoice.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/avoid-customs-delays-thailand",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/avoid-customs-delays-thailand.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/essential-guides/import-and-export-services",
+      "destination": "/discover/en-th/logistics-advice/essential-guides/import-and-export-services.html"
+    },
+    {
+      "source": "/discover/en-th/contact-us",
+      "destination": "/discover/en-th/contact-us.html"
+    },
+    {
+      "source": "/discover/en-sg/ship-with-dhl/start-shipping/submit-claim-lost-damaged-shipment",
+      "destination": "/discover/en-sg/ship-with-dhl/start-shipping/submit-claim-lost-damaged-shipment.html"
+    },
+    {
+      "source": "/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide",
+      "destination": "/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/what-is-affiliate-marketing",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/what-is-affiliate-marketing.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/top-fresh-durian-importers-from-malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/top-fresh-durian-importers-from-malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/tips-for-smes-to-cut-down-shipping-costs",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/tips-for-smes-to-cut-down-shipping-costs.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/the-top-3-durian-producing-countries",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/the-top-3-durian-producing-countries.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/the-benefits-of-product-and-service-diversification-in-malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/the-benefits-of-product-and-service-diversification-in-malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/the-after-sales-opportunity",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/the-after-sales-opportunity.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/thailand-durian-vs-malaysian-durian",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/thailand-durian-vs-malaysian-durian.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/terraliving-omnichannel-strategy",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/terraliving-omnichannel-strategy.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/stockists-cross-border-finding-tips",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/stockists-cross-border-finding-tips.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/stockist-malaysian-brands-global-strategy",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/stockist-malaysian-brands-global-strategy.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/stockist-demand",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/stockist-demand.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/stockist-benefits-small-businesses",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/stockist-benefits-small-businesses.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/sme-retail-management-strategies-for-festive-seasons",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/sme-retail-management-strategies-for-festive-seasons.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/reduce-shipping-costs-tips-smes-malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/reduce-shipping-costs-tips-smes-malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/recruiting-neurodiverse-talent",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/recruiting-neurodiverse-talent.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/product-service-diversification",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/product-service-diversification.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/preparing-for-uncertainty-in-business",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/preparing-for-uncertainty-in-business.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/never-stop-marketing",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/never-stop-marketing.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/managing-through-change",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/managing-through-change.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/managing-customer-expectations",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/managing-customer-expectations.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/malaysian-cosmetic-industry-export-shipping-guide",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/malaysian-cosmetic-industry-export-shipping-guide.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/malaysian-business-leverage-rcep-tips",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/malaysian-business-leverage-rcep-tips.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/malaysia-sales-and-services-tax-guide",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/malaysia-sales-and-services-tax-guide.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/making-more-of-your-time",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/making-more-of-your-time.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/making-digital-more-personal",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/making-digital-more-personal.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/make-your-e-minutes-count",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/make-your-e-minutes-count.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/long-tail-business-strategies",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/long-tail-business-strategies.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/inventory-forecasting-guide-for-small-businesses",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/inventory-forecasting-guide-for-small-businesses.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/inventory-forecast-for-small-businesses",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/inventory-forecast-for-small-businesses.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/influencer-marketing-101",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/influencer-marketing-101.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/how-to-develop-a-company-culture",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/how-to-develop-a-company-culture.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/how-to-boost-your-business",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/how-to-boost-your-business.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/environmentally-friendly-practices-for-businesses-to-adopt",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/environmentally-friendly-practices-for-businesses-to-adopt.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/dhl-hr-masterclass",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/dhl-hr-masterclass.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/devising-a-reputation-management-strategy",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/devising-a-reputation-management-strategy.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/define-business-niche",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/define-business-niche.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/cross-border-ecommerce-malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/cross-border-ecommerce-malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/business-sustainability-practices",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/business-sustainability-practices.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/bric-and-the-next-eleven",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/bric-and-the-next-eleven.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/barriers-to-growth-and-how-to-overcome-them",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/barriers-to-growth-and-how-to-overcome-them.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/b2c-exhibition-guide-malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/b2c-exhibition-guide-malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/Understanding-The-Durian-Industry-In-Malaysia",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/Understanding-The-Durian-Industry-In-Malaysia.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/TikTok-for-Business-A-Case-for-Video-Marketing",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/TikTok-for-Business-A-Case-for-Video-Marketing.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/The-Rise-of-Global-Market-Demand-for-Durians-Musang-King-Black-Thorn-and-More",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/The-Rise-of-Global-Market-Demand-for-Durians-Musang-King-Black-Thorn-and-More.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/Perfect-Diarys-Micro-Influencer-Strategy-Case-Study",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/Perfect-Diarys-Micro-Influencer-Strategy-Case-Study.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/Building-Your-Digital-Marketing-Strategy-With-Micro-Influencers",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/Building-Your-Digital-Marketing-Strategy-With-Micro-Influencers.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/5-tips-for-smes-to-navigate-rising-costs",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/5-tips-for-smes-to-navigate-rising-costs.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/5-nudge-techniques",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/5-nudge-techniques.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/5-free-small-business-management-tools-and-software",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/5-free-small-business-management-tools-and-software.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/start-shipping/guide-to-get-a-dhl-international-shipping-rate",
+      "destination": "/discover/en-my/ship-with-dhl/start-shipping/guide-to-get-a-dhl-international-shipping-rate.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/start-shipping/basics-of-international-shipping",
+      "destination": "/discover/en-my/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/same-day",
+      "destination": "/discover/en-my/ship-with-dhl/services/same-day.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/optional/dhl-on-demand-delivery",
+      "destination": "/discover/en-my/ship-with-dhl/services/optional/dhl-on-demand-delivery.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/optional",
+      "destination": "/discover/en-my/ship-with-dhl/services/optional.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/medical",
+      "destination": "/discover/en-my/ship-with-dhl/services/medical.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/import-export",
+      "destination": "/discover/en-my/ship-with-dhl/services/import-export.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/durian",
+      "destination": "/discover/en-my/ship-with-dhl/services/durian.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/schedule-pickup",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/schedule-pickup.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipping-event-report",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipping-event-report.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-notification-setup",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-notification-setup.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-activity-history",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-activity-history.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proof-of-delivery",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proof-of-delivery.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/phone-verification-setup",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/phone-verification-setup.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/password-reset",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/password-reset.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/order-supplies",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/order-supplies.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/odd-advanced-duty-collection",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/odd-advanced-duty-collection.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-vacation-hold",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-vacation-hold.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-servicepoint-locker-pickup",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-servicepoint-locker-pickup.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-neighbor-guard-handoff",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-neighbor-guard-handoff.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-leave-in-a-safe-place",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-leave-in-a-safe-place.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-date",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-date.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-address",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-address.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/label-free",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/label-free.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-pickup",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-pickup.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-dropoff",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-dropoff.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/dhl-proview-shipment-management-tool",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/dhl-proview-shipment-management-tool.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-mygts-hs-code-search-guide",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-mygts-hs-code-search-guide.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/customs-services",
+      "destination": "/discover/en-my/ship-with-dhl/services/customs-services.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/heavyweight",
+      "destination": "/discover/en-my/ship-with-dhl/heavyweight.html"
+    },
+    {
+      "source": "/discover/en-my/ship-now",
+      "destination": "/discover/en-my/ship-now.html"
+    },
+    {
+      "source": "/discover/en-my/faq/international-shipping/import",
+      "destination": "/discover/en-my/faq/international-shipping/import.html"
+    },
+    {
+      "source": "/discover/en-my/e-commerce/Fashion/vivy-yusof-rise-in-the-fashion-industry",
+      "destination": "/discover/en-my/e-commerce/Fashion/vivy-yusof-rise-in-the-fashion-industry.html"
+    },
+    {
+      "source": "/discover/en-my/e-commerce/Fashion/brand-strategy-of-fashionvalet",
+      "destination": "/discover/en-my/e-commerce/Fashion/brand-strategy-of-fashionvalet.html"
+    },
+    {
+      "source": "/discover/en-my/business/entrepreneurship/how-did-neelofa-build-her-fashion-empire",
+      "destination": "/discover/en-my/business/entrepreneurship/how-did-neelofa-build-her-fashion-empire.html"
+    },
+    {
+      "source": "/discover/en-my/business-account",
+      "destination": "/discover/en-my/business-account.html"
+    },
+    {
+      "source": "/discover/en-my/about-dhl/contact",
+      "destination": "/discover/en-my/about-dhl/contact.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/where-to-find-business-investors",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/where-to-find-business-investors.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/what-is-an-incubator",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/what-is-an-incubator.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/things-to-consider-before-starting-a-business",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/things-to-consider-before-starting-a-business.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/the-pefect-business-idea",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/the-pefect-business-idea.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/secrets-of-the-spare-time-startups",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/secrets-of-the-spare-time-startups.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/returns-management",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/returns-management.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/productivity-apps-and-techniques",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/productivity-apps-and-techniques.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/personal-productivity-101",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/personal-productivity-101.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/naming-your-business",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/naming-your-business.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/managing-your-time-from-home",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/managing-your-time-from-home.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/managing-your-business-remotely",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/managing-your-business-remotely.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/hr-101",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/hr-101.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/how-to-set-up-domestic-shipping-for-your-sme",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/how-to-set-up-domestic-shipping-for-your-sme.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/how-to-pack-a-parcel",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/how-to-pack-a-parcel.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/how-to-create-a-digital-marketing-strategy",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/how-to-create-a-digital-marketing-strategy.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/handy-resources-for-women-in-business",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/handy-resources-for-women-in-business.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/effective-entrepreneurs",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/effective-entrepreneurs.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/dnvb-101",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/dnvb-101.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/david-vs-goliath-how-to-take-on-established-markets",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/david-vs-goliath-how-to-take-on-established-markets.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/competitor-analysis-guide",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/competitor-analysis-guide.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/business-plan-advice",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/business-plan-advice.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/bootstrapping-your-business",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/bootstrapping-your-business.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/boost-your-business",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/boost-your-business.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/acting-big",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/acting-big.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/19-ways-to-look-bigger-than-you-are",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/19-ways-to-look-bigger-than-you-are.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/reports-and-press-releases/mygts-your-gateway-to-easy-international-shipping",
+      "destination": "/discover/en-global/news-and-insights/reports-and-press-releases/mygts-your-gateway-to-easy-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/reports-and-press-releases/dhl-empowered-by-digital",
+      "destination": "/discover/en-global/news-and-insights/reports-and-press-releases/dhl-empowered-by-digital.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/the-path-toward-zero-emissions",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/the-path-toward-zero-emissions.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/john-pearson-dhl",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/john-pearson-dhl.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/how-to-meet-your-vat-obligations-pwc",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/how-to-meet-your-vat-obligations-pwc.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/great-place-to-work",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/great-place-to-work.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/formula-e-and-dhl-sustainable-future",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/formula-e-and-dhl-sustainable-future.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/dhl-x-neste-x-icc-carbon-emissions-solutions",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/dhl-x-neste-x-icc-carbon-emissions-solutions.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/dhl-innovation-center-sustainable-logistics",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/dhl-innovation-center-sustainable-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/augmented-reality",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/augmented-reality.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-shipping-with-dhl",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-shipping-with-dhl.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-trends",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-trends.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-in-logistics",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-in-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-trends-in-logistics",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-trends-in-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-survey",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-survey.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-wastage-along-your-supply-chain",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-wastage-along-your-supply-chain.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-carbon-footprint",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-carbon-footprint.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/logistics-sustainable-christmas",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/logistics-sustainable-christmas.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/green-logistics-quiz",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/green-logistics-quiz.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/ethical-business",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/ethical-business.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/environmentally-friendly-packaging",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/environmentally-friendly-packaging.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-vehicles",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-vehicles.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-cars",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-cars.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/earth-day-how-your-business-can-get-involved",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/earth-day-how-your-business-can-get-involved.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-green-logistics-toolkit",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-green-logistics-toolkit.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/coldplay-x-dhl",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/coldplay-x-dhl.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/avoid-disruptions-in-e-commerce-supply-chain",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/avoid-disruptions-in-e-commerce-supply-chain.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/auf-wiedersehen-diesel-aurevoir-petrol",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/auf-wiedersehen-diesel-aurevoir-petrol.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alternative-energy-solutions",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alternative-energy-solutions.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alive-2-dive-is-making-waves-with-reef-safe-sunscreen",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alive-2-dive-is-making-waves-with-reef-safe-sunscreen.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/who-pays-the-tariffs-on-imports",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/who-pays-the-tariffs-on-imports.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/what-impact-has-covid-19-had-on-consumer-returns",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/what-impact-has-covid-19-had-on-consumer-returns.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/the-next-generation-of-digital-shipping",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/the-next-generation-of-digital-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/the-end-of-de-minimis-exemption-meaning-for-your-business",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/the-end-of-de-minimis-exemption-meaning-for-your-business.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/logistics-trends-to-transform-your-sme",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/logistics-trends-to-transform-your-sme.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/logistics-tips-for-ecommerce",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/logistics-tips-for-ecommerce.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/logistics-and-delivery-trends-2023",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/logistics-and-delivery-trends-2023.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/last-mile-revolution",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/last-mile-revolution.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/last-mile-delivery",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/last-mile-delivery.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/improve-your-customer-service-with-dhl",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/improve-your-customer-service-with-dhl.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/from-one-day-to-one-day",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/from-one-day-to-one-day.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/freight-runner-2049",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/freight-runner-2049.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/fintech_security",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/fintech_security.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/fca-vs-fob-key-differences",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/fca-vs-fob-key-differences.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/eu-deforestation-regulation",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/eu-deforestation-regulation.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/delivery-options-for-customers",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/delivery-options-for-customers.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/changes-to-global-logistics",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/changes-to-global-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/6-economic-barriers-to-going-global",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/6-economic-barriers-to-going-global.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/21st-century-spice-route",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/21st-century-spice-route.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/what-is-logistics",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/what-is-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/shipping-dangerous-goods-internationally",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/shipping-dangerous-goods-internationally.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/shipping-cosmetics-overseas",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/shipping-cosmetics-overseas.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/ship-perfume-internationally",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/ship-perfume-internationally.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/ship-guitars-and-other-instruments",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/ship-guitars-and-other-instruments.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-jewelry",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-jewelry.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-glass",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-glass.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-electronics",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-electronics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-clothes",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-clothes.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-batteries",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-batteries.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-artwork-internationally",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-artwork-internationally.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/going-global",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/going-global.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/eu-2026-customs-reform-what-businesses-need-to-know",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/eu-2026-customs-reform-what-businesses-need-to-know.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/dhl-tips-for-international-shipping",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/dhl-tips-for-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/what-is-air-freight-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/what-is-air-freight-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/what-are-incoterms",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/what-are-incoterms.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/the-dhl-express-international-shipping-toolkit",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/the-dhl-express-international-shipping-toolkit.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/startup-logistics",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/startup-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/prepare-your-package-for-international-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/prepare-your-package-for-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/logistics-management-tips",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/logistics-management-tips.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/logistics-industry-trends",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/logistics-industry-trends.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/large-freight-shipment",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/large-freight-shipment.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/is-your-business-ready-for-heavy-weight-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/is-your-business-ready-for-heavy-weight-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/innovations-to-boost-your-start-up-strategy",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/innovations-to-boost-your-start-up-strategy.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/improve-logistics-operations",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/improve-logistics-operations.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/how-to-streamline-b2b-logistics",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/how-to-streamline-b2b-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/how-to-pack-large-shipments",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/how-to-pack-large-shipments.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/heavy-freight-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/heavy-freight-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/guide-to-time-definite-international-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/guide-to-time-definite-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/dhl-heavy-weight-express-guide",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/dhl-heavy-weight-express-guide.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/damaged-freight",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/damaged-freight.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/china-plus-one",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/china-plus-one.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/shipping-guides-by-country",
+      "destination": "/discover/en-global/e-commerce-advice/shipping-guides-by-country.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/what-is-e-commerce",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/what-is-e-commerce.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understanding-social-selling-index-on-linkedin",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understanding-social-selling-index-on-linkedin.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/trust-in-e-commerce-retail",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/trust-in-e-commerce-retail.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/tips-to-make-your-mobile-app-a-sales-driver",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/tips-to-make-your-mobile-app-a-sales-driver.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ten-ways-to-sell-on-social",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ten-ways-to-sell-on-social.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/subscription-marketing",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/subscription-marketing.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/steps-to-help-manage-surges-in-demand",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/steps-to-help-manage-surges-in-demand.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/sell-more-and-spend-less",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/sell-more-and-spend-less.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/product-listing-seo-for-amazon-ebay-and-other-marketplaces",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/product-listing-seo-for-amazon-ebay-and-other-marketplaces.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/parcels-with-personality",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/parcels-with-personality.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/optimize-the-search-box",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/optimize-the-search-box.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/mobile-commerce-small-screen-big-sales",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/mobile-commerce-small-screen-big-sales.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/making-a-start-on-social-selling-platfoms",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/making-a-start-on-social-selling-platfoms.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/make-your-search-work-harder",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/make-your-search-work-harder.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/live-chat",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/live-chat.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/its-good-to-talk",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/its-good-to-talk.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-transform-great-customer-service-into-pure-profit-online",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-transform-great-customer-service-into-pure-profit-online.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-succeed-at-omnichannel-retail",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-succeed-at-omnichannel-retail.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-optimize-your-social-media-strategy",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-optimize-your-social-media-strategy.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/help-consumers-trust-your-brand",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/help-consumers-trust-your-brand.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/golden-rules-of-e-commerce",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/golden-rules-of-e-commerce.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/fom-ebay-to-etsy",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/fom-ebay-to-etsy.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/edm-marketing",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/edm-marketing.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ecommerce-jargon-buster",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ecommerce-jargon-buster.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/e-commerce-mistakes-to-avoid",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/e-commerce-mistakes-to-avoid.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/companies-reduce-carbon-footprint",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/companies-reduce-carbon-footprint.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/building-your-team-for-e-commerce-success",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/building-your-team-for-e-commerce-success.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/blogging-for-e-commerce",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/blogging-for-e-commerce.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/a-guide-to-managing-foreign-exchange-risk",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/a-guide-to-managing-foreign-exchange-risk.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/7-customer-service-insights-to-boost-sales",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/7-customer-service-insights-to-boost-sales.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/10-ways-to-avoid-abandoned-carts",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/10-ways-to-avoid-abandoned-carts.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce",
+      "destination": "/discover/en-global/e-commerce.html"
+    },
+    {
+      "source": "/discover/en-global/about-dhl/success-stories/female-entrepreneurs-tapping-into-africa",
+      "destination": "/discover/en-global/about-dhl/success-stories/female-entrepreneurs-tapping-into-africa.html"
+    },
+    {
+      "source": "/discover/en-global/about-dhl/dhl-stories/your-path-to-greener-credentials",
+      "destination": "/discover/en-global/about-dhl/dhl-stories/your-path-to-greener-credentials.html"
+    },
+    {
       "source": "/tracking",
       "destination": "/tracking.html"
     },
