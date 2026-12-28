@@ -1,6 +1,290 @@
 {
   "rewrites": [
     {
+      "source": "/tracking",
+      "destination": "/tracking.html"
+    },
+    {
+      "source": "/parcel-connect/global-en/insights/online-shopper-report-2022",
+      "destination": "/parcel-connect/global-en/insights/online-shopper-report-2022.html"
+    },
+    {
+      "source": "/freight/mydhlfreight-login",
+      "destination": "/freight/mydhlfreight-login.html"
+    },
+    {
+      "source": "/e-commerce-report",
+      "destination": "/e-commerce-report.html"
+    },
+    {
+      "source": "/discover/fr-fr/ship-with-dhl/start-shipping/basics-of-international-shipping",
+      "destination": "/discover/fr-fr/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
+    },
+    {
+      "source": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process",
+      "destination": "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
+    },
+    {
+      "source": "/discover/en-us/ship-with-dhl/import-with-dhl/customs-clearance-and-restrictions",
+      "destination": "/discover/en-us/ship-with-dhl/import-with-dhl/customs-clearance-and-restrictions.html"
+    },
+    {
+      "source": "/discover/en-th/logistics-advice/import-export-advice/how-do-i-calculate-import-taxes-and-duty-fees",
+      "destination": "/discover/en-th/logistics-advice/import-export-advice/how-do-i-calculate-import-taxes-and-duty-fees.html"
+    },
+    {
+      "source": "/discover/en-my/small-business-advice/growing-your-business/build-a-positive-brand-image",
+      "destination": "/discover/en-my/small-business-advice/growing-your-business/build-a-positive-brand-image.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/track/tracking-status",
+      "destination": "/discover/en-my/ship-with-dhl/track/tracking-status.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/mygts-calculate-customs-duty",
+      "destination": "/discover/en-my/ship-with-dhl/services/mygts-calculate-customs-duty.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-import-shipment",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-import-shipment.html"
+    },
+    {
+      "source": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/create-dhl-commercial-invoice",
+      "destination": "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/create-dhl-commercial-invoice.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/what-is-on-demand-delivery",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/what-is-on-demand-delivery.html"
+    },
+    {
+      "source": "/discover/en-global/small-business-advice/starting-a-business/how-to-write-a-small-business-return-policy",
+      "destination": "/discover/en-global/small-business-advice/starting-a-business/how-to-write-a-small-business-return-policy.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/start-shipping/understanding-duties-and-taxes",
+      "destination": "/discover/en-global/ship-with-dhl/start-shipping/understanding-duties-and-taxes.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/start-shipping/paying-your-dhl-invoice",
+      "destination": "/discover/en-global/ship-with-dhl/start-shipping/paying-your-dhl-invoice.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/start-shipping/calculate-landed-cost",
+      "destination": "/discover/en-global/ship-with-dhl/start-shipping/calculate-landed-cost.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/time-definite-international-shipping",
+      "destination": "/discover/en-global/ship-with-dhl/services/time-definite-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/priority-mail-and-how-it-compares-to-traditional-post",
+      "destination": "/discover/en-global/ship-with-dhl/services/priority-mail-and-how-it-compares-to-traditional-post.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/postal-holidays",
+      "destination": "/discover/en-global/ship-with-dhl/services/postal-holidays.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/mygts-your-gateway-to-easy-international-shipping",
+      "destination": "/discover/en-global/ship-with-dhl/services/mygts-your-gateway-to-easy-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/label-free-returns",
+      "destination": "/discover/en-global/ship-with-dhl/services/label-free-returns.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/get-a-rate-quote-and-transit-time",
+      "destination": "/discover/en-global/ship-with-dhl/services/get-a-rate-quote-and-transit-time.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/dhl-shipping-services",
+      "destination": "/discover/en-global/ship-with-dhl/services/dhl-shipping-services.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/customs-services",
+      "destination": "/discover/en-global/ship-with-dhl/services/customs-services.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/services/calculate-international-shipping-with-dhl-express",
+      "destination": "/discover/en-global/ship-with-dhl/services/calculate-international-shipping-with-dhl-express.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/export-with-dhl/required-export-documents",
+      "destination": "/discover/en-global/ship-with-dhl/export-with-dhl/required-export-documents.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/export-with-dhl/paperless-clearance",
+      "destination": "/discover/en-global/ship-with-dhl/export-with-dhl/paperless-clearance.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-paperwork-do-I-need-for-international-shipping",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-paperwork-do-I-need-for-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-is-import-duty",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-is-import-duty.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/understanding-hs-codes",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/understanding-hs-codes.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/shipping-Insurance-a-quick-guide",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/shipping-Insurance-a-quick-guide.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/how-to-create-a-waybill",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/how-to-create-a-waybill.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/guide-to-eori-numbers-for-e-commerce-businesses",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/guide-to-eori-numbers-for-e-commerce-businesses.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/documents-for-import-export",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/documents-for-import-export.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-clearance-and-restrictions",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-clearance-and-restrictions.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-advice-first-time-shippers",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-advice-first-time-shippers.html"
+    },
+    {
+      "source": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/commercial-invoice",
+      "destination": "/discover/en-global/ship-with-dhl/documents-and-customs-advice/commercial-invoice.html"
+    },
+    {
+      "source": "/discover/en-global/open-an-account",
+      "destination": "/discover/en-global/open-an-account.html"
+    },
+    {
+      "source": "/discover/en-global/news-and-insights/dhl-stories/your-path-to-greener-credentials",
+      "destination": "/discover/en-global/news-and-insights/dhl-stories/your-path-to-greener-credentials.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/what-is-green-logistics",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/what-is-green-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/recyclable-packaging",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/recyclable-packaging.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/mytheresa-partners-with-dhl",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/mytheresa-partners-with-dhl.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/eco-friendly-packaging",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/eco-friendly-packaging.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-expert-interview-sustainability",
+      "destination": "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-expert-interview-sustainability.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/ai-in-logistics-and-last-mile-delivery",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/ai-in-logistics-and-last-mile-delivery.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/logistics-insights/5g-and-logistics",
+      "destination": "/discover/en-global/logistics-advice/logistics-insights/5g-and-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/what-is-import-duty",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/what-is-import-duty.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/understanding-hs-codes",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/understanding-hs-codes.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/temperature-sensitive-shipping-advice",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/temperature-sensitive-shipping-advice.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/prepare-your-business-for-vat-de-minimis-removal",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/prepare-your-business-for-vat-de-minimis-removal.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/last-mile-solutions",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/last-mile-solutions.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-large-items",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-large-items.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/import-export-advice/commercial-invoice",
+      "destination": "/discover/en-global/logistics-advice/import-export-advice/commercial-invoice.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/what-paperwork-do-I-need-for-international-shipping",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/what-paperwork-do-I-need-for-international-shipping.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/what-is-reverse-logistics",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/what-is-reverse-logistics.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/shipping-Insurance-a-quick-guide",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/shipping-Insurance-a-quick-guide.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/options-in-logistics-supply-chains",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/options-in-logistics-supply-chains.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/logistics-jargon-buster",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/logistics-jargon-buster.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/landed-cost-meaning-formula-calculation",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/landed-cost-meaning-formula-calculation.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/how-to-create-a-waybill",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/how-to-create-a-waybill.html"
+    },
+    {
+      "source": "/discover/en-global/logistics-advice/essential-guides/find-your-e-commerce-market",
+      "destination": "/discover/en-global/logistics-advice/essential-guides/find-your-e-commerce-market.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-business-of-gifting",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-business-of-gifting.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/shatter-the-glass-ceiling",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/shatter-the-glass-ceiling.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/new-ways-to-pay",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/new-ways-to-pay.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/economic-recovery-thailand",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/economic-recovery-thailand.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/commerce-trends-luxury",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/commerce-trends-luxury.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce.html"
+    },
+    {
+      "source": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understand-break-bulk-express",
+      "destination": "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understand-break-bulk-express.html"
+    },
+    {
+      "source": "/country-reports",
+      "destination": "/country-reports.html"
+    },
+    {
       "source": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process",
       "destination": "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
     },
