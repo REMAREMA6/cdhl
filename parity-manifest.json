@@ -26,8 +26,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/ddp-vs-dap-shipping-terms-thailand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/apec/articles/desktop/2026/q2-port-congestion/AP-discover-image-banner-article-Port%20Congestion.jpg",
@@ -39,8 +39,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/managing-port-congestion-air-express.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/apec/articles/desktop/2026/q2-using-free-trade-agreements-to-lower-your-export-costs/AP-discover-image-banner-articleUsing%20Free%20Trade%20Agreements%20to%20Lower%20Your%20Export%20Costs.jpg",
@@ -52,8 +52,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/free-trade-agreements-lower-export-costs-thailand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/apec/articles/desktop/AP-discover-image-banners-article-De-Minimis.jpg",
@@ -65,8 +65,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/de-minimis-thresholds-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/apec/articles/desktop/AP-discover-image-banners-article-EV-Car-Battery-Logistics.jpg",
@@ -78,8 +78,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/shipping-evs-battery-regulations-2026.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/apec/articles/desktop/AP-discover-image-banners-article-HS-Codes.jpg",
@@ -91,8 +91,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes-clearance.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/default-assets/en/feature-image.jpg",
@@ -106,8 +106,8 @@
     "/discover/en-th/logistics-advice/import-export-advice/eu-customs-changes-2026.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/deutschepostdhl/en/logos/DHL_Group_logo_rgb_BG.svg",
@@ -623,8 +623,8 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-advice-first-time-shippers.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/business-matters/7_managing-your-business/dis682-bric-and-the-next-eleven/new-header/Mobile_991x558_V01.jpg",
@@ -636,8 +636,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/bric-and-the-next-eleven.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/core/images/aspect-ratio/1_1/APIC_testmonials_thumbnail_dhl_web.png",
@@ -9938,8 +9938,8 @@
     "/fr-en/home/retail-and-fashion-logistics/fashion-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/csi/images/aspect-ratio/16_9/glo-csi-fashion-athletics-global%20sportswear%20brand.jpg.transform/DC1024/img.jpg",
@@ -10418,8 +10418,8 @@
     "/fr-en/home/technology-logistics/supply-chain-resilience.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/csi/images/aspect-ratio/16_9/technology-global-semicon-",
@@ -10432,8 +10432,8 @@
     "/fr-en/home/technology-logistics/supply-chain-resilience.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/csi/images/aspect-ratio/16_9/technology-global-semicon-%20support-center-download.jpg.transform/DC1024/img.jpg",
@@ -22356,8 +22356,8 @@
     "/fr-en/microsites/csi/computer-vision/understanding-computer-vision.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/csi/images/text-image/glo-csi-computer-vision-dr-klaus-forward-photo.png.transform/768-1x/img.png",
@@ -39955,8 +39955,8 @@
     "/global-en/delivered/responsibility/cutting-carbon-not-corners-the-journey-of-gogreen-plus.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-generic-1592x896/r188-dl-aircraft%20refueling.web.597.336.jpg",
@@ -40538,8 +40538,8 @@
     "/global-en/delivered/global-trade/what-is-reverse-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/e123-dl-reverse-logistics-deliverer-customer.jpg.transform/768-1x/img.jpg",
@@ -40705,8 +40705,8 @@
     "/global-en/microsites/core/global-connectedness/report.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/gcr-globally-connected.jpg.transform/768-1x/img.jpg",
@@ -40872,8 +40872,8 @@
     "/global-en/delivered/responsibility/sustainable-aviation-fuel-low-carbon-flight.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/r198i-dl-plane-and-tanker-truck.jpg.transform/768-1x/img.jpg",
@@ -41039,8 +41039,8 @@
     "/global-en/delivered/sustainability/circular-supply-chains.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s138-dl-fashion-consumer-electronics-circularity.jpg.transform/768-1x/img.jpg",
@@ -41206,8 +41206,8 @@
     "/global-en/delivered/sustainability/circular-supply-chains.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s138-dl-keep-material-in-the-loop.jpg.transform/768-1x/img.jpg",
@@ -41373,8 +41373,8 @@
     "/global-en/delivered/sustainability/circular-supply-chains.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s138-dl-mountain-range-waste.jpg.transform/768-1x/img.jpg",
@@ -41550,8 +41550,8 @@
     "/global-en/delivered/sustainability/3-ways-to-sustainable-packaging-solutions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s141-dl-revise-packaging.jpg.transform/768-1x/img.jpg",
@@ -41729,8 +41729,8 @@
     "/global-en/delivered/sustainability/3-ways-to-sustainable-packaging-solutions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s141-dl-sustainable-packaging.jpg.transform/768-1x/img.jpg",
@@ -41898,8 +41898,8 @@
     "/global-en/delivered/responsibility/book-and-claim-explained.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s150-dl-deep-water-port.jpg.transform/768-1x/img.jpg",
@@ -42075,8 +42075,8 @@
     "/global-en/delivered/sustainability/carbon-accounting-methods.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s154-dl-calculate-footprint.jpg.transform/768-1x/img.jpg",
@@ -42254,8 +42254,8 @@
     "/global-en/delivered/sustainability/carbon-accounting-methods.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s154-dl-carbon-accounting.jpg.transform/768-1x/img.jpg",
@@ -42433,8 +42433,8 @@
     "/global-en/delivered/sustainability/carbon-accounting-methods.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s154-dl-carbon-footprint.jpg.transform/768-1x/img.jpg",
@@ -42612,8 +42612,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-building-automation.jpg.transform/768-1x/img.jpg",
@@ -42656,8 +42656,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-efficient%20lighting.jpg.transform/1920-1x/img.jpg",
@@ -42820,8 +42820,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-electric-vehicles.jpg.transform/768-1x/img.jpg",
@@ -42999,8 +42999,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-heating-and-cooling.jpg.transform/768-1x/img.jpg",
@@ -43178,8 +43178,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-solar-panels.jpg.transform/768-1x/img.jpg",
@@ -43357,8 +43357,8 @@
     "/global-en/delivered/sustainability/the-anatomy-of-a-carbon-neutral-building.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/delivered/images/text-media/s164-dl-street-with-trees.jpg.transform/768-1x/img.jpg",
@@ -51188,8 +51188,8 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/microsites/supply-chain/fulfillment-network/images/text-media/fn-data-to-take-control.jpg.transform/768-1x/img.jpg",
@@ -51383,8 +51383,8 @@
     "/global-en/microsites/supply-chain/fulfillment-network/knowledge-hub/e-commerce-returns.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/microsites/supply-chain/fulfillment-network/images/text-media/fn-evolving-customer-behaviour.png.transform/768-1x/img.png",
@@ -51564,8 +51564,8 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/microsites/supply-chain/fulfillment-network/images/text-media/fn-fulfillment-network-company-benefit.png.transform/768-1x/img.png",
@@ -51731,8 +51731,8 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/microsites/supply-chain/fulfillment-network/images/text-media/fn-fulfillment-network-e-commerce-operations.png.transform/768-1x/img.png",
@@ -51926,8 +51926,8 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/global/microsites/supply-chain/fulfillment-network/images/text-media/fn-sustainable-logistics.jpg.transform/768-1x/img.jpg",
@@ -65296,8 +65296,8 @@
     "/global-en/microsites/ec/parcel-connect/insights/how-camper-won-new-customers-with-omni-channel-retail.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-generic-1592x896/g0-ec-insights-camper-shoes.jpg.transform/768-1x/img.jpg",
@@ -67025,8 +67025,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/send-parcels/ioss-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-appoint-an-intermediary.jpg.transform/768-1x/img.jpg",
@@ -67192,8 +67192,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/success-stories/asos-case-study.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-ec-insights-success-stories-asos-2.jpg.transform/768-1x/img.jpg",
@@ -67359,8 +67359,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/success-stories/asos-case-study.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-ec-insights-success-stories-asos-tablet.jpg.transform/768-1x/img.jpg",
@@ -67526,8 +67526,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/send-parcels/ioss-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-ecommerce-platform-ioss-integrations.jpg.transform/768-1x/img.jpg",
@@ -67693,8 +67693,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/send-parcels/ioss-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-marketplaces-and-ioss.jpg.transform/768-1x/img.jpg",
@@ -67860,8 +67860,8 @@
     "/global-en/microsites/ec/ecommerce-insights/insights/send-parcels/ioss-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/local/global/dhl-ecommerce/images/text-media/g0-register-directly-vat.jpg.transform/768-1x/img.jpg",
@@ -70297,8 +70297,8 @@
     "/discover/en-my/ship-with-dhl/services/same-day.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/site-image/dhl-stock/DHL%20Milan8730_RT.jpg",
@@ -70310,8 +70310,8 @@
     "/discover/en-my/ship-with-dhl/services/optional.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/dhl/testing/images/logos/dhl-logo.svg",
@@ -70355,8 +70355,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/live-chat.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/ewf/help-me/home_favorites_help_slide_1%20150.jpg",
@@ -70373,8 +70373,8 @@
     "/fr-en/home/redirect/express/get-a-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/ewf/help-me/home_favorites_help_slide_4%20150.jpg",
@@ -70391,8 +70391,8 @@
     "/fr-en/home/redirect/express/get-a-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/ewf/logos/dhl_express_logo_transparent.png",
@@ -70408,8 +70408,8 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/business-innovation-and-trends/dis689-business-incubators--what-they-are-and-how-to-join-one/Mobile_991x558_Business%20Incubators-%20What%20are%20they-_Business%20incubators.jpg",
@@ -70421,8 +70421,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/what-is-an-incubator.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/business-innovation-and-trends/wec0549-secrets-of-spare-time-startups/imagery/Mobile_991x558_V01.jpg",
@@ -70434,8 +70434,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/secrets-of-the-spare-time-startups.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/5-nudge-techniques-you-can-use-right-now/Mobile_Tablet_991x558_B.jpg",
@@ -70447,8 +70447,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/5-nudge-techniques.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/6-principles-of-marketing-for-your-business-(seo-optimisation)/Mobile_991x558_V02.jpg",
@@ -70460,8 +70460,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/never-stop-marketing.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/dis357-making-more-of-your-time/Mobile_Tablet_991x558_B.jpg",
@@ -70473,8 +70473,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/making-more-of-your-time.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/dis504-how-influencer-marketing-can-transform-your-business/Mobile_Tablet_991x558_D.jpg",
@@ -70486,8 +70486,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/influencer-marketing-101.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/dis533-change-management-101/Mob-managing-through-change.jpg",
@@ -70499,8 +70499,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/managing-through-change.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/dis698-hr-masterclass-with-regine-buettner/Mob-HR%20masterclass.jpg",
@@ -70512,8 +70512,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/dhl-hr-masterclass.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/make-your-e-minutes-count/Mobile_640x360_Make%20your%20e-minutes%20count_Managing%20time%20effectively.jpg",
@@ -70525,8 +70525,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/make-your-e-minutes-count.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/wec0170-affiliate-marketing-what-is-it-and-does-your-business-need-it/Mobile%20header%20991x558_affiliate_marketing_new.jpg",
@@ -70538,8 +70538,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/what-is-affiliate-marketing.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/wec0356-how-thought-leadership-can-boost-your-business/new%20Header_Desktop_WEC_1920x918.jpg",
@@ -70551,8 +70551,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/how-to-boost-your-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/wec0595-long-tail-business/Mobile_991x558_V02.jpg",
@@ -70564,8 +70564,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/long-tail-business-strategies.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/wec0596-barriers-to-growth-and-how-to-overcome-them/Mobile_640x360_B-Barriers%20to%20Growth%20and%20how%20to%20Overcome%20Them.jpg",
@@ -70577,8 +70577,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/barriers-to-growth-and-how-to-overcome-them.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/wec0768-adapting-to-and-managing-customer-expectations-(seo-refresh)/Mobile_991x558_V02.jpg",
@@ -70590,8 +70590,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/managing-customer-expectations.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/growing-your-business/why-neurodiverse-hiring-makes-sense/Mobile_Tablet_991x558.jpg",
@@ -70603,8 +70603,8 @@
     "/discover/en-my/small-business-advice/growing-your-business/recruiting-neurodiverse-talent.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/(fpd-seo-refresh)-glo1104--10-best-small-business-growth-strategies-you-should-know/Mobile_header_(2490691425)_991x558.png",
@@ -70616,8 +70616,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/david-vs-goliath-how-to-take-on-established-markets.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/19-ways-to-start-looking-bigger-than-you-are/Mobile_640x360_A.jpg",
@@ -70629,8 +70629,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/19-ways-to-look-bigger-than-you-are.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/atl1608-acting-big/New_Mobile_640x360_C-Help%20Consumers%20Trust%20Your%20Brand.jpg",
@@ -70642,8 +70642,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/acting-big.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis0881-how-to-get-started-with-a-digital-strategy/Mobile_991x558.png",
@@ -70655,8 +70655,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/how-to-create-a-digital-marketing-strategy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis0940-returns-management/Mobile_1975106429_991x558.jpg",
@@ -70668,8 +70668,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/returns-management.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis349-personal-productivity-101/Inline_991x558_personal_productivity.jpg",
@@ -70681,8 +70681,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/personal-productivity-101.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis503-personal-productivity-apps-and-techniques/Mobile_Tablet_991x558_A.jpg",
@@ -70694,8 +70694,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/productivity-apps-and-techniques.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis519-how-to-get-funding-for-your-business/Mobile_Tablet_991x558.jpg",
@@ -70707,8 +70707,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/boost-your-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis520-hr-101-a-guide-for-startups/Mobile_Tablet_991x558.jpg",
@@ -70720,8 +70720,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/hr-101.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis695-entrepreneurial-network-events--securing-funding-face-to-face/Mobile_Tablet_991x5.jpg",
@@ -70733,8 +70733,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/where-to-find-business-investors.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/dis762-what-is-a-dnvb---is-it-the-model-for-you/Inline_991x558_Help%20Consumers%20Trust%20Your%20Brand.jpg",
@@ -70746,8 +70746,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/dnvb-101.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/glo1274-refresh-how-to-package---wrap-a-parcel-for-delivery---shipping/Mobile_header_shutterstock_2506975555_991x558px.jpg",
@@ -70759,8 +70759,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/how-to-pack-a-parcel.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/handy-resources-for-budding-women-in-business/Mob_640x360_Resources-For-Women-In-Business.jpg",
@@ -70772,8 +70772,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/handy-resources-for-women-in-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/the-ultimate-guide-to-designing-a-business-plan/mobile_business_plan.jpg",
@@ -70785,8 +70785,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/business-plan-advice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wc0799-what-is-on-demand-delivery/Mobile_991x558_V01.jpg",
@@ -70798,8 +70798,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/what-is-on-demand-delivery.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0380-think-you-need-money-to-start-a-business/mobile_bootstrapping.jpg",
@@ -70811,8 +70811,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/bootstrapping-your-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0410-how-to-choose-the-best-name-for-your-business/Mobile_Header%20991x558_new.jpg",
@@ -70824,8 +70824,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/naming-your-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0552-10-ways-to-be-a-more-effective-entrepreneur/Mobile_991x558_V03.jpg",
@@ -70837,8 +70837,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/effective-entrepreneurs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0669-things-to-know-before-starting-a-business/Mobile_991x558_V01.jpg",
@@ -70850,8 +70850,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/things-to-consider-before-starting-a-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0760-how-to-create-a-return-policy/Mobile_991x558_V02.jpg",
@@ -70863,8 +70863,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/how-to-write-a-small-business-return-policy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0767-how-to-run-your-business-from-home-(seo-refresh)/Mobile_991x558_V01.jpg",
@@ -70876,8 +70876,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/managing-your-business-remotely.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/wec0788-how-to-set-up-domestic-shipping-for-your-new-business/Mobile_991x558_V02.jpg",
@@ -70889,8 +70889,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/how-to-set-up-domestic-shipping-for-your-sme.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/1-business-advice/starting-a-business/working-from-home--managing-your-time-effectively/Header_WEC_Mobile_991x558.jpg",
@@ -70902,8 +70902,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/managing-your-time-from-home.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/10-places-to-look-for-that-perfect-e-commerce-idea/Mobile_640x360_B-curate%20your%20way%20to%20the%20top.jpg",
@@ -70915,8 +70915,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/the-pefect-business-idea.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/10-ways-to-build-an-e-commerce-team-for-your-business/Mobile_640x360_B-min-Choosing%20the%20right%20team.jpg",
@@ -70928,8 +70928,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/building-your-team-for-e-commerce-success.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/adapting-to-and-managing-customer-expectations/Mobile_991x558_Adapting-to-and-managing-customer-expectations_.jpg",
@@ -70941,8 +70941,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/optimize-the-search-box.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/atl1570-make-your-search-box-work-harder/MOBILE_991X558_Make_your_website_search_box_work_harder_conversion_rate_optimization.jpg",
@@ -70954,8 +70954,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/make-your-search-work-harder.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/atl1579-how-to-transform-great-customer-service-into-pure-profit-online/Mobile_640x360_B%20(1).jpg",
@@ -70967,8 +70967,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-transform-great-customer-service-into-pure-profit-online.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/atl1582-how-live-chat-can-boost-your-business/Live_Chat_Mobile_640x360_B.jpg",
@@ -70980,8 +70980,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/its-good-to-talk.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/atl1683-trust-me-im-an-e-commerce-retailer/Mobile_640x360_B-Two%20children%20walking%20and%20playing%20in%20a%20field.jpg",
@@ -70993,8 +70993,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/trust-in-e-commerce-retail.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0878-logistics-jargon-buster/Mobile_991x558_V01.jpg",
@@ -71006,8 +71006,8 @@
     "/discover/en-global/logistics-advice/essential-guides/logistics-jargon-buster.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0893-10-social-selling-tips/Mobile_991x558_V01.jpg",
@@ -71019,8 +71019,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ten-ways-to-sell-on-social.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0932-common-mistakes-e-commerce-businesses-make/Mobile_991x558_V01.jpg",
@@ -71032,8 +71032,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/e-commerce-mistakes-to-avoid.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0960--refresh-of-golden-rules-of-e-commerce/Header_2291129391_991x558_v1.webp",
@@ -71045,8 +71045,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/golden-rules-of-e-commerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0961--refresh-of-making-a-start-on-social-selling-platforms/Header_2232297931_1920x711.webp",
@@ -71058,8 +71058,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/making-a-start-on-social-selling-platfoms.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/dis0979--refresh-of-how-to-reduce-your-e-commerce-carbon-footprint/1920x711-mobile_2.webp",
@@ -71071,8 +71071,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/companies-reduce-carbon-footprint.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/glo1133---currency-management-for-international-sales-and-delivery/Mobile_1368556553_991x558.jpg",
@@ -71084,8 +71084,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/a-guide-to-managing-foreign-exchange-risk.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/glo1283-refresh-how-to-optimize-your-social-media-strategy/mobile_991x558px.jpg",
@@ -71097,8 +71097,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-optimize-your-social-media-strategy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/seven-customer-service-insights-that-can-boost-your-online-sales/Mobile_640x360_C.jpg",
@@ -71110,8 +71110,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/7-customer-service-insights-to-boost-sales.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/understanding-breakbulk-express-shipping/Mobile_991x558_V01.jpg",
@@ -71123,8 +71123,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understand-break-bulk-express.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0171-e-commerce-competitor-analysis-guide/Header_WEC_Mobile_991x558_2.jpg",
@@ -71136,8 +71136,8 @@
     "/discover/en-global/small-business-advice/starting-a-business/competitor-analysis-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0205-the-ultimate-guide-to-blogging-for-an-e-commerce-business/Header_blog_Mobile_991x558_optimised.jpg",
@@ -71149,8 +71149,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/blogging-for-e-commerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0215-from-ebay-to-etsy--the-marketplaces-you-should-be-selling-on/Mobile%20header%20991x558_ebay_to_etsy.jpg",
@@ -71162,8 +71162,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/fom-ebay-to-etsy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0225-product-listing-seo-for-amazon,-ebay-and-other-marketplaces/mobile-header-Product-Listing-SEO-Online-marketplaces.jpg",
@@ -71175,8 +71175,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/product-listing-seo-for-amazon-ebay-and-other-marketplaces.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0524-theres-an-app-for-that--tips-to-make-your-mobile-app-a-sales-driver/replacement-image/Mobile_2356999873_918x558.jpg",
@@ -71188,8 +71188,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/tips-to-make-your-mobile-app-a-sales-driver.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0527-social-selling-index-(ssi)--understanding-sales-on-linkedin/2_Mobile_header_991x558.jpg",
@@ -71201,8 +71201,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/understanding-social-selling-index-on-linkedin.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0530-from-bricks-to-clicks--how-to-succeed-at-omnichannel-retail/replacement-image/Mobile_2121831344_918x558.jpg",
@@ -71214,8 +71214,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/how-to-succeed-at-omnichannel-retail.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0537-7-steps-to-help-your-online-store-manage-surges-in-demand/Mobile_991x558_V02%20(5).jpg",
@@ -71227,8 +71227,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/steps-to-help-manage-surges-in-demand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0553-dhl-express-10-ways-to-reduce-cart-abandonment/Mobile_640x360_10%20ways%20to%20avoid%20abandoned%20carts%20AMP_c.jpg",
@@ -71240,8 +71240,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/10-ways-to-avoid-abandoned-carts.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0553-how-to-avoid-the-dreaded-cart-abandonment/Mobile_640x360_Sell%20more%20and%20spend%20less%20AMP_Conversion%20rate%20optimization.jpg",
@@ -71253,8 +71253,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/sell-more-and-spend-less.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0569-the-new-ways-to-pay--developments-in-payment-methods-for-your-online-customers/Mobile_991x558_V01%20(4).jpg",
@@ -71266,8 +71266,8 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/new-ways-to-pay.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0570-turn-packaging-into-a-powerful-business-tool/Mobile_Tablet_991x558_C.jpg",
@@ -71279,8 +71279,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/parcels-with-personality.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec065510-ways-to-build-consumer-trust-in-e-commerce/Mobile_640x360_B-help%20consumers%20trust%20your%20brand.jpg",
@@ -71292,8 +71292,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/help-consumers-trust-your-brand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0765-what-is-e-commerce/new/Mobile_991x558_V03.jpg",
@@ -71305,8 +71305,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/what-is-e-commerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0769-mobile-commerce---small-screen,-big-sales-(seo-refresh)/Mobile_991x558_V01.jpg",
@@ -71318,8 +71318,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/mobile-commerce-small-screen-big-sales.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/wec0789-email-marketing-and-how-to-make-it-work-for-you/Mobile_991x558_V02.jpg",
@@ -71331,8 +71331,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/edm-marketing.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-best-practice/WEC0802-Subscription-Marketing--What-you-need-to-know--Refresh/Mobile_991x558.jpg",
@@ -71357,8 +71357,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-sector-guides/luxury-goods-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-trends/dis0953--refresh-of-new-ways-to-pay/Mobile_991x558_1751405471.png",
@@ -71383,8 +71383,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/commerce-trends-luxury.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-trends/glo1072-the-six-steps-of-the-shipping-process/Mobile_991x558_shutterstock_1041147118.jpg",
@@ -71409,8 +71409,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-trends/glo1282-refresh-15-e-commerce-trends-to-transform-your-business/Mobile_991x558px.jpg",
@@ -71435,8 +71435,8 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/economic-recovery-thailand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-trends/wec0741-the-business-of-gifting-(refresh)/Mobile_Header_TBG_991x558.jpg",
@@ -71462,8 +71462,8 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/2-global-e-commerce-advice/e-commerce-trends/wec0794-has-e-commerce-shattered-the-glass-ceiling--(refresh)/Mobile_991x558_V01.jpg",
@@ -71489,8 +71489,8 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/e-commerce-marketing-calendar.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/4-logistics-advice/essential-guides/dis0891-what-is-landed-cost-refresh/Mobile_991x558_V02.jpg",
@@ -71515,8 +71515,8 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/dhl-international-shipping-faqs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/4-logistics-advice/essential-guides/dis0968-tips-for-effective-logistics-management/mobile_991x558_dhl_group_605001807571511_contentdamdpdhl-corporatedhlmedia-libraryglobal-shooting-201919_05_CDHL_29259.webp",
@@ -71541,8 +71541,8 @@
     "/discover/en-global/logistics-advice/essential-guides/what-are-incoterms.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/4-logistics-advice/essential-guides/glo1006--refresh-of-what-documents-do-i-need-for-international-shipping-/Mobile_991x588.webp",
@@ -71569,8 +71569,8 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/how-to-create-a-waybill.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin status not checked",
-   "originStatus": "not checked"
+   "reason": "not captured: DHL origin returned HTTP 404 in the earlier fetch check (parity-consistent)",
+   "originStatus": "404 (earlier fetch check)"
   },
   {
    "path": "/content/dam/global-master/4-logistics-advice/essential-guides/glo1120-heavy-weight-shipping-infographic/Mobile_991x558px.jpg",
