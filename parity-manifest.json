@@ -71344,7 +71344,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/subscription-marketing.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71370,7 +71370,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/new-ways-to-pay.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71396,7 +71396,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71422,7 +71422,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-trends/changing-trends-in-global-e-commerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71449,7 +71449,7 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-business-of-gifting.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71476,7 +71476,7 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/shatter-the-glass-ceiling.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71502,7 +71502,7 @@
     "/discover/en-global/logistics-advice/essential-guides/landed-cost-meaning-formula-calculation.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71528,7 +71528,7 @@
     "/discover/en-global/logistics-advice/essential-guides/logistics-management-tips.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71555,7 +71555,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-paperwork-do-I-need-for-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71582,7 +71582,7 @@
     "/discover/en-global/logistics-advice/essential-guides/is-your-business-ready-for-heavy-weight-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71595,7 +71595,7 @@
     "/discover/en-global/logistics-advice/essential-guides/how-to-streamline-b2b-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71608,7 +71608,7 @@
     "/discover/en-global/logistics-advice/essential-guides/guide-to-time-definite-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71621,7 +71621,7 @@
     "/discover/en-global/ship-with-dhl/services/time-definite-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71634,7 +71634,7 @@
     "/discover/en-global/ship-with-dhl/services/a-guide-for-smes-shipping-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71647,7 +71647,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-clothes.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71660,7 +71660,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/shipping-cosmetics-overseas.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71673,7 +71673,7 @@
     "/discover/en-global/logistics-advice/essential-guides/logistics-industry-trends.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71686,7 +71686,7 @@
     "/discover/en-global/logistics-advice/essential-guides/how-to-pack-large-shipments.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71699,7 +71699,7 @@
     "/discover/en-global/logistics-advice/essential-guides/china-plus-one.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71712,7 +71712,7 @@
     "/discover/en-global/logistics-advice/essential-guides/what-is-air-freight-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71725,7 +71725,7 @@
     "/discover/en-global/logistics-advice/essential-guides/heavy-freight-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71738,7 +71738,7 @@
     "/discover/en-global/logistics-advice/essential-guides/damaged-freight.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71751,7 +71751,7 @@
     "/discover/en-global/logistics-advice/essential-guides/large-freight-shipment.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71764,7 +71764,7 @@
     "/discover/en-global/logistics-advice/essential-guides/the-dhl-express-international-shipping-toolkit.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71777,7 +71777,7 @@
     "/discover/en-global/logistics-advice/essential-guides/find-your-e-commerce-market.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71790,7 +71790,7 @@
     "/discover/en-global/logistics-advice/essential-guides/what-is-reverse-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71804,7 +71804,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/shipping-Insurance-a-quick-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71818,7 +71818,7 @@
     "/discover/en-global/logistics-advice/essential-guides/startup-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71831,7 +71831,7 @@
     "/discover/en-global/logistics-advice/essential-guides/improve-logistics-operations.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71844,7 +71844,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-trends-in-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71857,7 +71857,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-in-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71870,7 +71870,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alive-2-dive-is-making-waves-with-reef-safe-sunscreen.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71883,7 +71883,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/auf-wiedersehen-diesel-aurevoir-petrol.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71896,7 +71896,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/formula-e-and-dhl-sustainable-future.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71909,7 +71909,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/mytheresa-partners-with-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71922,7 +71922,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-expert-interview-sustainability.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71935,7 +71935,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/green-logistics-quiz.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71948,7 +71948,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/alternative-energy-solutions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71961,7 +71961,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/what-is-green-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71974,7 +71974,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-shipping-with-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -71987,7 +71987,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/ethical-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72000,7 +72000,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-wastage-along-your-supply-chain.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72013,7 +72013,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/avoid-disruptions-in-e-commerce-supply-chain.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72026,7 +72026,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/recyclable-packaging.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72039,7 +72039,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-cars.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72052,7 +72052,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/logistics-sustainable-christmas.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72065,7 +72065,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainability-survey.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72078,7 +72078,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/coldplay-x-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72091,7 +72091,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/environmentally-friendly-packaging.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72104,7 +72104,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/sustainable-packaging-trends.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72117,7 +72117,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/reduce-carbon-footprint.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72130,7 +72130,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/electric-vehicles.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72143,7 +72143,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/dhl-green-logistics-toolkit.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72156,7 +72156,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/earth-day-how-your-business-can-get-involved.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72169,7 +72169,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-glass.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72182,7 +72182,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/dhl-tips-for-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72196,7 +72196,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/ship-perfume-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72209,7 +72209,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/ship-guitars-and-other-instruments.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72222,7 +72222,7 @@
     "/discover/en-us/global-logistics-advice/import-export-advice/ddp-or-ddu-shipping-options.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72237,7 +72237,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/commercial-invoice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72252,7 +72252,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/understanding-hs-codes.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72265,7 +72265,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-jewelry.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72278,7 +72278,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/going-global.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72291,7 +72291,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-artwork-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72304,7 +72304,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/prepare-your-business-for-vat-de-minimis-removal.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72317,7 +72317,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/eu-2026-customs-reform-what-businesses-need-to-know.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72330,7 +72330,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-large-items.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72343,7 +72343,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/temperature-sensitive-shipping-advice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72357,7 +72357,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/how-to-ship-batteries.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72371,7 +72371,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/what-is-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72385,7 +72385,7 @@
     "/discover/en-us/global-logistics-advice/import-export-advice/what-is-import-duty.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72398,7 +72398,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/going-global.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72413,7 +72413,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/last-mile-solutions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72426,7 +72426,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/21st-century-spice-route.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72439,7 +72439,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/freight-runner-2049.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72452,7 +72452,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/delivery-options-for-customers.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72465,7 +72465,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/last-mile-revolution.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72478,7 +72478,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/from-one-day-to-one-day.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72491,7 +72491,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/improve-your-customer-service-with-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72504,7 +72504,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/changes-to-global-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72517,7 +72517,7 @@
     "/discover/en-global/logistics-advice/essential-guides/options-in-logistics-supply-chains.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72530,7 +72530,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/6-economic-barriers-to-going-global.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72543,7 +72543,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/5g-and-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72556,7 +72556,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/what-impact-has-covid-19-had-on-consumer-returns.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72569,7 +72569,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/fintech_security.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72582,7 +72582,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/logistics-tips-for-ecommerce.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72595,7 +72595,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/logistics-trends-to-transform-your-sme.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72608,7 +72608,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/who-pays-the-tariffs-on-imports.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72621,7 +72621,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/the-end-of-de-minimis-exemption-meaning-for-your-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72634,7 +72634,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/ai-in-logistics-and-last-mile-delivery.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72647,7 +72647,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/fca-vs-fob-key-differences.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72660,7 +72660,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/the-next-generation-of-digital-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72673,7 +72673,7 @@
     "/discover/en-global/logistics-advice/essential-guides/dhl-heavy-weight-express-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72686,7 +72686,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/eu-deforestation-regulation.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72699,7 +72699,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/augmented-reality.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72712,7 +72712,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/john-pearson-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72725,7 +72725,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/how-to-meet-your-vat-obligations-pwc.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72738,7 +72738,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/dhl-innovation-center-sustainable-logistics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72751,7 +72751,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/dhl-x-neste-x-icc-carbon-emissions-solutions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72764,7 +72764,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/the-path-toward-zero-emissions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72778,7 +72778,7 @@
     "/discover/en-global/news-and-insights/dhl-stories/your-path-to-greener-credentials.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72792,7 +72792,7 @@
     "/discover/en-global/ship-with-dhl/services/mygts-your-gateway-to-easy-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72805,7 +72805,7 @@
     "/discover/en-global/news-and-insights/reports-and-press-releases/dhl-empowered-by-digital.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72818,7 +72818,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/customs-clearance-and-restrictions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72833,7 +72833,7 @@
     "/discover/en-global/ship-with-dhl/export-with-dhl/required-export-documents.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72847,7 +72847,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/what-is-import-duty.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72860,7 +72860,7 @@
     "/discover/en-global/ship-with-dhl/services/get-a-rate-quote-and-transit-time.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72873,7 +72873,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/how-to-ship-electronics.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72886,7 +72886,7 @@
     "/discover/fr-fr/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72899,7 +72899,7 @@
     "/discover/fr-fr/ship-with-dhl/start-shipping/classify-your-commodity.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72912,7 +72912,7 @@
     "/discover/en-global/ship-with-dhl/start-shipping/paying-your-dhl-invoice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72925,7 +72925,7 @@
     "/discover/en-global/ship-with-dhl/start-shipping/understanding-duties-and-taxes.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72938,7 +72938,7 @@
     "/discover/en-global/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72951,7 +72951,7 @@
     "/discover/en-my/ship-with-dhl/start-shipping/basics-of-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72964,7 +72964,7 @@
     "/discover/fr-fr/ship-with-dhl/start-shipping/restricted-commodities.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72977,7 +72977,7 @@
     "/discover/fr-fr/ship-with-dhl/start-shipping/ship-with-a-credit-card.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -72990,7 +72990,7 @@
     "/discover/en-global/ship-with-dhl/start-shipping/calculate-landed-cost.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73003,7 +73003,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/dhl-import-services.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73016,7 +73016,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/customs-clearance-and-restrictions.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73029,7 +73029,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/import-with-a-credit-card.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73042,7 +73042,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/required-import-documents.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73055,7 +73055,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/special-case-documents-for-import.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73068,7 +73068,7 @@
     "/discover/en-us/ship-with-dhl/import-with-dhl/temporary-imports.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73081,7 +73081,7 @@
     "/discover/en-global/ship-with-dhl/documents-and-customs-advice/guide-to-eori-numbers-for-e-commerce-businesses.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73094,7 +73094,7 @@
     "/discover/en-global/logistics-advice/import-export-advice/shipping-dangerous-goods-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73107,7 +73107,7 @@
     "/discover/en-global/ship-with-dhl/services/label-free-returns.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73120,7 +73120,7 @@
     "/discover/en-global/ship-with-dhl/services/postal-holidays.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73133,7 +73133,7 @@
     "/discover/en-global/ship-with-dhl/services/calculate-international-shipping-with-dhl-express.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73146,7 +73146,7 @@
     "/discover/en-global/ship-with-dhl/services/priority-mail-and-how-it-compares-to-traditional-post.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73161,7 +73161,7 @@
     "/discover/fr-fr/ship-with-dhl/start-shipping/understanding-duties-and-taxes.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73174,7 +73174,7 @@
     "/discover/en-us/small-business-advice/starting-a-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73188,7 +73188,7 @@
     "/discover/en-my/e-commerce/Fashion/vivy-yusof-rise-in-the-fashion-industry.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73201,7 +73201,7 @@
     "/discover/en-global/logistics-advice/sustainability-and-green-logistics/eco-friendly-packaging.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73214,7 +73214,7 @@
     "/discover/en-global/e-commerce-advice/shipping-guides-by-country.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73227,7 +73227,7 @@
     "/discover/en-sg/ship-with-dhl/start-shipping/packaging-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73240,7 +73240,7 @@
     "/discover/fr-fr/e-commerce-advice/e-commerce-trends/the-six-steps-of-the-International-shipping-process.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73273,7 +73273,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/5-tips-for-smes-to-navigate-rising-costs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73286,7 +73286,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/5-free-small-business-management-tools-and-software.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73300,7 +73300,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/inventory-forecasting-guide-for-small-businesses.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73313,7 +73313,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/sme-retail-management-strategies-for-festive-seasons.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73326,7 +73326,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/malaysia-sales-and-services-tax-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73339,7 +73339,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/environmentally-friendly-practices-for-businesses-to-adopt.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73353,7 +73353,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/the-benefits-of-product-and-service-diversification-in-malaysia.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73367,7 +73367,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/tips-for-smes-to-cut-down-shipping-costs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73380,7 +73380,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/business-sustainability-practices.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73393,7 +73393,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/define-business-niche.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73406,7 +73406,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/making-digital-more-personal.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73419,7 +73419,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/The-Rise-of-Global-Market-Demand-for-Durians-Musang-King-Black-Thorn-and-More.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73432,7 +73432,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/Understanding-The-Durian-Industry-In-Malaysia.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73445,7 +73445,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/malaysian-business-leverage-rcep-tips.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73458,7 +73458,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/terraliving-omnichannel-strategy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73471,7 +73471,7 @@
     "/discover/en-my/ship-with-dhl/services/durian.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73484,7 +73484,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/stockist-benefits-small-businesses.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73497,7 +73497,7 @@
     "/discover/en-global/e-commerce-advice/e-commerce-best-practice/ecommerce-jargon-buster.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73510,7 +73510,7 @@
     "/discover/en-my/e-commerce/Fashion/brand-strategy-of-fashionvalet.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73523,7 +73523,7 @@
     "/discover/en-my/ship-with-dhl/track/tracking-status.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73536,7 +73536,7 @@
     "/discover/en-us/global-logistics-advice/import-export-advice/commercial-invoice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73549,7 +73549,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-mygts-hs-code-search-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73562,7 +73562,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/build-a-positive-brand-image.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73575,7 +73575,7 @@
     "/discover/en-my/business/entrepreneurship/how-did-neelofa-build-her-fashion-empire.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73588,7 +73588,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/malaysian-cosmetic-industry-export-shipping-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73601,7 +73601,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/the-top-3-durian-producing-countries.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73614,7 +73614,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/thailand-durian-vs-malaysian-durian.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73627,7 +73627,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/TikTok-for-Business-A-Case-for-Video-Marketing.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73640,7 +73640,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/top-fresh-durian-importers-from-malaysia.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73653,7 +73653,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/Perfect-Diarys-Micro-Influencer-Strategy-Case-Study.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73666,7 +73666,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/stockist-demand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73679,7 +73679,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/Building-Your-Digital-Marketing-Strategy-With-Micro-Influencers.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73692,7 +73692,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/stockists-cross-border-finding-tips.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73705,7 +73705,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/cross-border-ecommerce-malaysia.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73718,7 +73718,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/stockist-malaysian-brands-global-strategy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73731,7 +73731,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/devising-a-reputation-management-strategy.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73744,7 +73744,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/preparing-for-uncertainty-in-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73757,7 +73757,7 @@
     "/discover/en-my/small-business-advice/growing-your-business/how-to-develop-a-company-culture.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73770,7 +73770,7 @@
     "/discover/en-my/ship-with-dhl/services/mygts-calculate-customs-duty.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73783,7 +73783,7 @@
     "/discover/en-my/faq/international-shipping/import.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73796,7 +73796,7 @@
     "/discover/en-my/ship-with-dhl/heavyweight.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73809,7 +73809,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-import-shipment.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73822,7 +73822,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/create-dhl-commercial-invoice.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73835,7 +73835,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73848,7 +73848,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-pickup.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73861,7 +73861,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/label-free.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73874,7 +73874,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/how-to-create-export-shipment-dropoff.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73887,7 +73887,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/phone-verification-setup.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73900,7 +73900,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/order-supplies.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73913,7 +73913,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/password-reset.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73926,7 +73926,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proof-of-delivery.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73939,7 +73939,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/schedule-pickup.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73952,7 +73952,7 @@
     "/discover/en-my/ship-with-dhl/services/optional/dhl-on-demand-delivery.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73965,7 +73965,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/odd-advanced-duty-collection.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73978,7 +73978,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-address.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -73991,7 +73991,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-change-delivery-date.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74004,7 +74004,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-leave-in-a-safe-place.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74017,7 +74017,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-neighbor-guard-handoff.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74030,7 +74030,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-servicepoint-locker-pickup.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74043,7 +74043,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/modify-dhl-delivery-vacation-hold.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74056,7 +74056,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/dhl-proview-shipment-management-tool.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74069,7 +74069,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-notification-setup.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74082,7 +74082,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipment-activity-history.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74095,7 +74095,7 @@
     "/discover/en-my/ship-with-dhl/services/dhl-shipping-tools/proview-shipping-event-report.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74108,7 +74108,7 @@
     "/discover/en-my/ship-with-dhl/start-shipping/guide-to-get-a-dhl-international-shipping-rate.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74121,7 +74121,7 @@
     "/discover/en-my/about-dhl/contact.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74134,7 +74134,7 @@
     "/discover/en-sg/ship-with-dhl/start-shipping/submit-claim-lost-damaged-shipment.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74147,7 +74147,7 @@
     "/discover/en-my/ship-with-dhl/services/import-export.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74160,7 +74160,7 @@
     "/discover/en-my/ship-with-dhl/services/medical.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74173,7 +74173,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/import-duty-faq.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74186,7 +74186,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/what-is-cbam-thailand-export-guide.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74199,7 +74199,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/import-to-thailand-business-opportunities.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74212,7 +74212,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/vat-faq.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74225,7 +74225,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/dual-use-items.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74238,7 +74238,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/eu-ppwr-2026.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74251,7 +74251,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/import-duty-changes.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74264,7 +74264,7 @@
     "/discover/en-th/logistics-advice/essential-guides/import-and-export-services.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74277,7 +74277,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-kuwait.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74290,7 +74290,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/guide-to-exporting-from-thailand-to-uae.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74303,7 +74303,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/how-do-i-calculate-import-taxes-and-duty-fees.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74316,7 +74316,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/how-smes-can-reduce-shipping-costs.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74329,7 +74329,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/shipping-large-items-internationally.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74342,7 +74342,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/licence-per-invoice-explained-for-thai-importers.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74355,7 +74355,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/safeguarding-high-value-items-international-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74368,7 +74368,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/guide-to-international-shipping-from-thailand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74381,7 +74381,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/supply-chain-management-tips.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74394,7 +74394,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/the-complete-packing-guide-for-shipping.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74407,7 +74407,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/the-importance-of-msds-compliance.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74420,7 +74420,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/guide-to-shipping-from-thailand-to-bahrain.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74433,7 +74433,7 @@
     "/discover/en-th/logistics-advice/import-export-advice/avoid-customs-delays-thailand.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -74446,7 +74446,7 @@
     "/discover/en-us/news-and-insights/success-stories/candy-funhouse-global-growth-with-dhl.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -126936,7 +126936,7 @@
     "/geolocate/home/sustainability/sustainable-product-portfolio.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -134831,7 +134831,7 @@
     "/gb-en/home/sustainability.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -143125,7 +143125,7 @@
     "/discover/en-us/small-business-advice/starting-a-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -143143,7 +143143,7 @@
     "/discover/en-us/small-business-advice/starting-a-business.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -144014,7 +144014,7 @@
     "/discover/en-global/logistics-advice/logistics-insights/logistics-and-delivery-trends-2023.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -144911,7 +144911,7 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -144925,7 +144925,7 @@
     "/global-en/microsites/supply-chain/fulfillment-network.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -145055,7 +145055,7 @@
     "/global-en/campaign/gogreen-dashboard.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -145068,7 +145068,7 @@
     "/global-en/campaign/gogreen-dashboard.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -145329,7 +145329,7 @@
     "/global-en/campaign/gogreen-dashboard.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -145342,7 +145342,7 @@
     "/global-en/campaign/gogreen-dashboard.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -145743,7 +145743,7 @@
     "/global-en/campaign/gogreen-dashboard.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -146384,7 +146384,7 @@
     "/discover/en-us/open-an-account-usa.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147371,7 +147371,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147393,7 +147393,7 @@
     "/fr-en/home/redirect/express/rate-and-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147415,7 +147415,7 @@
     "/fr-en/home/redirect/express/rate-and-quote.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147669,7 +147669,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20csi/images/%20aspect-ratio/%2021_4/%20battery-logistics-solutions.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147683,7 +147683,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20csi/images/%20aspect-ratio/%2021_4/%20csi-energy-power-our-world-together-banner-image.png.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147697,7 +147697,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147713,7 +147713,7 @@
     "/cw-en/home/press.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147786,7 +147786,7 @@
     "/cw-en/home/press.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   },
   {
@@ -147831,7 +147831,7 @@
     "/assets/pages/%20content/%20dam/%20dhl/global/%20dhl-express/images/%20aspect-ratio/%2016_9/%20exp-frontdoor-planes-stage-003.jpg.html"
    ],
    "result": "unresolved",
-   "reason": "not captured: DHL origin returns HTTP 429 for this URL (parity-consistent)",
+   "reason": "not captured: DHL origin returned HTTP 429 (rate-limited) when checked; treat as unverified",
    "originStatus": 429
   }
  ]
