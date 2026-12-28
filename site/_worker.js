@@ -175,7 +175,7 @@ export default{async fetch(req,env){
   if(p.startsWith('/content/')||p.startsWith('/etc/')||p.startsWith('/etc.clientlibs/')){
     u.pathname='/assets'+(p.startsWith('/etc.clientlibs/')?'/etc/clientlibs/'+p.slice('/etc.clientlibs/'.length):p);
     // sized AEM coreimg (image.coreimg.80.284.jpeg) -> unsized copy (image.coreimg.jpeg)
-    u.pathname=u.pathname.replace(/\.coreimg\.\d+\.\d+\.(jpe?g|png)/,'.coreimg.$1');
+    u.pathname=u.pathname.replace(/\.coreimg\.\d+(?:\.\d+)?\.(jpe?g|png)/,'.coreimg.$1');
     return env.ASSETS.fetch(new Request(u,req));
   }
   if(p.startsWith('/assets/fragments/cj-v2/book-online/assets/')||p.startsWith('/assets/fragments/guest/')){
