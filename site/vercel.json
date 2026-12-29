@@ -1511,6 +1511,58 @@
     {
       "source": "/api/csr/prod/data/:path*",
       "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/microsites/supply-chain/fulfillment-network/get-a-quote.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/specialized-industry-capabilities/reverse-logistics-solutions-for-businesses/contact-our-supply-chain-experts.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/redirect/sme-hub/get-a-fulfillment-quote.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/redirect/csi/reverse-logistics/connect-with-a-supply-chain-expert.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/redirect/csi/reverse-logistics/connect-with-a-dfn-expert.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/freight/contact-freight-shipping-experts.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/freight/tools/european-road-freight-quote-tool.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/freight/tools/request-european-road-freight-quote.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/footer/accessibility.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/supply-chain/contact-our-experts.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/global-forwarding/open-an-account.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/global-forwarding/contact-our-freight-shipping-experts.html",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/global-forwarding/open-an-account/thank-you.html",
+      "destination": "/api/worker"
     }
   ],
   "redirects": [
