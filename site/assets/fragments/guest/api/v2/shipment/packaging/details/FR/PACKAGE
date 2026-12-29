@@ -1,0 +1,1 @@
+{"maxTotalQuantity":25,"packagingList":[{"id":"OWN2","name":"Your Own Package","packageType":"CUSTOM","shipmentType":"PACKAGE","maxHeight":180.0,"maxWidth":200.0,"maxLength":300.0,"maxWeight":1000.0,"units":"METRIC","weightChangeAllowed":true,"availableFlows":["PASP","WALK","CLICK"]}]}
