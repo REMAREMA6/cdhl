@@ -1499,6 +1499,18 @@
     {
       "source": "/logos/:path*",
       "destination": "/api/worker"
+    },
+    {
+      "source": "/fr-en/home/tracking/tracking-content-injection/:path*",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/api/csr/prod/csr-analytics",
+      "destination": "/api/worker"
+    },
+    {
+      "source": "/api/csr/prod/data/:path*",
+      "destination": "/api/worker"
     }
   ],
   "redirects": [

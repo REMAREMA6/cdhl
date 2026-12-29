@@ -77,11 +77,43 @@ export default{async fetch(req,env){
     }
     const hit=globalThis.__searchFx[norm];
     if(hit)return new Response(hit,{headers:{'content-type':'application/json','cache-control':'no-store'}});
+    // Captured result pages per query (all pages + section facet pages): /assets/api/search-pages/<slug>.json keyed "<section>|<start>".
+    try{
+      const q=JSON.parse(body),query=String(q.query||'').trim().toLowerCase(),slug=query.replace(/[^a-z0-9]+/g,'-');
+      let section='';
+      try{for(const d of q.dataSourceRestrictions||[])for(const f of d.filterOptions||[]){const v=f.filter&&f.filter.valueFilter;if(v&&v.operatorName==='section'&&v.value)section=String(v.value.stringValue||'');}}catch{}
+      const start=String(q.start??'0');
+      globalThis.__searchPageFiles=globalThis.__searchPageFiles||{};
+      if(slug&&!globalThis.__searchPageFiles[slug]){
+        const fr=await env.ASSETS.fetch(new Request(new URL('/assets/api/search-pages/'+slug+'.json',req.url)));
+        globalThis.__searchPageFiles[slug]=fr.ok?await fr.json():null;
+      }
+      const file=globalThis.__searchPageFiles[slug];
+      const page=file&&file[section+'|'+start];
+      if(page)return new Response(page,{headers:{'content-type':'application/json','cache-control':'no-store'}});
+      if(file)return json({results:[],resultCountEstimate:'0',resultCounts:{sourceResultCounts:[]}});
+    }catch{}
     return json({results:[],resultCountEstimate:'0',resultCounts:{sourceResultCounts:[]}});
   }
   if(p==='/global/dhl/news-alerts.gnf.json'){
     u.pathname='/assets/global/dhl/news-alerts.gnf.json';
     return env.ASSETS.fetch(new Request(u,req));
+  }
+  // Tracking content injection: DHL serves captured AEM fragments per (service, statusCode); the tracking app injects them in place of the default FAQ block.
+  const inj=p.match(/^\/fr-en\/home\/tracking\/tracking-content-injection\/([a-z0-9-]+)\/([a-z0-9-]+)\.html$/i);
+  if(inj){
+    const target=new URL('/assets/fragments/utapi-content-injection/'+inj[1].toLowerCase()+'/'+inj[2].toLowerCase()+'.html',req.url);
+    const r=await env.ASSETS.fetch(new Request(target,req));
+    if(r.ok)return new Response(await r.text(),{headers:{'content-type':'text/html; charset=utf-8','cache-control':'no-store'}});
+    return new Response('',{status:404});
+  }
+  // CSR analytics beacon fired by injected tracking content: DHL answers 200 with this tiny HTML document.
+  if(p==='/api/csr/prod/csr-analytics')return new Response('<!DOCTYPE html>\r\n<html>\r\n<head>\r\n  <title>CSR Analytics</title>\r\n</head>\r\n<body>\r\n</body>\r\n</html>',{headers:{'content-type':'text/plain','cache-control':'no-store'}});
+  // CSR engine lookup tables requested for multi-shipment results: captured JSON data files.
+  if(p.startsWith('/api/csr/prod/data/')&&/^[a-z0-9._-]+$/i.test(p.slice('/api/csr/prod/data/'.length))){
+    const r=await env.ASSETS.fetch(new Request(new URL('/assets'+p,req.url),req));
+    if(r.ok)return new Response(await r.text(),{headers:{'content-type':'application/json','cache-control':'no-store'}});
+    return new Response('',{status:404});
   }
   // missing fragments must 404; otherwise Pages answers with the homepage and the tracking app pastes it into the page
   if(p.includes('/tracking-content-injection/')||p.startsWith('/global/')||p.startsWith('/api/csr/'))return new Response('',{status:404});
