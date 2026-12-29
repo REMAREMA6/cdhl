@@ -48,6 +48,10 @@ export default{async fetch(req,env){
     const id=String(Date.now())+String(Math.floor(Math.random()*1e6)).padStart(6,'0');
     return new Response(id,{headers:{'content-type':'application/json','cache-control':'no-store'}});
   }
+  if(p==='/fragments/guest/api/v2/logger/gaq'){
+    if(req.method==='POST')return new Response('true',{headers:{'content-type':'application/json','cache-control':'no-store'}});
+    return json({path:'',status:'Bad Request Error'},400);
+  }
   if(p==='/fragments/cj-v2/fs/api/regularshipment/v2/notify-issue'){
     if(req.method==='POST')return new Response('true',{headers:{'content-type':'application/json','cache-control':'no-store'}});
     return json({path:'',status:'Bad Request Error'},400);
