@@ -2,17 +2,14 @@
 const L=(c,cc)=>({address:{addressLocality:c,countryCode:cc}});
 const SZ=L('SHENZHEN','CN'),HK=L('HONG KONG','HK'),DX=L('DUBAI','AE'),AC=L('ACCRA','GH');
 const STEPS=[[0,'Shipment picked up',SZ],[9,'Processed at origin facility',SZ],[20,'Export customs cleared',HK],[30,'Departed on flight',HK],[39,'Arrived at transit hub',DX],[52,'Departed transit hub',DX],[63,'Arrived in destination country',AC],[75,'Held for import customs',AC],[99,'Customs cleared',AC],[112,'Out for delivery',AC],[118,'Delivered',AC]];
-const UK_ECOMMERCE={"id":"123456789","service":"parcel-uk","division":"ecommerce","origin":{"address":{"countryCode":"GB"}},"destination":{"address":{"countryCode":"GB"}},"estimatedTimeOfDelivery":"2005-07-19T00:00:00Z","serviceUrl":"https://track.dhlparcel.co.uk/?nav=1&sn=123456789","returnFlag":false,"details":{"product":{"productName":"Premier 24"},"proofOfDeliverySignedAvailable":false,"totalNumberOfPieces":1,"weight":{"unitText":"kg","value":0},"volume":{"unitText":"cm³","value":0},"dimensions":{"height":{"unitText":"cm","value":0},"length":{"unitText":"cm","value":0},"width":{"unitText":"cm","value":0}}}};
-const UK_ECOMMERCE_URL="https://api-eu.dhl.com/track/shipments?trackingNumber=123456789&service=parcel-uk&language=en&requesterCountryCode=FR&limit=20&offset=0";
 function shipment(id){
-  // Reference fixture captured from the public DHL demo response used in parity checks.
-  if(id==='123456789')return UK_ECOMMERCE;
+  // Simulated Express shipment (CN -> GH) used for GH####### numbers; same number = same shipment for the day, advancing with real time.
   let h=2166136261;for(const c of id)h=Math.imul(h^c.charCodeAt(0),16777619)>>>0;
   const now=Date.now(),day=864e5,start=Math.floor(now/day)*day-(h%144)*36e5;
   const iso=t=>new Date(t).toISOString().slice(0,19);
   const events=STEPS.filter(s=>start+s[0]*36e5<=now).map(([hr,text,location])=>({timestamp:iso(start+hr*36e5),location,statusCode:text==='Delivered'?'delivered':'transit',status:text,description:text})).reverse();
   if(!events.length)events.push({timestamp:iso(now),location:SZ,statusCode:'pre-transit',status:'Shipment information received',description:'Shipment information received'});
-  const s={id,service:'express',origin:SZ,destination:AC,status:events[0],details:{},events};
+  const s={id,service:'express',origin:SZ,destination:AC,status:events[0],returnFlag:false,details:{product:{productName:'Express Worldwide'},proofOfDeliverySignedAvailable:false,totalNumberOfPieces:1},events};
   if(events[0].statusCode!=='delivered')s.estimatedTimeOfDelivery=iso(start+118*36e5);
   return s;
 }
@@ -54,9 +51,15 @@ export default{async fetch(req,env){
   }
   if(p==='/utapi'){
     const id=(u.searchParams.get('trackingNumber')||'').trim().toUpperCase();
-    if(!/^[A-Z0-9]{8,20}$/.test(id))return json({shipments:[]});
-    if(id==='123456789')return json({shipments:[UK_ECOMMERCE],url:UK_ECOMMERCE_URL,firstUrl:UK_ECOMMERCE_URL});
-    return json({shipments:[shipment(id)]});
+    if(!/^[A-Z0-9]{4,25}$/.test(id))return json({shipments:[]});
+    if(!globalThis.__trackFx){
+      try{const fr=await env.ASSETS.fetch(new Request(new URL('/assets/api/tracking-fixtures.json',req.url)));globalThis.__trackFx=fr.ok?await fr.json():{};}catch{globalThis.__trackFx={};}
+    }
+    const fx=globalThis.__trackFx[id];
+    if(fx)return json(fx);
+    // Simulated (not captured) record: GH-prefixed numbers return a deterministic CN -> GH Express shipment that advances with real time.
+    if(/^GH\d{7}$/.test(id))return json({shipments:[shipment(id)]});
+    return json({title:'No result found',status:404,detail:'No shipment with given tracking number found.'},404);
   }
   if(p==='/api/search'){
     if(req.method!=='POST')return json({results:[]},405);
