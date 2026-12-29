@@ -1,0 +1,5 @@
+{
+  "BASE_PATH": "/fragments/guest",
+  "PUBLIC_PATH": "/fragments/guest/",
+  "URL_PATH": "/fragments/guest"
+}
