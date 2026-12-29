@@ -1503,6 +1503,21 @@
   ],
   "redirects": [
     {
+      "source": "/choose-your-country.html",
+      "destination": "/choose-your-location.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/us-en/home.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "destination": "/fr-fr/home.html?locale=true",
+      "statusCode": 302
+    },
+    {
       "source": "/fr-en/home/about-us/sustainability.html",
       "destination": "/fr-en/home/sustainability.html",
       "statusCode": 301
